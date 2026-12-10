@@ -562,13 +562,29 @@ Array.prototype.forEach.call(document.querySelectorAll('.unicard'), function(b){
   b.addEventListener('click', function(){ setUni(b.dataset.uni); });
 });
 document.getElementById('unichip').addEventListener('click', showUniGate);
-if (UNI) setLang(firstLang(), false); else showUniGate();
-/* Installed app: it always opens on the university choice, so students can pick Lisbon or Warsaw each time. */
-(function () { try {
-  var q = new URLSearchParams(location.search), app = q.has('start') || ((matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) && !q.has('uni'));
-  if (q.has('start')) { var x = new URL(location.href); x.searchParams.delete('start'); history.replaceState(null, '', x); }
-  if (app && UNI) showUniGate();
-} catch (e) {} })();
+/* First visit, no university chosen yet: pick it from the country of the connection (Cloudflare's 1.1.1.1 says
+   only the country code). Portugal opens Lisbon, Poland opens Warsaw; anywhere else, or if the lookup fails,
+   the university choice is shown. The country pick is not saved: only a choice the student makes is
+   remembered, and it wins from then on. */
+function autoUni(u){
+  if (!UNIS[u]) return showUniGate();
+  UNI = u;
+  document.body.classList.remove('nouni');
+  LANG = '';
+  setLang(firstLang(), false);
+}
+if (UNI) setLang(firstLang(), false);
+else {
+  document.documentElement.style.visibility = 'hidden';
+  var uniDone = false, uniEnd = function(u){ if (uniDone) return; uniDone = true; document.documentElement.style.visibility = ''; if (u) autoUni(u); else showUniGate(); };
+  setTimeout(function(){ uniEnd(''); }, 2500);
+  try {
+    fetch('https://one.one.one.one/cdn-cgi/trace', { cache: 'no-store' }).then(function(r){ return r.text(); }).then(function(t){
+      var c = (/^loc=([A-Z]{2})$/m.exec(t) || [])[1];
+      uniEnd(c === 'PT' ? 'lisbon' : c === 'PL' ? 'warsaw' : '');
+    }).catch(function(){ uniEnd(''); });
+  } catch (e) { uniEnd(''); }
+}
 </script>
 
 <style>
