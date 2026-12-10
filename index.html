@@ -585,8 +585,8 @@ if (UNI) setLang(firstLang(), false); else showUniGate();
 </style>
 <div id="inst" hidden><p class="tip" hidden></p><span class="ib" role="group"><button type="button" class="ib-go" style="all:unset;display:inline-flex;align-items:center;gap:.45rem;cursor:pointer"><img src="icons/icon-192.png" alt=""><span class="lb"></span></button><button type="button" class="ix"></button></span></div>
 <script>
-/* Installable app: a floating «Install app» button. Chrome and Edge (and Android) open their own install dialog;
-   Safari has none, so the button shows the two steps instead. Hidden once installed, or if the student closes it. */
+/* Installable app: a floating «Install app» button, always shown in a browser tab. Where the browser offers it
+   (Chrome, Edge, Android) the button opens the browser's own install dialog; otherwise it shows the steps. Hidden once installed, or if the student closes it. */
 (function () {
   if (!('serviceWorker' in navigator) || location.protocol !== 'https:') return;
   navigator.serviceWorker.register('sw.js').catch(function () {});
@@ -596,18 +596,18 @@ if (UNI) setLang(firstLang(), false); else showUniGate();
   try { if (localStorage.getItem(KEY)) return; } catch (e) {}
   if (standalone) return;
   var ua = navigator.userAgent, ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|FxiOS|Firefox|OPR/.test(ua);
+  var safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|FxiOS|Firefox|OPR/.test(ua), edge = /Edg\//.test(ua), android = /Android/.test(ua);
   function L() { return (typeof LANG !== 'undefined' && LANG === 'pt') ? 'pt' : 'en'; }
   var W = {
-    pt: { b: 'Instalar a app', x: 'Fechar', ios: 'No Safari, toque em Partilhar <b>⎋</b> e depois em <b>Adicionar ao ecrã principal</b>.', mac: 'No Safari, escolha <b>Ficheiro → Adicionar à Dock</b>.', other: 'Abra esta página no Chrome ou no Edge e carregue em <b>Instalar</b> na barra de endereço.' },
-    en: { b: 'Install the app', x: 'Close', ios: 'In Safari, tap Share <b>⎋</b>, then <b>Add to Home Screen</b>.', mac: 'In Safari, choose <b>File → Add to Dock</b>.', other: 'Open this page in Chrome or Edge and press <b>Install</b> in the address bar.' }
+    pt: { b: 'Instalar a app', x: 'Fechar', ios: 'No Safari, toque em Partilhar <b>⎋</b> e depois em <b>Adicionar ao ecrã principal</b>.', mac: 'No Safari, escolha <b>Ficheiro → Adicionar à Dock</b>.', chrome: 'No Chrome, abra o menu <b>⋮</b> → <b>Transmitir, guardar e partilhar</b> → <b>Instalar página como app</b>.', edge: 'No Edge, abra o menu <b>⋯</b> → <b>Apps</b> → <b>Instalar este site como app</b>.', android: 'No menu <b>⋮</b>, escolha <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.', other: 'Abra esta página no Chrome ou no Edge e carregue em <b>Instalar</b> na barra de endereço.' },
+    en: { b: 'Install the app', x: 'Close', ios: 'In Safari, tap Share <b>⎋</b>, then <b>Add to Home Screen</b>.', mac: 'In Safari, choose <b>File → Add to Dock</b>.', chrome: 'In Chrome, open the <b>⋮</b> menu → <b>Cast, save and share</b> → <b>Install page as app</b>.', edge: 'In Edge, open the <b>⋯</b> menu → <b>Apps</b> → <b>Install this site as an app</b>.', android: 'In the <b>⋮</b> menu, choose <b>Install app</b> or <b>Add to Home screen</b>.', other: 'Open this page in Chrome or Edge and press <b>Install</b> in the address bar.' }
   };
   function paint() { var w = W[L()]; lb.textContent = w.b; x.textContent = '×'; x.setAttribute('aria-label', w.x); x.title = w.x;
-    tip.innerHTML = ios ? w.ios : safari ? w.mac : w.other; }
+    tip.innerHTML = ios ? w.ios : safari ? w.mac : android ? w.android : edge ? w.edge : /Chrome|Chromium/.test(ua) ? w.chrome : w.other; }
   function show() { paint(); box.hidden = false; }
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; show(); });
   window.addEventListener('appinstalled', function () { ev = null; box.hidden = true; });
-  if (ios || safari) show();
+  show();
   go.addEventListener('click', function () {
     if (ev) { ev.prompt(); ev.userChoice.then(function (c) { if (c.outcome === 'accepted') box.hidden = true; ev = null; }, function () {}); return; }
     paint(); tip.hidden = !tip.hidden;
