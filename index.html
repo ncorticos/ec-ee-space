@@ -1,13 +1,6 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="theme-color" content="#9a5b13"><meta name="apple-mobile-web-app-title" content="EC&amp;EE"><meta name="mobile-web-app-capable" content="yes"></head><body>
 <meta charset="utf-8">
 <title>EC&amp;EE Space</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<meta name="theme-color" content="#9a5b13">
-<meta name="apple-mobile-web-app-title" content="EC&amp;EE">
-<meta name="mobile-web-app-capable" content="yes">
 <script>
 window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] }, svg: { fontCache: 'global' } };
 </script>
@@ -599,8 +592,8 @@ if (UNI) setLang(firstLang(), false); else showUniGate();
   var safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|FxiOS|Firefox|OPR/.test(ua), edge = /Edg\//.test(ua), android = /Android/.test(ua);
   function L() { return (typeof LANG !== 'undefined' && LANG === 'pt') ? 'pt' : 'en'; }
   var W = {
-    pt: { b: 'Instalar a app', x: 'Fechar', ios: 'No Safari, toque em Partilhar <b>⎋</b> e depois em <b>Adicionar ao ecrã principal</b>.', mac: 'No Safari, escolha <b>Ficheiro → Adicionar à Dock</b>.', chrome: 'No Chrome, abra o menu <b>⋮</b> → <b>Transmitir, guardar e partilhar</b> → <b>Instalar página como app</b>.', edge: 'No Edge, abra o menu <b>⋯</b> → <b>Apps</b> → <b>Instalar este site como app</b>.', android: 'No menu <b>⋮</b>, escolha <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.', other: 'Abra esta página no Chrome ou no Edge e carregue em <b>Instalar</b> na barra de endereço.' },
-    en: { b: 'Install the app', x: 'Close', ios: 'In Safari, tap Share <b>⎋</b>, then <b>Add to Home Screen</b>.', mac: 'In Safari, choose <b>File → Add to Dock</b>.', chrome: 'In Chrome, open the <b>⋮</b> menu → <b>Cast, save and share</b> → <b>Install page as app</b>.', edge: 'In Edge, open the <b>⋯</b> menu → <b>Apps</b> → <b>Install this site as an app</b>.', android: 'In the <b>⋮</b> menu, choose <b>Install app</b> or <b>Add to Home screen</b>.', other: 'Open this page in Chrome or Edge and press <b>Install</b> in the address bar.' }
+    pt: { b: 'Instalar a app', x: 'Fechar', ios: 'No Safari, toque em Partilhar <b>⎋</b> e depois em <b>Adicionar ao ecrã principal</b>.', mac: 'No Safari, escolha <b>Ficheiro → Adicionar à Dock</b>.', chrome: 'No Chrome, carregue no ícone de instalar à direita da barra de endereço, ou abra o menu <b>⋮</b> (canto superior direito) e escolha <b>Instalar…</b>.', edge: 'No Edge, abra o menu <b>⋯</b> → <b>Apps</b> → <b>Instalar este site como app</b>.', android: 'No menu <b>⋮</b>, escolha <b>Instalar app</b> ou <b>Adicionar ao ecrã principal</b>.', other: 'Abra esta página no Chrome ou no Edge e carregue em <b>Instalar</b> na barra de endereço.' },
+    en: { b: 'Install the app', x: 'Close', ios: 'In Safari, tap Share <b>⎋</b>, then <b>Add to Home Screen</b>.', mac: 'In Safari, choose <b>File → Add to Dock</b>.', chrome: 'In Chrome, click the install icon at the right of the address bar, or open the <b>⋮</b> menu (top right) and choose <b>Install…</b>.', edge: 'In Edge, open the <b>⋯</b> menu → <b>Apps</b> → <b>Install this site as an app</b>.', android: 'In the <b>⋮</b> menu, choose <b>Install app</b> or <b>Add to Home screen</b>.', other: 'Open this page in Chrome or Edge and press <b>Install</b> in the address bar.' }
   };
   function paint() { var w = W[L()]; lb.textContent = w.b; x.textContent = '×'; x.setAttribute('aria-label', w.x); x.title = w.x;
     tip.innerHTML = ios ? w.ios : safari ? w.mac : android ? w.android : edge ? w.edge : /Chrome|Chromium/.test(ua) ? w.chrome : w.other; }
@@ -614,6 +607,32 @@ if (UNI) setLang(firstLang(), false); else showUniGate();
   });
   x.addEventListener('click', function () { box.hidden = true; try { localStorage.setItem(KEY, '1'); } catch (e) {} });
   document.addEventListener('click', function (e) { if (!box.hidden && e.target.closest && e.target.closest('[data-lang],.lang button,#lang-group button')) setTimeout(paint, 0); });
+})();
+</script>
+<div id="upd" hidden style="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:51;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:.88rem">
+<button type="button" style="display:inline-flex;align-items:center;gap:.5rem;border:0;border-radius:999px;padding:.6rem 1.1rem;cursor:pointer;background:var(--fg);color:var(--bg);font:inherit;font-weight:600;box-shadow:0 6px 20px rgba(40,25,5,.3)"><span aria-hidden="true">↻</span><span class="ul"></span></button></div>
+<script>
+/* New version: the page asks the server, on opening, every 10 minutes and whenever it comes back to the screen,
+   whether the book has a newer BUILD number. If it has, a floating button offers to load it. */
+(function () {
+  if (location.protocol !== 'https:' || typeof BUILD === 'undefined') return;
+  var box = document.getElementById('upd'), btn = box.querySelector('button'), ul = box.querySelector('.ul'), busy = false;
+  function txt() { ul.textContent = (typeof LANG !== 'undefined' && LANG === 'pt') ? 'Nova versão disponível · Atualizar' : 'New version available · Update'; }
+  function check() {
+    if (busy || !navigator.onLine) return; busy = true;
+    fetch('./?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (h) {
+      var m = /var BUILD = \{ n: (\d+)/.exec(h);
+      if (m && +m[1] > BUILD.n) { txt(); box.hidden = false; }
+    }).catch(function () {}).then(function () { busy = false; });
+  }
+  btn.addEventListener('click', function () {
+    var go = function () { location.reload(); };
+    if (navigator.serviceWorker && navigator.serviceWorker.getRegistration) navigator.serviceWorker.getRegistration().then(function (r) { return r && r.update(); }).then(go, go); else go();
+  });
+  document.addEventListener('click', function (e) { if (!box.hidden && e.target.closest && e.target.closest('[data-lang]')) setTimeout(txt, 0); });
+  setTimeout(check, 3000); setInterval(check, 10 * 60 * 1000);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+  window.addEventListener('online', check);
 })();
 </script>
 </body></html>
