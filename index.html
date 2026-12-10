@@ -563,6 +563,12 @@ Array.prototype.forEach.call(document.querySelectorAll('.unicard'), function(b){
 });
 document.getElementById('unichip').addEventListener('click', showUniGate);
 if (UNI) setLang(firstLang(), false); else showUniGate();
+/* Installed app: it always opens on the university choice, so students can pick Lisbon or Warsaw each time. */
+(function () { try {
+  var q = new URLSearchParams(location.search), app = q.has('start') || ((matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) && !q.has('uni'));
+  if (q.has('start')) { var x = new URL(location.href); x.searchParams.delete('start'); history.replaceState(null, '', x); }
+  if (app && UNI) showUniGate();
+} catch (e) {} })();
 </script>
 
 <style>

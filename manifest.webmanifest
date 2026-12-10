@@ -3,7 +3,7 @@
   "short_name": "EC&EE",
   "description": "Environmental Comfort and Energy Efficiency: course book, Machine and Design Lab.",
   "lang": "en",
-  "start_url": "./",
+  "start_url": "./?start=1",
   "scope": "./",
   "id": "./",
   "display": "standalone",
