@@ -1,0 +1,30 @@
+{
+ "pt": {
+  "ch01": "podcast/pt/L01.mp3",
+  "ch02": "podcast/pt/L02.mp3",
+  "ch03": "podcast/pt/L03.mp3",
+  "ch04": "podcast/pt/L04.mp3",
+  "ch05": "podcast/pt/L05.mp3",
+  "ch06": "podcast/pt/L06.mp3",
+  "ch07": "podcast/pt/L07.mp3",
+  "ch08": "podcast/pt/L08.mp3",
+  "ch09": "podcast/pt/L09.mp3",
+  "ch10": "podcast/pt/L10.mp3"
+ },
+ "en": {
+  "ch01": "podcast/en/L01.mp3",
+  "ch02": "podcast/en/L02.mp3",
+  "ch03": "podcast/en/L03.mp3",
+  "ch04": "podcast/en/L04.mp3",
+  "ch05": "podcast/en/L05.mp3",
+  "ch06": "podcast/en/L06.mp3",
+  "ch07": "podcast/en/L07.mp3",
+  "ch08": "podcast/en/L08.mp3",
+  "ch09": "podcast/en/L09.mp3",
+  "ch10": "podcast/en/L10.mp3"
+ },
+ "en_sggw": {
+  "ch02": "podcast/en-sggw/L02.mp3",
+  "ch03": "podcast/en-sggw/L03.mp3"
+ }
+}

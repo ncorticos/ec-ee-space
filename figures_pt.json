@@ -1,0 +1,1036 @@
+{
+ "en-ch01-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-atoll.html",
+  "title": "Tuvalu: o mar sobe, os ilhéus crescem",
+  "caption": "Os ilhéus de Tuvalu no seu anel de recife. Aponte ao longo da figura para escolher um ano (1971, 1993 ou 2014): o mar sobe pelas encostas dos ilhéus, mas a orla de areia de cada um alarga. O nível do mar e a área terrestre não evoluem em conjunto. As alturas estão exageradas."
+ },
+ "en-ch01-01": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-overshoot.html",
+  "srcLight": "fig_pt/anatomy-overshoot-light.html",
+  "title": "Dia da sobrecarga",
+  "caption": "Uma roda anual de secretária para 2026. Escolha o mundo ou Portugal: o braço para no dia da sobrecarga (30 de julho, 7 de maio) e o arco claro até 31 de dezembro é a parte do ano vivida a crédito. Os discos têm a altura das Terras usadas, 365 dias a dividir pelo dia da sobrecarga: 1,73 para o mundo."
+ },
+ "en-ch01-02": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-drivers.html",
+  "srcLight": "fig_pt/anatomy-drivers-light.html",
+  "title": "Fatores das alterações climáticas",
+  "caption": "Uma calha graduada em anos, em escala logarítmica de 1 a 100 000, com um cursor por fator: colocado na sua escala temporal, tão alto como o seu efeito. O pórtico marca a mudança recente, de décadas a um século e tão grande como o aquecimento observado. Escolha um cursor e meça-o contra o pórtico: o sol é demasiado pequeno, os vulcões demasiado breves, os ciclos orbitais demasiado lentos; só os gases com efeito de estufa encaixam. As alturas são esquemáticas, não forçamentos medidos."
+ },
+ "en-ch01-03": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-greenhouse.html",
+  "title": "O efeito de estufa como uma placa de vidro",
+  "caption": "A atmosfera como uma placa de vidro sobre o solo. Aponte para o solo para levantar a placa: o calor escapa e o termómetro desce de +15 °C para −18 °C. Aponte para a placa para a repor. Os 33 °C entre os dois são o efeito de estufa."
+ },
+ "en-ch01-04": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-gwp.html",
+  "srcLight": "fig_pt/anatomy-gwp-light.html",
+  "title": "Potencial de aquecimento global",
+  "caption": "Uma balança de braços: um quilograma de um gás selado no frasco à direita, pesos de CO₂ de 100, 10 e 1 kg à esquerda até o braço nivelar. São precisos 1 kg para o CO₂, cerca de 28 kg para o metano (27,0 a 29,8 na aula) e 273 kg para o óxido nitroso: um gás vestigial pode contar muito mais do que a sua parte no ar."
+ },
+ "en-ch01-05": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-carbon.html",
+  "title": "Árvore, fogo e madeira",
+  "caption": "Três destinos da madeira, cada um com quatro blocos de carbono. Aponte para a árvore: retira o seu carbono do ar, um bloco de cada vez. Aponte para o fogo: o carbono regressa de imediato ao ar. Aponte para as tábuas: o carbono fica enquanto a madeira durar."
+ },
+ "en-ch01-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-stock.html",
+  "title": "O stock, não o ano",
+  "caption": "Quatro colunas representam o stock de CO₂ que cada região lançou para o ar. A partir do fundo: Estados Unidos com a Europa, China, Índia e resto do mundo. Percorra a figura de 1950 a 2022: nada desce, porque as emissões passadas continuam a contar. As alturas são ilustrativas; retirar os valores reais do Global Carbon Project."
+ },
+ "en-ch01-07": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-co2.html",
+  "srcLight": "fig_pt/anatomy-co2-light.html",
+  "title": "O CO₂ na tua vida",
+  "caption": "Um comparador cujo êmbolo segue uma came: a altura da came sob o êmbolo é a concentração de CO₂ do ano no índice, na tendência linear das médias de Mauna Loa para 2004 (377,70 ppm) e 2023 (421,08 ppm). O zero do mostrador é 280 ppm, pré-industrial; a marca clara fica 40 % acima de 2004. Deslize até 2071: cerca de 531 ppm, uma projeção linear, não uma previsão."
+ },
+ "en-ch01-08": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-eight.html",
+  "title": "Oito conjuntos de dados, uma resposta",
+  "caption": "Oito varas, uma por cada conjunto de dados por trás do valor de 2025. Todas chegam ao mesmo nível, 1,44 °C acima de 1850–1900, e o colar superior marca os ±0,13 °C em redor. Aponte para uma vara: o registo de cada instituição indica o mesmo valor."
+ },
+ "en-ch01-09": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-landsea.html",
+  "title": "A terra aquece mais depressa do que o mar",
+  "caption": "Um bloco de terra e um bloco de mar, ambos a subir ao longo do registo. Percorra a figura de 1850 a 2024: os dois sobem em conjunto e a terra toma a dianteira. As cidades estão em terra, por isso deve projetar-se para a mais rápida. As alturas são ilustrativas; as séries são Berkeley Earth e HadSST."
+ },
+ "en-ch01-10": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-seaice.html",
+  "title": "O gelo marinho e a retroação do albedo",
+  "caption": "Banquisa no mar Ártico, com um termómetro na água. Mova o ponteiro sobre o gelo para derreter os blocos próximos: cada bloco perdido deixa água escura que absorve mais sol, pelo que a água aquece e mais gelo derrete."
+ },
+ "en-ch01-11": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-glacier.html",
+  "title": "Um glaciar em quatro fotografias repetidas",
+  "caption": "Um vale, quatro fotografias repetidas. Aponte ao longo da figura para escolher 1938, 1998, 2019 ou 2021: o gelo recua pela encosta e adelgaça, e a bacia do lago abre-se na base, como na série do glaciar Grinnell. Sem escala."
+ },
+ "en-ch01-12": {
+  "kind": "image",
+  "src": "img/ch01-venezuela.jpg",
+  "title": "La Corona, Venezuela, fevereiro de 2024",
+  "alt": "Imagem de satélite Sentinel-2 de La Corona, nos Andes venezuelanos, a 14 de fevereiro de 2024; uma linha vermelha marca a extensão do glaciar em março de 1985 em redor da pequena mancha de gelo que resta.",
+  "caption": "O que resta do gelo em La Corona (o glaciar Humboldt) em fevereiro de 2024, dentro do contorno vermelho da sua extensão em 1985.",
+  "credit": "European Union, Copernicus Sentinel-2 imagery",
+  "license": "Atribuição",
+  "page": "https://commons.wikimedia.org/wiki/File:The_decline_of_glaciers_in_Venezuela_(Copernicus_2024-05-10).jpg"
+ },
+ "en-ch01-13": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-vapour.html",
+  "srcLight": "fig_pt/anatomy-vapour-light.html",
+  "title": "O ar quente contém mais água",
+  "caption": "Um frasco selado com água sobre uma placa quente. Um manómetro lê a pressão de vapor de saturação, que sobe de 6,1 hPa a 0 °C para 56 hPa a 35 °C (fórmula de Magnus, WMO 2018), e os pontos representam o vapor. Cada kelvin adicional acrescenta cerca de 6,4 % perto de 15 °C e 6,0 % perto de 25 °C. É a escala de Clausius–Clapeyron por trás dos 7 % arredondados da aula, e a razão por que uma atmosfera mais quente liberta chuva mais intensa."
+ },
+ "en-ch01-14": {
+  "kind": "image",
+  "src": "img/ch01-treerings.jpg",
+  "title": "Anéis de árvore: um calendário legível",
+  "alt": "Corte transversal polido de um tronco muito antigo, com os anéis de crescimento do centro até à casca.",
+  "caption": "O corte transversal de uma árvore com cerca de 1 500 anos. Cada anel é um ano, e a sua largura regista as condições de crescimento desse ano. O gelo e o coral depositam as suas próprias camadas anuais da mesma forma.",
+  "credit": "Thomas Quine",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tree_rings_of_1500_year_old_tree.ARW_(23821647991).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch01-15": {
+  "kind": "image",
+  "src": "img/ch01-uscrn.jpg",
+  "title": "Uma estação rural de referência",
+  "alt": "Uma estação da U.S. Climate Reference Network num campo de erva em Moose, Wyoming, com uma vedação circular de madeira e montanhas atrás.",
+  "caption": "Uma estação da U.S. Climate Reference Network em Moose, Wyoming: instrumentos longe de qualquer cidade, dentro de uma vedação de madeira que protege o pluviómetro do vento.",
+  "credit": "Michael Boice, OAR/ARL/ATDD",
+  "license": "Domínio público",
+  "page": "https://commons.wikimedia.org/wiki/File:Wea03441_-_Flickr_-_NOAA_Photo_Library.jpg"
+ },
+ "en-ch01-16": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-climate.html",
+  "srcLight": "fig_pt/anatomy-climate-light.html",
+  "title": "Tempo não é clima",
+  "caption": "Um tabuleiro de contas: cada conta é a temperatura média de um ano, trinta contas um clima. Uma previsão é uma conta; uma projeção é toda a pilha. Para Portugal continental, cerca de +2,5 °C em 2071–2100 em RCP4.5 e +4,5 °C em RCP8.5 (RNA2100). A dispersão da pilha é ilustrativa."
+ },
+ "en-ch01-17": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-models.html",
+  "title": "Com e sem forçamento humano",
+  "caption": "Três varas na mesma bancada: o aquecimento observado, o de origem humana e o do forçamento natural isolado, para 2010–2019. As duas primeiras ficam em 1,06 e 1,07 °C; a terceira mal sai da bancada."
+ },
+ "en-ch01-18": {
+  "kind": "image",
+  "src": "img/ch01-arctic.jpg",
+  "title": "Incêndios na Sibéria, julho de 2019",
+  "alt": "Imagem de satélite da Sibéria oriental a 28 de julho de 2019: colunas de fumo de muitos incêndios sobre a floresta verde em redor de Yakutsk e do rio Lena.",
+  "caption": "Fumo de centenas de incêndios na Sibéria, em redor de Yakutsk e do rio Lena, a 28 de julho de 2019. A floresta boreal que guardava carbono tornou-se uma fonte.",
+  "credit": "European Space Agency (contains modified Copernicus Sentinel data)",
+  "license": "Atribuição",
+  "page": "https://commons.wikimedia.org/wiki/File:Siberian_wildfires_ESA19649507.jpeg"
+ },
+ "en-ch01-19": {
+  "kind": "image",
+  "src": "img/ch01-palisades.jpg",
+  "title": "O Incêndio de Palisades, janeiro de 2025",
+  "alt": "Chamas e uma parede de fumo numa encosta atrás de palmeiras e de um candeeiro, vistas de Palisades Drive, em Los Angeles.",
+  "caption": "O Incêndio de Palisades visto de Palisades Drive, Los Angeles, em janeiro de 2025: o fogo desceu das colinas para um bairro denso.",
+  "credit": "Ariam23",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_Palisades_Fire_Seen_From_Palisades_Drive_(cropped).jpg"
+ },
+ "en-ch01-20": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-europe.html",
+  "title": "Um continente, falhas diferentes",
+  "caption": "Quatro placas para quatro tipos de falha: a Ibéria ao sol, a Europa central com as suas planícies de cheia, a planície do norte com os seus rios baixos, os Alpes com o seu gelo. Aponte para uma: a resposta de projeto tem de ser regional."
+ },
+ "en-ch01-21": {
+  "kind": "image",
+  "src": "img/ch01-otter.jpg",
+  "title": "Uma lontra-marinha e as suas algas",
+  "alt": "Uma lontra-marinha a flutuar de costas em água calma, agarrada a uma fita de alga castanha.",
+  "caption": "Uma lontra-marinha da Califórnia envolta em algas. Ao comer os ouriços que se alimentam de algas, as lontras protegem as florestas que guardam carbono.",
+  "credit": "Mike Baird",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:California_Sea_Otter.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch01-22": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-buffer.html",
+  "title": "O amortecedor da chuva",
+  "caption": "Terra com a bacia de um lago, junto ao mar. Aponte para a terra: a chuva fica retida, o lago enche e o mar desce um pouco. Aponte para o mar: o lago esvazia e o mar recupera. O amortecedor abranda a subida; não a trava."
+ },
+ "en-ch01-23": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-cascais.html",
+  "srcLight": "fig_pt/anatomy-cascais-light.html",
+  "title": "O marégrafo de Cascais",
+  "caption": "Um marégrafo de poço tranquilizador: o mar fixa o nível no poço, a boia sobe e um cabo leva a pena sobre o tambor. A linha clara é o nível de hoje. As taxas registadas são prolongadas por um século (1,6 mm/ano = 16 cm; 2,6 mm/ano = 26 cm), ao lado das medianas globais do IPCC para 2100 (+44, +56, +77 cm). O desenho é um modelo do princípio, não o levantamento da instalação de Cascais.",
+  "hint": false
+ },
+ "en-ch01-24": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-oceanheat.html",
+  "title": "Para onde vai o calor adicional",
+  "caption": "O calor adicional como placas em dois reservatórios. Aponte para o ar e depois para o oceano para separar as placas e contá-las: o oceano guarda a maior parte do calor e o ar muito pouco. O oceano é a massa térmica do planeta."
+ },
+ "en-ch01-25": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-ipcc.html",
+  "title": "Avaliação, não investigação",
+  "caption": "Uma pilha alta de artigos publicados, a avaliação que os lê e o resumo curto aprovado linha a linha por 195 governos. Aponte para cada etapa. O IPCC não produz investigação nova: apenas lê, ordena e acorda a redação."
+ },
+ "en-ch01-26": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-consensus.html",
+  "title": "Duas contagens, não uma linha",
+  "caption": "Dois tabuleiros de cem pontos. O dos anos 1980 tem cerca de 60 acesos pela concordância entre especialistas; o de hoje tem 99 acesos pela concordância na literatura. Ficam separados de propósito: as duas contagens medem amostras diferentes e não formam uma série única."
+ },
+ "en-ch01-27": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-balance.html",
+  "title": "A incerteza corta nos dois sentidos",
+  "caption": "Uma balança. Num braço, as questões em aberto que podem tornar o resultado mais brando; no outro, as surpresas que o podem agravar. Em repouso já se inclina para o pior, o que é um juízo da aula e não um resultado publicado. Aponte para um peso e o seu braço desce."
+ },
+ "en-ch01-28": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-path-fifteen.html",
+  "title": "Cortar primeiro, remover por último",
+  "caption": "Colunas para os setores emissores e, no extremo mais próximo, a coluna da remoção de carbono. Percorra de 2020 a 2050: os setores caem depressa e cedo, e a remoção só cresce tarde, até igualar o que resta. As alturas são ilustrativas; indicar o cenário ao citar."
+ },
+ "en-ch01-29": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-fourteen.html",
+  "title": "Catorze vezes a aviação",
+  "caption": "Um bloco para o setor dos edifícios e da construção, 34 % do CO₂ global, ao lado de catorze placas, cada uma com os 2,5 % da aviação. Em conjunto, as placas igualam o bloco. Puxe uma placa para ver como é pequena."
+ },
+ "en-ch01-30": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-eu-sectors.html",
+  "title": "Encontrar a linha dos edifícios",
+  "caption": "Três colunas para as emissões da UE: eletricidade e calor, edifícios (a clara) e transportes. Percorra de 1990 a 2019: a eletricidade cai mais depressa, os transportes mantêm-se ou crescem e os edifícios descem devagar, porque o parque muda devagar. As alturas são ilustrativas; os dados são CAIT, via Our World in Data."
+ },
+ "en-ch01-31": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-share-bar.html",
+  "title": "A operação é apenas uma parte",
+  "caption": "Uma barra de todas as emissões globais. O primeiro troço é a energia usada nos edifícios, 17,5 %; o segundo acrescenta o cimento e o aço da construção, até ao «cerca de um terço» da aula; o terceiro é tudo o resto. Aponte para um troço. O total mistura setores, pelo que se deve indicar o âmbito ao citar."
+ },
+ "en-ch01-32": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-portugal.html",
+  "title": "Portugal: primeiro a procura",
+  "caption": "Uma torre do consumo de eletricidade de Portugal em 2025: hídrica 27 %, eólica 25 %, solar 11 %, biomassa 5 %, e gás e importação a completar o resto (cerca de 32 %, por subtração). Ao lado, uma casa nova, que a lei obriga a ser NZEB. Cada quilowatt-hora de que a casa não precisa sai do topo da torre."
+ },
+ "en-ch01-33": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-names.html",
+  "title": "Nomes para pesquisar",
+  "caption": "Três prateleiras de nomes, uma para a evidência física, outra para o setor dos edifícios e outra para a posição de projeto. Aponte para um volume para ler de quem é: nomes para pesquisar, não para canonizar."
+ },
+ "en-ch02-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-escalas.html",
+  "title": "Três escalas encaixadas",
+  "caption": "A região, o vale com a vila e o lote com a casa; aponte para uma e ela levanta-se."
+ },
+ "en-ch02-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-decadas.html",
+  "title": "Cinco décadas desde 1970",
+  "caption": "A coluna do termómetro sobe e a água no pluviómetro desce, década a década."
+ },
+ "en-ch02-02": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-trend-map.html",
+  "title": "A tendência, representada",
+  "caption": "Portugal continental como uma grelha de norte a sul e do Atlântico ao interior. O interior mais quente e o sul mais seco ficam mais altos, porque mudam mais. A aula não dá valores por região, pelo que as alturas são ilustrativas; retirar os números dos dados do IPMA."
+ },
+ "en-ch02-03": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-four-climates.html",
+  "title": "Um país, quatro climas",
+  "caption": "Quatro regimes como quatro pedaços de terreno: a costa atlântica norte e centro, o interior continental, o sul quente e as ilhas. Aponte para um. Cada um é um ponto de partida para a análise do local, não uma conclusão."
+ },
+ "en-ch02-04": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-amplitude.html",
+  "title": "A mesma média, dias diferentes",
+  "caption": "Mova o ponteiro ao longo do dia e o interior oscila mais do dobro da costa."
+ },
+ "en-ch02-05": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-sunshine.html",
+  "srcLight": "fig_pt/anatomy-sunshine-light.html",
+  "title": "Horas de sol e energia",
+  "caption": "Uma pequena estação: à esquerda um heliógrafo de Campbell–Stokes, cuja esfera de vidro queima um traço no cartão enquanto a radiação direta passa os 120 W/m²; à direita um piranómetro ligado a um registador que soma a energia em kWh/m². Mova o ponteiro ao longo do dia e troque entre dia limpo (tecla 1) e nuvens passageiras (tecla 2): o traço interrompe-se muito mais do que a energia diminui. Modelo ilustrativo de um dia de verão em Lisboa."
+ },
+ "en-ch02-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-fotovoltaico.html",
+  "title": "A capacidade solar instalada em Portugal",
+  "caption": "Uma fila de painéis em 2020, seis em agosto de 2025."
+ },
+ "en-ch02-07": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-chuva.html",
+  "title": "A chuva de um ano por estação",
+  "caption": "Quase metade cai no inverno e muito pouca no verão; a concentração decide o projeto."
+ },
+ "en-ch02-08": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-anomaly.html",
+  "title": "Primeiro alarga a variância",
+  "caption": "Uma fila de anomalias de chuva de setembro de 1931 a 2021 em redor de uma calha na referência de 1971–2000. As primeiras barras ficam perto da calha; as últimas passam muito acima e muito abaixo, antes de a média se mover claramente. O ano extremo é o que testa a drenagem. A forma é ilustrativa; usar a série do IPMA para os valores."
+ },
+ "en-ch02-09": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-rosa.html",
+  "title": "Uma rosa dos ventos",
+  "caption": "Cada pétala aponta de onde vem o vento e é tão longa quanto frequente; aponte para uma."
+ },
+ "en-ch02-10": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-solo.html",
+  "title": "Três superfícies ao mesmo sol",
+  "caption": "A cal reflete, o pavimento aquece, a plantação arrefece; o termómetro de cada uma mostra-o."
+ },
+ "en-ch02-11": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-givoni.html",
+  "title": "Os doze meses de Lisboa",
+  "caption": "Doze meses numa placa, com a temperatura do ar num bordo e a humidade absoluta no outro. As linhas tracejadas limitam 20 a 26 °C. As temperaturas médias e a humidade relativa são os valores do IPMA de 1991–2020 para o Instituto Geofísico D. Luís, tal como na Wikipedia, com a humidade absoluta calculada a partir deles. A aula indica a estação de Gago Coutinho, pelo que estes pontos devem ser substituídos pelas suas normais antes da entrega."
+ },
+ "en-ch02-12": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-coldwall.html",
+  "srcLight": "fig_pt/anatomy-coldwall-light.html",
+  "title": "Uma parede fria numa sala quente",
+  "caption": "O ar lê sempre 22 °C, mas um termómetro de globo negro também vê as superfícies. Com 5 °C no exterior, uma parede de tijolo sem isolamento (U ≈ 2,7) tem a face interior a cerca de 16 °C, o exemplo da aula. Junto a ela, a sala sente-se como 21,0 °C. Com 120 mm de isolamento, U desce para 0,26, a face aquece para 21,4 °C e a sala sente-se como 21,9 °C no mesmo ar. Rsi 0,13 (ISO 6946); a temperatura operativa é a média do ar e da radiante a baixa velocidade do ar; o fator de forma é ilustrativo."
+ },
+ "en-ch02-13": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-ventilacao.html",
+  "title": "Ventilação noturna",
+  "caption": "De dia a massa guarda o calor; à noite as janelas abrem-se e o calor atravessa a sala e sai."
+ },
+ "en-ch02-14": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-lisbon-zone.html",
+  "title": "A Grande Lisboa em quatro valores",
+  "caption": "Dois termómetros para as temperaturas de projeto de inverno e de verão, uma pilha para os graus-dia e uma fachada sul para o ganho solar. Aponte para cada um para ler o valor da aula e confirme os quatro na Portaria n.º 138-I/2021."
+ },
+ "en-ch02-15": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-flood.html",
+  "title": "O risco de cheia tem períodos de retorno",
+  "caption": "Três colunas de água para os períodos de retorno mapeados de 20, 100 e 1 000 anos e uma placa com um ponto por cada uma das 63 zonas de risco significativo: as 47 fluviais e pluviais estão acesas, as 16 costeiras têm luz fraca. As alturas das colunas são ilustrativas."
+ },
+ "en-ch03-00": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-rgeu.html",
+  "srcLight": "fig_pt/anatomy-rgeu-light.html",
+  "title": "RGEU, art. 59: a linha de 45°",
+  "caption": "Um corte de rua com um esquadro de 45° no pé da fachada oposta: nenhuma parte do edifício pode ultrapassar a linha, pelo que a altura não excede a largura da rua. Os pisos assumem 3 m cada, apenas para ilustração.",
+  "hint": false
+ },
+ "en-ch03-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-matmata.html",
+  "title": "Uma casa escavada no solo",
+  "caption": "Ao longo do ano, a superfície oscila de frio a quente; três metros abaixo quase não se move."
+ },
+ "en-ch03-02": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-abandon.html",
+  "title": "Abandonado e de novo legislado",
+  "caption": "Uma escada de quatro degraus: o petróleo barato torna a orientação opcional, os choques de 1973 reabrem a questão, o RCCTE chega a Portugal em 1990 e a EPBD reformulada fixa uma data para os edifícios de emissões nulas. Aponte para um degrau."
+ },
+ "en-ch03-03": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-fontes.html",
+  "title": "As pessoas, os equipamentos e o sol aquecem uma sala",
+  "caption": "Uma carga a remover no verão, um ativo a guardar no inverno. O calor do sol é gratuito."
+ },
+ "en-ch03-04": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-schorge.html",
+  "title": "Uma sala de aula arrefecida sem máquinas",
+  "caption": "O ar fresco entra em baixo, sobe por um teto perfurado e sai sob uma cobertura elevada."
+ },
+ "en-ch03-05": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-riversdale.html",
+  "title": "A memória, como local",
+  "caption": "A memória climática de Murcutt para Riversdale, como maqueta do local: uma colina de abrigo, a floresta de eucaliptos, o edifício longo sob beirais largos e os terrenos agrícolas. Aponte para cada um para ler o que a memória diz. Confirmar os valores nas notas publicadas do arquiteto."
+ },
+ "en-ch03-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-vernacular.html",
+  "title": "Três tipos de casa portuguesa",
+  "caption": "A do norte, inclinada e pesada; a do sul, baixa e caiada; a das ilhas, de pedra escura."
+ },
+ "en-ch03-07": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-zones.html",
+  "title": "Dois sistemas, nove zonas",
+  "caption": "Os nove pares de zonas de inverno e de verão como uma grelha. A altura segue a zona de inverno (I1 a I3, por graus-dia) e os anéis seguem a zona de verão (V1 a V3). Aponte para uma placa. Usar a Portaria atual para a zona de qualquer município real."
+ },
+ "en-ch03-08": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-degreedays.html",
+  "srcLight": "fig_pt/anatomy-degreedays-light.html",
+  "title": "Graus-dias de aquecimento",
+  "caption": "Um ano de temperatura média diária com um fio na base de 18 °C. Cada dia abaixo do fio acrescenta a sua diferença ao tubo: um dia a 10 °C soma 8 °C·dia. As zonas de inverno portuguesas são definidas pela soma anual: I1 até 1 300, I2 até 1 800, I3 acima (Manual SCE, Despacho n.º 6476-H/2021). O clima é uma sinusoide ilustrativa. Os valores dos lugares na aula (Gonçalves e Graça, 2004) foram calculados com uma base anterior, pelo que se devem usar os valores da Portaria atual."
+ },
+ "en-ch03-09": {
+  "kind": "image",
+  "src": "img/ch03-manteigas.jpg",
+  "title": "Manteigas, uma vila I3",
+  "alt": "As casas brancas de Manteigas espalhadas pelo fundo de um vale entre encostas florestadas na Serra da Estrela.",
+  "caption": "Manteigas, na Serra da Estrela, entre as suas montanhas: o extremo mais frio do par I3-V1 na Secção 4.4. A zona é definida pelo clima, e o vale explica porquê.",
+  "credit": "Mike Abrants",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Vila_de_Manteigas_entre_Montanhas.jpeg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "en-ch05-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-glazing.html",
+  "title": "Oito regras práticas para a janela da mesma sala",
+  "caption": "Percorra-as e a janela salta de uma fresta para a maior parte da parede."
+ },
+ "en-ch05-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-facades.html",
+  "title": "Escolher o vidro pela orientação da fachada",
+  "caption": "Incolor a norte, com sombra a sul, fator solar baixo a este, oeste e em zenital."
+ },
+ "en-ch05-02": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-glazing4.html",
+  "title": "Quatro climas, quatro paredes a sul",
+  "caption": "Um clima frio abre-se ao sol, Nova Deli esconde uma janela menor atrás de sombra profunda."
+ },
+ "en-ch05-03": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-albedo.html",
+  "title": "O mesmo sol sobre asfalto, relva e neve",
+  "caption": "O asfalto guarda quase tudo, a neve devolve a maior parte."
+ },
+ "en-ch05-04": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-comfort-bands.html",
+  "title": "Dois verões na mesma escala",
+  "caption": "Duas escalas de temperatura do ar, cada uma com anéis nas bandas de conforto. O inverno é 20–22 °C em ambas. O verão é 24–26 °C no texto (a primeira escala) e 24–25 °C no diagrama da aula (a segunda). O livro usa o valor do texto."
+ },
+ "en-ch05-05": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-greenwall.html",
+  "title": "Uma parede viva em seis camadas, da parede às plantas",
+  "caption": "Aponte para uma e as camadas à sua frente afastam-se."
+ },
+ "en-ch06-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-albahar.html",
+  "title": "Um anteparo de unidades dobráveis numa fachada de torre",
+  "caption": "Abrem onde o sol bate e ficam dobradas no resto, e a luz continua a entrar."
+ },
+ "en-ch06-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-tracking.html",
+  "title": "Módulos fotovoltaicos em pivôs viram-se para o sol",
+  "caption": "Planos como sombra sob o sol alto de verão, erguidos com luz entre eles no inverno."
+ },
+ "en-ch06-02": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-aircon.html",
+  "title": "O ar condicionado move calor, não produz frio",
+  "caption": "Um ar condicionado split num troço de parede. Mova o cursor sobre a figura para alterar a carga de arrefecimento: as três hastes indicam o calor retirado à sala, a eletricidade do compressor e a sua soma, rejeitada para o exterior. A razão de 4 kW movidos por 1 kW de eletricidade vem do exemplo de bomba de calor da aula, aqui aplicado ao arrefecimento.",
+  "srcLight": "fig_pt/anatomy-aircon-light.html",
+  "hint": false
+ },
+ "en-ch06-03": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-seer.html",
+  "srcLight": "fig_pt/anatomy-seer-light.html",
+  "title": "SEER e a etiqueta energética",
+  "caption": "Uma unidade exterior ao lado de uma placa com sete barras em relevo, as classes de arrefecimento do Regulamento (UE) n.º 626/2011: de A+++ a partir de SEER 8,5 até D a partir de 3,6. Defina o SEER da unidade e a patilha desliza até à sua classe; o SEER é o arrefecimento da estação a dividir pela eletricidade da estação. A etiquetagem foi entretanto revista; confirmar as regras em vigor antes de citar uma classe."
+ },
+ "en-ch06-04": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-natmech.html",
+  "title": "O local escolhe o sistema",
+  "caption": "Janelas abertas e chaminé no ar limpo do campo, paredes seladas e condutas junto a uma estrada urbana."
+ },
+ "en-ch06-05": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-recovery.html",
+  "title": "Recuperação de calor no mínimo legal de 50 %",
+  "caption": "Um recuperador numa bancada de ensaio, sem tampa. O ar novo e o ar viciado cruzam-se no pacote de placas sem se misturarem. Mova o cursor sobre a figura para levantar o pacote para fora do ar: um mostrador indica o calor recuperado, o outro o ar enviado para a sala. O mínimo legal é de 50 %, e 73 % aplica-se a unidades não residenciais da UE. O pacote de 85 % e o ar a 0 °C e a 20 °C são valores assumidos, e levantar o pacote é um recurso didático.",
+  "srcLight": "fig_pt/anatomy-recovery-light.html",
+  "hint": false
+ },
+ "en-ch06-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-boiler.html",
+  "title": "Uma caldeira fóssil exclui um ZEB",
+  "caption": "Uma caldeira fóssil com chaminé e uma bomba de calor, cada uma à porta de um edifício de emissões nulas. Aponte para cada uma: desde 2025 a caldeira não recebe incentivo público, e a bomba de calor passa o teste. Confirmar os artigos na Diretiva (UE) 2024/1275."
+ },
+ "en-ch06-07": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-zeb.html",
+  "title": "O teste de emissões nulas",
+  "caption": "A instalação queima combustível fóssil no local? A bomba de calor passa; a caldeira a gás, com a sua chaminé, falha."
+ },
+ "en-ch06-08": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-five-rules.html",
+  "title": "Cinco regras para a instalação",
+  "caption": "Cinco equipamentos em fila, um por cada regra que a aula enumera ao abrigo da Portaria n.º 138-I/2021. Aponte para cada um para ler o seu limiar e confirme os cinco antes de os citar."
+ },
+ "en-ch06-09": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-chargers.html",
+  "title": "Carregadores no parque de estacionamento",
+  "caption": "Dez lugares de estacionamento. Percorra a figura e os pontos de carregamento erguem-se conforme cada regra pede: um por dez lugares, um por cinco, escritórios com um por dois e a regra portuguesa de dois pontos. Os cabos chegam primeiro aos lugares, pelo que pertencem aos primeiros esboços."
+ },
+ "en-ch07-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-pvcell.html",
+  "title": "A luz liberta eletrões na junção da célula",
+  "caption": "A luz liberta eletrões na junção da célula; saem pelo contacto superior, atravessam a carga e regressam: corrente contínua."
+ },
+ "en-ch07-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-pvarea.html",
+  "title": "Um campo de 3 kWp numa cobertura",
+  "caption": "15 m² de módulos a 20 % ou 12 m² a 25 %, para os mesmos 4 200 kWh por ano."
+ },
+ "en-ch07-02": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-endesa.html",
+  "title": "Módulos que seguem o sol",
+  "caption": "Uma fila de módulos solares a partir do Pavilhão Endesa. Ficam inclinados e abertos a sul e fecham-se a norte, de modo que painel, sombra e luz são um só elemento. Aponte ao longo da fila. As proporções são esquemáticas."
+ },
+ "en-ch07-03": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-collectors.html",
+  "title": "Placas planas para invernos amenos, tubos de vácuo para os frios",
+  "caption": "A mesma função, escolhida pelo clima."
+ },
+ "en-ch07-04": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-hotwater.html",
+  "title": "A água quente de um dia",
+  "caption": "Um depósito com visor de nível e uma fila de bidões de 40 litros, um por pessoa. Mova o cursor sobre a figura para alterar o agregado: aquecer 40 litros de 15 a 60 °C exige cerca de 2,1 kWh, pelo que quatro pessoas precisam de cerca de 8,4 kWh por dia. O volume e as temperaturas são pressupostos da aula.",
+  "srcLight": "fig_pt/anatomy-hotwater-light.html",
+  "hint": false
+ },
+ "en-ch07-05": {
+  "kind": "image",
+  "src": "img/ch07-heliostat.jpg",
+  "title": "O helióstato de One Central Park",
+  "alt": "Vista para cima de One Central Park, em Sydney, com fachadas plantadas e uma grande consola espelhada a sair da torre mais alta.",
+  "caption": "One Central Park, Sydney, visto de baixo: a consola sustenta os espelhos que enviam luz solar para os jardins à sombra. Produz luz, não energia.",
+  "credit": "Sardaka",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:One_Central_Park_Sydney_001.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0"
+ },
+ "en-ch07-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-cubelaw.html",
+  "title": "A potência do vento cresce com o cubo da velocidade",
+  "caption": "A aresta do cubo é o vento, o volume é a potência; o dobro do vento, oito vezes a potência."
+ },
+ "en-ch07-07": {
+  "kind": "image",
+  "src": "img/ch07-strata.jpg",
+  "title": "Strata SE1",
+  "alt": "A torre Strata em Londres, vista na neblina, com as aberturas das três turbinas no coroamento.",
+  "caption": "Strata SE1, Londres, com as três turbinas no coroamento. A sua parte na energia da torre é uma estimativa de projeto, como refere a nota.",
+  "credit": "John Bointon",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Strata_SE1_-_2010.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch07-08": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-geothermal.html",
+  "title": "Um solo, três usos",
+  "caption": "Um circuito superficial para a bomba de calor, um poço profundo para eletricidade e nascentes para banhos e cozinha."
+ },
+ "en-ch07-09": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-borehole.html",
+  "srcLight": "fig_pt/anatomy-borehole-light.html",
+  "title": "Que profundidade tem o furo?",
+  "caption": "Uma bomba de calor geotérmica de 8 kW com SPF de 4,3 retira 1,9 kW da rede e 6,1 kW do solo. O furo fornece isso à taxa de extração q do solo. Com os 50 W/m assumidos na aula, tem cerca de 123 m; em sedimento seco a 30 W/m cerca de 205 m, em granito húmido a 80 W/m cerca de 77 m. O intervalo de q é indicativo (VDI 4640); um ensaio de resposta térmica define o valor real. Os estratos são ilustrativos."
+ },
+ "en-ch07-10": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-eui.html",
+  "srcLight": "fig_pt/anatomy-eui-light.html",
+  "title": "De kBtu/ft² a kWh/m²",
+  "caption": "A intensidade de uso de energia do Federal Center South é dada em unidades norte-americanas: 20,3 kBtu/(ft²·ano). Um kBtu/ft² são 3,155 kWh/m², o que dá cerca de 64 kWh/(m²·ano). O objetivo e as poupanças na torre de arrefecimento e na caldeira são os impressos no diapositivo (Tradeline, 2012)."
+ },
+ "en-ch07-11": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-pellets.html",
+  "srcLight": "fig_pt/anatomy-pellets-light.html",
+  "title": "Pellets: um ano em caixas",
+  "caption": "Uma balança de plataforma com quatro caixas de um metro cúbico. Deite pellets e o mostrador lê a massa a 600 kg/m³; a leitura converte-a em calor a 4,6 kWh/kg numa caldeira de eficiência 0,90. A marca clara é a necessidade do ano para 8 000 kWh de calor: cerca de 1 930 kg, ou 3,2 m³."
+ },
+ "en-ch07-12": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-upac.html",
+  "title": "O procedimento segue a potência",
+  "caption": "Quatro degraus, da instalação mais pequena para cima: cada um tem mais painéis e pede mais burocracia. Aponte para um degrau para ler o procedimento. Confirmar cada limiar no Decreto-Lei n.º 15/2022 consolidado."
+ },
+ "en-ch07-13": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-roofs.html",
+  "title": "Solar na cobertura, cobertura a cobertura",
+  "caption": "Seis edifícios, um por cada linha da tabela da aula ao abrigo do artigo 10.º da EPBD. Aponte para uma cobertura para ler o limiar e a data. As datas são as impressas: confirmar os prazos e a transposição em vigor antes de citar."
+ },
+ "en-ch07-14": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-selfuse.html",
+  "srcLight": "fig_pt/anatomy-selfuse-light.html",
+  "title": "Autoconsumo",
+  "caption": "O autoconsumo é a parte da produção local usada no lote no mesmo período. Num dia ilustrativo de junho, limpo, uma cobertura de 4 kWp produz 23,2 kWh e a casa precisa de 12,4 kWh. Sem armazenamento, 25 % são autoconsumidos. Uma bateria de 5 kWh desloca o excedente do meio-dia para o fim do dia, subindo para 47 % e cobrindo 85 % da carga. O resto vai para a rede ou para uma comunidade de energia renovável (CER). O Apple Park e Friburgo são a mesma ideia em maior escala; os seus valores são os da aula, a confirmar."
+ },
+ "en-ch07-15": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-hydrogen.html",
+  "srcLight": "fig_pt/anatomy-hydrogen-light.html",
+  "title": "Hidrogénio ou bomba de calor",
+  "caption": "Um voltâmetro de Hofmann separa a água em dois volumes de hidrogénio por um de oxigénio. Gasto em hidrogénio, 1 kWh de eletricidade dá cerca de 20 g de H₂ (eletrolisador a 65 % sobre o PCI) e 0,59 kWh de calor numa caldeira a 90 %, antes das perdas de compressão e transporte. O mesmo kWh numa bomba de calor (SCOP 3) dá 3 kWh de calor, cerca de 5 vezes mais. Daí a regra da aula: nos edifícios, primeiro a eficiência e as bombas de calor. As eficiências são valores redondos ilustrativos."
+ },
+ "en-ch07-16": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-mix.html",
+  "srcLight": "fig_pt/anatomy-mix-light.html",
+  "title": "A eletricidade de Portugal, 2025",
+  "caption": "Cilindros de medição, um por fonte, cada um cheio até à sua parte dos 53,0 TWh que Portugal consumiu em 2025: hídrica 27 %, eólica 25 %, solar 11 %, biomassa 5 %, gás e importações 32 %. O cilindro largo empilha as quatro renováveis até 68 %. Valores impressos na aula (REN, 2026); as partes mudam todos os anos."
+ },
+ "en-ch10-00": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-compact.html",
+  "title": "As mesmas habitações, de duas formas",
+  "caption": "Espalhadas em casas ao longo de estradas longas, ou reunidas em poucos blocos, preservando o solo em redor."
+ },
+ "en-ch10-01": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-far.html",
+  "title": "FAR 1,5 num hectare",
+  "caption": "Uma banda de três pisos cobre metade do lote, uma torre de seis pisos um quarto e liberta 2 500 m² para árvores."
+ },
+ "en-ch10-02": {
+  "kind": "image",
+  "src": "img/ch10-comercio.jpg",
+  "title": "Praça do Comércio, Lisboa",
+  "alt": "Pessoas a atravessar a Praça do Comércio, em Lisboa, com a estátua de D. José I e o arco da Rua Augusta atrás.",
+  "caption": "A Praça do Comércio depois da requalificação: a praça ribeirinha, devolvida às pessoas.",
+  "credit": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon_Pra%C3%A7a_do_Com%C3%A9rcio_BW_2018-10-08_17-42-58.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-03": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-pmv.html",
+  "srcLight": "fig_pt/anatomy-pmv-light.html",
+  "title": "Seis fatores de conforto",
+  "caption": "Uma consola com os seis fatores como botões: temperatura do ar, temperatura radiante média, velocidade do ar e humidade no painel principal, que o edifício controla, e vestuário e atividade no painel da pessoa. O mostrador lê o voto médio previsto da ISO 7730 calculado a partir dos seis; a banda clara vai de −0,5 a +0,5. Experimente as salas da visita: uma parede fria com a mesma temperatura do ar, ou uma brisa num dia de verão."
+ },
+ "en-ch10-04": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-adaptive.html",
+  "srcLight": "fig_pt/anatomy-adaptive-light.html",
+  "title": "Conforto adaptativo numa alavanca",
+  "caption": "θc = 0,33 θrm + 18,8, feito máquina: o fulcro e os carros da alavanca estão colocados de modo que um grau no exterior move o carro de conforto 0,33 de grau, levando a banda da Categoria II (−4 K, +3 K). Porto (19 °C) e Lisboa (22 °C) são médias móveis assumidas; calcular as reais a partir dos dados diários do local.",
+  "hint": false
+ },
+ "en-ch10-05": {
+  "kind": "image",
+  "src": "img/ch10-palmhouse.jpg",
+  "title": "Uma estufa vitoriana",
+  "alt": "A Palm House de ferro e vidro em Kew Gardens, Londres, atrás de canteiros e relvado.",
+  "caption": "A Palm House de Kew Gardens, Londres: ferro e vidro a criar um clima para plantas tropicais. A aula não nomeia um edifício, pelo que este surge como exemplo do tipo.",
+  "credit": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-06": {
+  "kind": "image",
+  "src": "img/ch10-supertrees.jpg",
+  "title": "Gardens by the Bay, Singapura",
+  "alt": "O Supertree Grove em Gardens by the Bay, Singapura, visto de cima entre vegetação densa.",
+  "caption": "O Supertree Grove em Gardens by the Bay, visto de cima: a natureza como espaço público, para todos.",
+  "credit": "Mustang Joe",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore1.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0"
+ },
+ "en-ch10-07": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-treeview.html",
+  "title": "Uma vista para árvores: 7,96 dias",
+  "caption": "Os doentes cuja janela dava para árvores ficaram em média 7,96 dias; os virados para uma parede de tijolo, 8,70 dias."
+ },
+ "en-ch10-08": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-clt.html",
+  "title": "Tábuas coladas em cruz",
+  "caption": "Um painel de madeira lamelada cruzada, aberto pelas suas camadas. As tábuas de cada camada correm transversalmente às da inferior, o que dá ao painel resistência nas duas direções. O carbono fica armazenado enquanto a madeira durar; confirmar essa afirmação numa fonte de ciclo de vida."
+ },
+ "en-ch10-09": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-prospect.html",
+  "title": "Prospeto, refúgio, mistério e risco numa paisagem",
+  "caption": "Uma vista aberta, um recanto abrigado, um caminho que curva e uma plataforma sobre um desnível."
+ },
+ "en-ch10-10": {
+  "kind": "image",
+  "src": "img/ch10-ktph.jpg",
+  "title": "Khoo Teck Puat Hospital, Singapura",
+  "alt": "Terraços transbordantes de plantas entre os blocos de enfermarias do Khoo Teck Puat Hospital, em Singapura.",
+  "caption": "Terraços plantados entre as torres de enfermarias do Khoo Teck Puat Hospital: o verde para onde todas as enfermarias olham.",
+  "credit": "KTPH",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KTPH_Tower_B_and_C.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-11": {
+  "kind": "image",
+  "src": "img/ch10-sde4.jpg",
+  "title": "SDE4, Universidade Nacional de Singapura",
+  "alt": "O edifício SDE4 da Universidade Nacional de Singapura, com a sua cobertura profunda, visto para lá de uma grande árvore.",
+  "caption": "O SDE4 em fevereiro de 2020: uma cobertura profunda sobre pisos abertos e uma árvore à porta. A afirmação de balanço nulo ainda precisa de ser confirmada na monitorização publicada.",
+  "credit": "Joshua Rommel Hayag Vargas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NUS_SDE4,_February_2020.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-12": {
+  "kind": "image",
+  "src": "img/ch10-spheres.jpg",
+  "title": "As Amazon Spheres, Seattle",
+  "alt": "As cúpulas de vidro e aço das Amazon Spheres, no centro de Seattle, vistas da Sexta Avenida.",
+  "caption": "As Amazon Spheres vistas da Sexta Avenida, abril de 2020: uma estufa de trabalho mantida quente e húmida de dia.",
+  "credit": "SounderBruce",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-13": {
+  "kind": "image",
+  "src": "img/ch10-bosco.jpg",
+  "title": "Bosco Verticale no horizonte de Milão",
+  "alt": "O horizonte de Milão com a Torre UniCredit e, à direita, uma torre escura do Bosco Verticale com as suas árvores.",
+  "caption": "O horizonte de Milão. A torre escura à direita é o Bosco Verticale: a esta distância, as suas 800 árvores leem-se como uma mudança na cor do edifício.",
+  "credit": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Milan_skyline_with_Unicredit_Tower_and_Bosco_Verticale.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-14": {
+  "kind": "image",
+  "src": "img/ch10-jewel.jpg",
+  "title": "O Rain Vortex no Jewel Changi",
+  "alt": "Uma coluna de água a cair pela cúpula de vidro do Jewel Changi Airport para uma plantação em socalcos, com um comboio a passar atrás.",
+  "caption": "O Rain Vortex no Jewel Changi, a cair pelo meio da floresta em socalcos: a água mascara o ruído e arrefece.",
+  "credit": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-15": {
+  "kind": "image",
+  "src": "img/ch10-eastgate.jpg",
+  "title": "Eastgate Centre, Harare",
+  "alt": "O Eastgate Centre, em Harare: longos blocos de betão muito texturados sob uma fila de chaminés.",
+  "caption": "O Eastgate Centre, Harare: fachadas pesadas e texturadas para a massa térmica e uma linha de chaminés na cobertura que ventilam o edifício com ar noturno.",
+  "credit": "David Brazier",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-16": {
+  "kind": "image",
+  "src": "img/ch10-calacademy.jpg",
+  "title": "A cobertura viva da California Academy of Sciences",
+  "alt": "A cobertura verde e ondulada da California Academy of Sciences, com claraboias redondas nas cúpulas plantadas.",
+  "caption": "Plantas autóctones ondulam sobre as cúpulas, com claraboias que abrem para ventilar as salas por baixo.",
+  "credit": "Carol M. Highsmith",
+  "license": "Domínio público",
+  "page": "https://commons.wikimedia.org/wiki/File:Living_roof_at_the_California_Academy_of_Sciences.jpg"
+ },
+ "en-ch10-17": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-swale.html",
+  "title": "Uma rua que retém a chuva",
+  "caption": "Uma fatia de rua verde: a faixa de rodagem liberta a escorrência pelo lancil para uma vala plantada, e o passeio fica ao lado. Aponte para cada faixa. A vala torna a água visível e a rua mais verde."
+ },
+ "en-ch10-18": {
+  "kind": "image",
+  "src": "img/ch10-highline.jpg",
+  "title": "A High Line, Nova Iorque",
+  "alt": "Gramíneas altas e arbustos na High Line, em Nova Iorque, com torres em redor.",
+  "caption": "Plantação de aspeto espontâneo na High Line, acima da rua, com as torres da cidade em redor.",
+  "credit": "U.S. Department of Agriculture",
+  "license": "Domínio público",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_City_High_Line_-_Urban_Forestry_-_20150917-OSEC-LSC-0039_(21418099778).jpg"
+ },
+ "en-ch10-19": {
+  "kind": "image",
+  "src": "img/ch10-batignolles.jpg",
+  "title": "Parc Clichy-Batignolles, Paris",
+  "alt": "Cerejeiras em flor num relvado do Parc Clichy-Batignolles, em Paris, com habitação atrás.",
+  "caption": "O Parc Clichy-Batignolles na primavera, o verde partilhado com habitação densa em redor.",
+  "credit": "Contrepoints.Org",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cerisiers_en_fleur_au_Parc_Martin_Luther_King_(Clichy-Batignolles).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-20": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-green25.html",
+  "title": "Um lote de 2 000 m²",
+  "caption": "Um lote de 2 000 m² com uma regra de 25 %: pelo menos um quarto, 500 m², tem de ficar plantado; o edifício, os percursos e o estacionamento repartem o resto."
+ },
+ "en-ch04-h-2. Forma e orientação": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-formfactor.html",
+  "title": "Volumes iguais, peles desiguais",
+  "caption": "Face ao cubo a 100 %, uma forma de cúpula perde cerca de 76 %, as mais facetadas 117 a 126 %."
+ },
+ "en-ch04-h-3.1 Uma pala dá duas estações": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-twosuns.html",
+  "title": "Uma pala, duas estações",
+  "caption": "O sol de junho a 73° para no peitoril, o sol de dezembro a cerca de 27° chega ao fundo da sala."
+ },
+ "en-ch04-h-4.1 A profundidade segue o alcance do vento": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-depthrule.html",
+  "title": "Até onde chega o vento",
+  "caption": "Vãos nas duas fachadas levam o ar até 5 × H, vãos num só lado fazem-no voltar a cerca de 6 m."
+ },
+ "en-ch04-h-5. Disponibilidade de água": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-fourstores.html",
+  "title": "Quatro reservas de água",
+  "caption": "As quatro reservas da quinta, com a área proporcional ao volume: cisterna de cerca de 30 m³, piscina de 100, tanque de 400 e a estação de tratamento por dia."
+ },
+ "en-ch04-h-6. A massa térmica e os seus ganhos": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-gains.html",
+  "title": "Três formas de o sol aquecer",
+  "caption": "Três formas de o sol aquecer um edifício: direta no pavimento, indireta por uma parede de Trombe, separada numa estufa."
+ },
+ "en-ch04-h-7. Envolvente, orientação e zonamento": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-retrofit.html",
+  "title": "O bloco antes e depois",
+  "caption": "Um bloco dos anos 1950–70 antes e depois: de 160 para 115 kWh/(m²·ano), menos 28 %, e a ventilação passa a ser o maior fluxo."
+ },
+ "en-ch02-h-4.1 Onde se situa Lisboa no diagrama de Givoni": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-lisbonyear.html",
+  "srcLight": "fig_pt/anatomy-lisbonyear-light.html",
+  "title": "Gago Coutinho: doze meses de temperatura",
+  "caption": "Uma bancada de doze medidores com as normais do IPMA para Lisboa / Gago Coutinho, 1991–2020: cada manga vai da mínima média à máxima média, e um colar e um mostrador leem a média. É apenas o eixo da temperatura do diagrama de Givoni: a folha do IPMA não dá humidade, pelo que os doze pontos ainda precisam dessa fonte."
+ },
+ "en-ch01-34": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-drawer.html",
+  "title": "Uma gaveta de 21 referências por completar",
+  "caption": "21 fichas para 21 atribuições sem entrada completa e uma bobina para um crédito de filme por verificar. Retirar as entradas das notas do curso."
+ },
+ "en-ch02-16": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-shelf.html",
+  "title": "Mantidas, verificadas e à parte",
+  "caption": "As fontes do capítulo numa prateleira: Oke et al. (2017) está verificado, Santos e Trigo ficam à parte até as referências estarem completas."
+ },
+ "en-ch03-10": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-slips.html",
+  "title": "O que falta a cada entrada",
+  "caption": "Cinco fichas, quatro campos cada: autor, ano, título, editora ou publicação. Uma moldura vazia é o que falta à entrada."
+ },
+ "en-ch05-06": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-sources.html",
+  "title": "Fontes creditadas, não listadas",
+  "caption": "Fontes creditadas nos diapositivos, mas não na lista: o manual de refletividade, os créditos de imagem e um gráfico de custos sem fonte indicada."
+ },
+ "en-ch10-21": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-pigeonholes.html",
+  "title": "24 fichas por completar",
+  "caption": "24 cacifos para 24 atribuições sem entrada completa: uma lista a completar a partir das notas do curso antes da citação final."
+ },
+ "en-ch03-i-ptmap": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-ptmap.html",
+  "srcLight": "fig_pt/anatomy-ptmap-light.html",
+  "title": "O país como quadro de pinos",
+  "caption": "Portugal continental no contorno dos mapas da aula, um pino por lugar, com altura igual aos graus-dia dos diapositivos. A manga num pino marca uma faixa quando a aula só dá um intervalo. Valores a partir de Gonçalves e Graça (2004), anteriores ao zonamento actual.",
+  "hint": false
+ },
+ "en-ch03-i-pegs": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-pegs.html",
+  "srcLight": "fig_pt/anatomy-pegs-light.html",
+  "title": "Nove zonas, oito sistemas",
+  "caption": "As colunas vão de norte a sul, como na numeração da aula. Um pino significa que a aula da zona indica o sistema; a régua à direita conta as zonas de cada fila. A massa conta quando a aula refere massa, armazenamento ou paredes pesadas.",
+  "hint": false
+ },
+ "en-ch03-i-zonehouse": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-zonehouse.html",
+  "srcLight": "fig_pt/anatomy-zonehouse-light.html",
+  "title": "Uma casa, nove regulações",
+  "caption": "A espessura das paredes representa a massa, a capa exterior o isolamento, a janela o ganho, o beiral o sombreamento. O tanque marca a água, a tomada e o traço os tubos enterrados, o vão lateral a ventilação cruzada, a chaminé a ventilação notura. É uma leitura didática dos diapositivos, não uma especificação.",
+  "hint": false
+ },
+ "en-ch03-i-walls": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-walls.html",
+  "srcLight": "fig_pt/anatomy-walls-light.html",
+  "title": "Pedra e terra, a mesma espessura",
+  "caption": "Paredes exteriores à escala real, no ponto médio de cada intervalo: granito da Beira com cerca de 1 m na serra e 0,6–0,7 m noutras zonas, taipa com 0,55–0,60 m no Alentejo e 0,45–0,60 m no Algarve. Valores citados nos modelos da Architecture Advisor PT.",
+  "hint": false
+ },
+ "en-ch01-h-4.6 Cascais e o Baixo Vouga: a costa portuguesa": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-baixovouga.html",
+  "title": "O Baixo Vouga: terra atrás do dique",
+  "caption": "Uma planície costeira baixa num bloco, a partir do Baixo Vouga Lagunar: a água, o dique e os campos atrás dele, com a vala de drenagem, a casa das bombas e a quinta. Aponte ao longo da figura para escolher um cenário de 2100 (+44, +56 ou +77 cm, medianas globais do IPCC): o mar sobe pelo dique enquanto a terra atrás dele fica baixa. As alturas estão exageradas."
+ },
+ "en-ch03-h-1.2 Oito climas, oito soluções": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-overhang.html",
+  "title": "Uma habitação na falésia sob a saliência de rocha",
+  "caption": "Uma habitação na falésia sob a sua saliência de rocha: o sol baixo de inverno chega às casas, o sol alto de verão fica de fora."
+ },
+ "en-ch10-h-2.4 Conforto adaptativo: as pessoas ajustam-se à estação": {
+  "kind": "figure",
+  "src": "fig_pt/hairline-adaptive.html",
+  "title": "Conforto adaptativo",
+  "caption": "Quando a média móvel exterior aquece, a temperatura interior confortável sobe com ela, dentro de uma banda."
+ },
+ "en-ch08-01": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-lux.html",
+  "srcLight": "fig_pt/anatomy-lux-light.html",
+  "title": "Quantos lux?",
+  "caption": "Os lux de que uma tarefa precisa, em escala logarítmica, porque o olho nota passos de cerca de 1,5. Os valores vêm da EN 12464-1, tal como listados pela Signify (n.d.), e da escala da CIE no Neufert. Confirme a tabela para a sua tarefa na EN 12464-1:2021."
+ },
+ "en-ch09-00": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-rt.html",
+  "srcLight": "fig_pt/anatomy-rt-light.html",
+  "title": "Quanto tempo soa uma sala",
+  "caption": "Tempo de reverberação, como impresso nos diapositivos: as naves de pedra soam durante muitos segundos, as salas de concerto cerca de dois, e uma sala de aula deve ficar nos 0,6 s. Os valores misturam salas vazias e ocupadas, por isso compare o que é comparável."
+ },
+ "en-ch09-05": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-limits.html",
+  "srcLight": "fig_pt/anatomy-limits-light.html",
+  "title": "Limites de som, Portugal e Polónia",
+  "caption": "Os limites nos edifícios, como impressos nos diapositivos. No isolamento a sons aéreos (D, R') mais é melhor; no impacto (L') menos é melhor, e a Polónia exige menos 5 dB do que Portugal. Confirme o RRAE consolidado e a PN-B-02151-3 antes de citar."
+ },
+ "en-ch09-06": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-seats.html",
+  "srcLight": "fig_pt/anatomy-seats-light.html",
+  "title": "Lugares, sala a sala",
+  "caption": "Número de lugares das salas da aula, em escala logarítmica. Os valores vêm de Beranek, Metalocus, The Plan, Philharmonie de Paris, Kahle Acoustics e Las Vegas Review-Journal; o da Walt Disney é o habitualmente publicado."
+ },
+ "en-ch08-00": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-oculus.html",
+  "srcLight": "fig_pt/anatomy-oculus-light.html",
+  "title": "Uma abertura, um feixe que se move",
+  "caption": "Uma abertura de cerca de 9 m é a única luz do Panteão. A hora faz a mancha de sol atravessar o pavimento e subir a parede, aqui para um equinócio à latitude de Roma (41,9° N). As proporções do tambor são ilustrativas. As fontes estão na nota acima."
+ },
+ "en-ch08-02": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-daylight.html",
+  "srcLight": "fig_pt/anatomy-daylight-light.html",
+  "title": "O que a janela dá e o que a lâmpada acrescenta",
+  "caption": "E = FLN × E₀. Sob um céu encoberto de 10 000 lx (assumido), um fator de luz natural de 2 % dá 200 lx na secretária, e a lâmpada acrescenta 300 lx para chegar aos 500 lx de um escritório. A 5 % a janela chega sozinha. A altura da janela desenhada é ilustrativa."
+ },
+ "en-ch08-03": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-windows.html",
+  "srcLight": "fig_pt/anatomy-windows-light.html",
+  "title": "Quanto vidro exige a lei",
+  "caption": "O art. 71.º do RGEU exige pelo menos 1/10 do pavimento e nunca menos de 1,08 m²; o § 57 das WT polacas exige 1:8. Um quarto de 12 m² precisa de 1,20 m² em Portugal e 1,50 m² na Polónia. São mínimos legais. Os vidros estão à escala entre si. Confirme as novas WT polacas, em vigor desde 20 de setembro de 2026."
+ },
+ "en-ch08-04": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-sections.html",
+  "srcLight": "fig_pt/anatomy-sections-light.html",
+  "title": "O corte molda a luz",
+  "caption": "A mesma sala com quatro cortes: janela lateral, janelas dos dois lados, clerestório e luz zenital. A luz lateral cai depressa, dois lados aplanam a curva, um clerestório chega mais fundo e a luz zenital é uniforme. As curvas são formas ilustrativas segundo VELUX (2014), e cada edifício desta secção é uma variação de uma delas."
+ },
+ "en-ch08-05": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-lamplabel.html",
+  "srcLight": "fig_pt/anatomy-lamplabel-light.html",
+  "title": "Lúmenes por watt e a etiqueta da UE",
+  "caption": "Uma lâmpada de 800 lm com diferentes eficácias. A incandescente, a 13 lm/W, consome 60 W; um LED de 9 W chega aos 89 lm/W, apenas classe F. Classes do Regulamento Delegado (UE) 2019/2015, Anexo II."
+ },
+ "en-ch08-06": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-skyglow.html",
+  "srcLight": "fig_pt/anatomy-skyglow-light.html",
+  "title": "As estrelas que estamos a perder",
+  "caption": "O brilho do céu aumentou cerca de 9,6 % ao ano entre 2011 e 2022 (Kyba et al., 2023), o que dá cerca de 2,7 vezes em onze anos. O número de estrelas no disco desce com esse brilho, a título ilustrativo; o estudo mede a visibilidade das estrelas por contagens a olho nu."
+ },
+ "en-ch09-01": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-dbadd.html",
+  "srcLight": "fig_pt/anatomy-dbadd-light.html",
+  "title": "Os decibéis somam-se como energia",
+  "caption": "L = 10 log Σ 10^(Lᵢ/10). Duas fontes iguais somam 3 dB e dez somam 10 dB, por isso duas ventoinhas de 60 dB dão 63 dB, longe dos 120 dB. É um exemplo resolvido da aula."
+ },
+ "en-ch09-02": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-echo.html",
+  "srcLight": "fig_pt/anatomy-echo-light.html",
+  "title": "Quando uma reflexão se torna eco",
+  "caption": "A 343 m/s, o som demora 0,1 s a chegar a uma parede a 17 m e a voltar, e a partir desse atraso o ouvido ouve uma repetição separada. Abaixo disso, a reflexão funde-se com o som como reverberação. Os 0,1 s são um valor arredondado."
+ },
+ "en-ch09-03": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-sabine.html",
+  "srcLight": "fig_pt/anatomy-sabine-light.html",
+  "title": "Sabine: painéis contra a reverberação",
+  "caption": "T = 0,161 V/A numa sala de aula de 10 × 8 × 3 m (240 m³). Com α = 0,8 (valor assumido), cobrir os 80 m² do teto dá A = 64 m² e T de cerca de 0,6 s; cobrir um quarto deixa cerca de 2,4 s. O exemplo só conta o teto."
+ },
+ "en-ch09-04": {
+  "kind": "figure",
+  "src": "fig_pt/anatomy-masslaw.html",
+  "srcLight": "fig_pt/anatomy-masslaw-light.html",
+  "title": "A lei da massa",
+  "caption": "R ≈ 20 log(m·f) − 47. Cada duplicação da massa acrescenta cerca de 6 dB em teoria, e muitas vezes perto de 5 dB na prática, pelo dobro do peso. O mostrador está a 500 Hz. É uma estimativa idealizada para um só pano; um pano duplo pode acrescentar 15 a 20 dB."
+ }
+}

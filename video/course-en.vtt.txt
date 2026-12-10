@@ -1,0 +1,166 @@
+WEBVTT
+
+00:00:00.432 --> 00:00:04.273
+Environmental Comfort and Energy
+Efficiency is a required course at the
+
+00:00:04.273 --> 00:00:07.313
+Lisbon School of Architecture
+of Universidade de Lisboa.
+
+00:00:07.313 --> 00:00:12.463
+It is taught every year, in every
+semester, and carries 6 ECTS credits.
+
+00:00:13.313 --> 00:00:17.063
+This course examines how the
+local climate and its evolution,
+
+00:00:17.093 --> 00:00:20.103
+energy resources and
+architectural practice relate.
+
+00:00:20.213 --> 00:00:23.623
+Students learn to analyze
+the climate of a site.
+
+00:00:23.932 --> 00:00:27.133
+Then they translate it into design
+decisions, about orientation,
+
+00:00:27.133 --> 00:00:30.063
+envelope, materials,
+passive systems and renewable energy.
+
+00:00:30.293 --> 00:00:34.173
+Those decisions reduce a building's
+operational and embodied carbon,
+
+00:00:34.173 --> 00:00:36.863
+under high energy efficiency.
+
+00:00:37.713 --> 00:00:41.493
+The course also covers indoor comfort:
+thermal, luminous,
+
+00:00:41.493 --> 00:00:43.023
+acoustic and architectural.
+
+00:00:43.879 --> 00:00:45.589
+The schedule has eleven lectures.
+
+00:00:45.879 --> 00:00:48.869
+It opens with climate
+evolution and energy resources,
+
+00:00:49.259 --> 00:00:52.249
+then climate analysis and
+bioclimatic architecture.
+
+00:00:52.539 --> 00:00:55.489
+Lectures four and five
+cover passive systems.
+
+00:00:55.639 --> 00:01:00.989
+Active systems and NZEB come next,
+then renewable energy.
+
+00:01:01.099 --> 00:01:06.769
+Lighting, acoustics and comfort follow,
+and the last lecture covers AI tools.
+
+00:01:07.646 --> 00:01:10.406
+Lecture one defines
+comfort with four values.
+
+00:01:10.406 --> 00:01:14.586
+Twenty to twenty six degrees Celsius,
+forty to sixty percent humidity,
+
+00:01:14.586 --> 00:01:17.176
+three hundred lux and
+thirty five decibels.
+
+00:01:18.013 --> 00:01:21.243
+By the end, students will
+be able to do six things.
+
+00:01:21.333 --> 00:01:24.903
+Analyze the local climate
+and its evolution,
+
+00:01:25.253 --> 00:01:28.683
+and assess a site's climate risk,
+using proxies, instruments,
+
+00:01:28.893 --> 00:01:31.463
+models and projections,
+in the Climate Advisor app.
+
+00:01:31.853 --> 00:01:35.403
+Apply passive design strategies,
+using the Architecture Advisor PT app.
+
+00:01:35.653 --> 00:01:39.713
+Assess renewable energy and active
+systems as a supplement to passive design,
+
+00:01:39.713 --> 00:01:42.413
+along with material
+and structural choices,
+
+00:01:42.413 --> 00:01:46.643
+using the Construction Advisor PT app.
+
+00:01:47.546 --> 00:01:50.066
+Understand a building's
+light and noise comfort,
+
+00:01:50.066 --> 00:01:55.336
+and the comforts of architectural spaces,
+using the Field Advisor PT app.
+
+00:01:55.526 --> 00:01:59.706
+Communicate design decisions with
+reference to current standards and
+
+00:01:59.706 --> 00:02:00.356
+literature.
+
+00:02:00.626 --> 00:02:05.006
+Perceive comfort in architecture through
+people's connection with nature in the
+
+00:02:05.006 --> 00:02:06.096
+spaces they use.
+
+00:02:06.946 --> 00:02:08.676
+The grade has three components.
+
+00:02:09.206 --> 00:02:10.736
+Design deliverables
+count for fifty percent.
+
+00:02:10.966 --> 00:02:13.036
+Classroom surveys count
+for thirty percent.
+
+00:02:13.346 --> 00:02:17.116
+The final exam, in the last class,
+counts for twenty percent.
+
+00:02:17.406 --> 00:02:21.396
+It is a quiz on all topics,
+and every quiz runs on Moodle.
+
+00:02:21.486 --> 00:02:23.236
+Late work impacts the grade.
+
+00:02:24.079 --> 00:02:28.299
+The course leads from the analysis of
+the local climate to design decisions,
+
+00:02:28.299 --> 00:02:31.729
+for less carbon under
+high energy efficiency.
+

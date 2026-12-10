@@ -1,0 +1,130 @@
+{
+ "en-ch02-00": {
+  "kind": "figure",
+  "src": "fig/hairline-escalas.html",
+  "title": "Three nested scales",
+  "caption": "The region, the valley with its village and the plot with its house; point at one and it lifts."
+ },
+ "en-ch02-01": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-regions.html",
+  "title": "One country, four climates",
+  "caption": "Poland as four pieces of ground: the Baltic strip in the north, the Atlantic northwest, the continental southeast and the mountains in the south. Point at one."
+ },
+ "en-ch02-02": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-warming.html",
+  "title": "Every season warmer",
+  "caption": "Seasonal mean temperature in Poland, 1961–1990 in the left column of each pair and 2011–2020 in the right: winter −1.9 → −0.2 °C, the year 7.5 → 9.1 °C, summer 16.6 → 18.5 °C."
+ },
+ "en-ch02-03": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-2024.html",
+  "title": "A normal year, three answers",
+  "caption": "Three rain gauges against a dashed rail at 100 % of the 1991–2020 normal: Słubice 127.9 %, Poland as a whole 99.4 %, Białystok 72.9 %, all in 2024."
+ },
+ "en-ch02-04": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-rain.html",
+  "title": "Rain triples toward the mountains",
+  "caption": "Annual rain at seven stations, from Poznań (539 mm) to Kasprowy Wierch (1,764–1,991 mm, drawn at its middle). Point at a gauge to read its value."
+ },
+ "en-ch02-05": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-snow.html",
+  "title": "Weeks of snow, or months",
+  "caption": "Days with snow cover a year, as slabs: Łeba 36, Hel 39, Kraków 39, Warsaw 48, Białystok 55, Zakopane 179, Kasprowy Wierch 216."
+ },
+ "en-ch02-06": {
+  "kind": "figure",
+  "src": "fig/anatomy-sunshine.html",
+  "srcLight": "fig/anatomy-sunshine-light.html",
+  "title": "Sunshine hours and energy",
+  "caption": "A small station: on the left a Campbell–Stokes recorder, whose glass ball burns a trace on the card while direct radiation exceeds 120 W/m²; on the right a pyranometer wired to a logger that adds up the energy in kWh/m². Move the pointer through the day and switch between a clear day (key 1) and passing cloud (key 2): the trace breaks up far more than the energy falls. Illustrative model of a summer day."
+ },
+ "en-ch02-07": {
+  "kind": "figure",
+  "src": "fig/hairline-rosa.html",
+  "title": "A wind rose",
+  "caption": "Each petal points to where the wind comes from and is as long as that wind is frequent; point at one."
+ },
+ "en-ch02-08": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-wind.html",
+  "title": "Three wind-load zones",
+  "caption": "Basic wind pressure in the national annex: zone I about 0.30 kN/m² (22 m/s), zone II on the Baltic coast about 0.42 kN/m² (26 m/s). Zone III, in the mountains, rises with altitude and is drawn dashed."
+ },
+ "en-ch02-09": {
+  "kind": "figure",
+  "src": "fig/anatomy-coldwall.html",
+  "srcLight": "fig/anatomy-coldwall-light.html",
+  "title": "A cold wall in a warm room",
+  "caption": "The air reads 22 °C throughout, but a black-globe thermometer also sees the surfaces. With 5 °C outside, a bare brick wall (U ≈ 2.7) has its inner face at about 16 °C, the lecture's example. Near it the room feels like 21.0 °C. With 120 mm of insulation, U falls to 0.26, the face warms to 21.4 °C and the room feels like 21.9 °C in the same air. Rsi 0.13 (ISO 6946); operative temperature is taken as the mean of air and radiant at low air speed; the view factor is illustrative."
+ },
+ "en-ch02-10": {
+  "kind": "figure",
+  "src": "fig/hairline-solo.html",
+  "title": "Three surfaces under the same sun",
+  "caption": "Lime wash reflects, paving heats up, planting cools; each one's thermometer shows it."
+ },
+ "en-ch02-11": {
+  "kind": "figure",
+  "src": "fig/hairline-ventilacao.html",
+  "title": "Night ventilation",
+  "caption": "By day the mass stores the heat; at night the windows open and the heat crosses the room and leaves."
+ },
+ "en-ch02-12": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-flood.html",
+  "title": "Floods have return periods",
+  "caption": "The ISOK maps of Wody Polskie show the flooded area for three return periods, 10, 100 and 500 years; the water columns grow with the logarithm of the period."
+ },
+ "en-ch03-00": {
+  "kind": "figure",
+  "src": "fig/hairline-overhang.html",
+  "title": "A cliff dwelling under its rock overhang",
+  "caption": "The low winter sun reaches the houses, the high summer sun is kept off them."
+ },
+ "en-ch03-01": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-wt60.html",
+  "title": "WT §13: a block its own height away",
+  "caption": "A house with one window and a neighbour's block. The dashed line rises at 45° from the sill: while the block stays under it, it stands at least its own height away. Move the pointer along the street to slide the block; the slider sets its height."
+ },
+ "en-ch03-02": {
+  "kind": "figure",
+  "src": "fig/hairline-matmata.html",
+  "title": "A house dug into the ground",
+  "caption": "Through the year the surface swings from cold to hot, three meters down it hardly moves."
+ },
+ "en-ch03-03": {
+  "kind": "figure",
+  "src": "fig/hairline-fontes.html",
+  "title": "People, equipment and sun all heat a room",
+  "caption": "A load to remove in summer, an asset to keep in winter. The sun's heat is free."
+ },
+ "en-ch03-04": {
+  "kind": "figure",
+  "src": "fig/hairline-schorge.html",
+  "title": "A classroom cooled without machines",
+  "caption": "Cool air enters low, rises through a perforated ceiling and leaves under a lifted roof."
+ },
+ "en-ch03-05": {
+  "kind": "figure",
+  "src": "fig/hairline-riversdale.html",
+  "title": "The brief, as a site",
+  "caption": "Murcutt’s climate brief for Riversdale, as a model of the site: a hill for shelter, the eucalyptus forest, the long building under wide eaves, and the farmland. Point at each to read what the brief says of it. Check the figures against the architect’s published notes."
+ },
+ "en-ch03-06": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-stove.html",
+  "title": "From smoke hut to central stove",
+  "caption": "The same log cottage three times: the smoke hut with no chimney, the black-and-white-room house with its chimney over the black room, and the house built round one central masonry stove."
+ },
+ "en-ch03-07": {
+  "kind": "figure",
+  "src": "fig/hairline-pl-vernacular.html",
+  "title": "Three belts, three houses",
+  "caption": "The Kashubian house of the coast, half-timbered under steep thatch; the Kurpie cottage of the lowlands, a log box round a central stove; the Lemko chyża of the mountains, one long row under a roof that reaches almost to the ground."
+ }
+}

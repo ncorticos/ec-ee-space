@@ -1,0 +1,1036 @@
+{
+ "en-ch01-00": {
+  "kind": "figure",
+  "src": "fig/hairline-atoll.html",
+  "title": "Tuvalu: the sea rises, the islets grow",
+  "caption": "Tuvalu's islets on their reef ring. Point across the figure to pick a year (1971, 1993 or 2014): the sea climbs the islets' flanks, yet each islet's sand fringe widens. Sea level and land area do not move together. Heights are exaggerated."
+ },
+ "en-ch01-01": {
+  "kind": "figure",
+  "src": "fig/anatomy-overshoot.html",
+  "srcLight": "fig/anatomy-overshoot-light.html",
+  "title": "Overshoot day",
+  "caption": "A desk year-wheel for 2026. Pick the world or Portugal: the sweep arm stops on its overshoot day (30 July, 7 May) and the bright arc to 31 December is the part of the year lived on credit. The discs stand as tall as the Earths used, 365 days divided by the day of overshoot: 1.73 for the world."
+ },
+ "en-ch01-02": {
+  "kind": "figure",
+  "src": "fig/anatomy-drivers.html",
+  "srcLight": "fig/anatomy-drivers-light.html",
+  "title": "Drivers of climate change",
+  "caption": "A rail ruled in years on a logarithmic scale, 1 to 100 000, with one rider per driver: placed at its timescale, as tall as its effect. The gate marks the recent change, decades to a century and about as large as the observed warming. Pick a rider and it is measured against the gate: the sun is too small, volcanoes too brief, orbital cycles too slow; only greenhouse gases fit. Heights are schematic, not measured forcings."
+ },
+ "en-ch01-03": {
+  "kind": "figure",
+  "src": "fig/hairline-greenhouse.html",
+  "title": "The greenhouse effect as a pane of glass",
+  "caption": "The atmosphere as a pane of glass over the ground. Point at the ground to lift the pane off: the heat escapes and the thermometer falls from +15 °C to −18 °C. Point at the pane to put it back. The 33 °C between the two is the greenhouse effect."
+ },
+ "en-ch01-04": {
+  "kind": "figure",
+  "src": "fig/anatomy-gwp.html",
+  "srcLight": "fig/anatomy-gwp-light.html",
+  "title": "Global warming potential",
+  "caption": "A beam balance: one kilogram of a gas sealed in the vial on the right, CO₂ weights of 100, 10 and 1 kg stacked on the left until the beam is level. It takes 1 kg for CO₂, about 28 kg for methane (27.0 to 29.8 on the lecture) and 273 kg for nitrous oxide: a trace gas can count for far more than its share of the air."
+ },
+ "en-ch01-05": {
+  "kind": "figure",
+  "src": "fig/hairline-carbon.html",
+  "title": "Tree, fire and timber",
+  "caption": "Three fates of wood, each with four blocks of carbon. Point at the tree: it draws its carbon down from the air, one block at a time. Point at the fire: the carbon goes back to the air at once. Point at the planks: the carbon stays for as long as the timber lasts."
+ },
+ "en-ch01-06": {
+  "kind": "figure",
+  "src": "fig/hairline-stock.html",
+  "title": "The stock, not the year",
+  "caption": "Four columns stand for the stock of CO₂ each region has put in the air. From the far end: the United States with Europe, China, India, the rest of the world. Move across the figure from 1950 to 2022: nothing ever comes down, because past emissions still count. Heights are illustrative; take real values from the Global Carbon Project."
+ },
+ "en-ch01-07": {
+  "kind": "figure",
+  "src": "fig/anatomy-co2.html",
+  "srcLight": "fig/anatomy-co2-light.html",
+  "title": "CO₂ in your lifetime",
+  "caption": "A dial gauge whose plunger rides a cam: the cam's height under the plunger is the CO₂ concentration of the year at the index, on the straight-line trend through the Mauna Loa means for 2004 (377.70 ppm) and 2023 (421.08 ppm). The dial's zero is 280 ppm, pre-industrial; the bright mark is 40 % above 2004. Slide to 2071: about 531 ppm, a linear projection, not a forecast."
+ },
+ "en-ch01-08": {
+  "kind": "figure",
+  "src": "fig/hairline-eight.html",
+  "title": "Eight datasets, one answer",
+  "caption": "Eight rods, one for each dataset behind the 2025 figure. All reach the same level, 1.44 °C above 1850–1900, and the top collar marks the ±0.13 °C around it. Point at a rod: each institution’s record names the same value."
+ },
+ "en-ch01-09": {
+  "kind": "figure",
+  "src": "fig/hairline-landsea.html",
+  "title": "Land warms faster than the sea",
+  "caption": "A block of land and a block of sea, both raised as the record advances. Move across the figure from 1850 to 2024: the two rise together, and the land pulls ahead. Cities are on land, so design for the faster one. Heights are illustrative; the series are Berkeley Earth and HadSST."
+ },
+ "en-ch01-10": {
+  "kind": "figure",
+  "src": "fig/hairline-seaice.html",
+  "title": "Sea ice and the albedo feedback",
+  "caption": "Pack ice on the Arctic sea, with a thermometer in the water. Move the pointer over the ice to melt the floes near it: each floe lost leaves dark water that takes in more sun, so the water warms and more ice melts."
+ },
+ "en-ch01-11": {
+  "kind": "figure",
+  "src": "fig/hairline-glacier.html",
+  "title": "A glacier in four repeat photographs",
+  "caption": "One valley, four repeat photographs. Point across the figure to pick 1938, 1998, 2019 or 2021: the ice pulls back up its slope and thins, and the lake basin at its foot opens, as in the Grinnell Glacier series. Not to scale."
+ },
+ "en-ch01-12": {
+  "kind": "image",
+  "src": "img/ch01-venezuela.jpg",
+  "title": "La Corona, Venezuela, February 2024",
+  "alt": "Sentinel-2 satellite image of La Corona in the Venezuelan Andes on 14 February 2024; a red line marks the glacier's extent in March 1985 around the small patch of ice that remains.",
+  "caption": "What is left of the ice on La Corona (the Humboldt glacier) in February 2024, inside the red outline of its 1985 extent.",
+  "credit": "European Union, Copernicus Sentinel-2 imagery",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:The_decline_of_glaciers_in_Venezuela_(Copernicus_2024-05-10).jpg"
+ },
+ "en-ch01-13": {
+  "kind": "figure",
+  "src": "fig/anatomy-vapour.html",
+  "srcLight": "fig/anatomy-vapour-light.html",
+  "title": "Warm air holds more water",
+  "caption": "A sealed jar of water on a hot plate. A manometer reads the saturation vapor pressure, which rises from 6.1 hPa at 0 °C to 56 hPa at 35 °C (Magnus formula, WMO 2018), and dots stand for the vapor. Each extra kelvin adds about 6.4 % near 15 °C and 6.0 % near 25 °C. That is the Clausius–Clapeyron scale behind the lecture’s rounded 7 %, and the reason a warmer atmosphere releases heavier rain."
+ },
+ "en-ch01-14": {
+  "kind": "image",
+  "src": "img/ch01-treerings.jpg",
+  "title": "Tree rings: a calendar you can read",
+  "alt": "A polished cross-section of a very old tree trunk, its growth rings running from the center to the bark.",
+  "caption": "The cross-section of a tree about 1,500 years old. Each ring is one year, and its width records that year’s growing conditions. Ice and coral lay down their own annual layers in the same way.",
+  "credit": "Thomas Quine",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tree_rings_of_1500_year_old_tree.ARW_(23821647991).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch01-15": {
+  "kind": "image",
+  "src": "img/ch01-uscrn.jpg",
+  "title": "A rural reference station",
+  "alt": "A U.S. Climate Reference Network station in a grass field at Moose, Wyoming, with a circular wooden wind fence and mountains behind it.",
+  "caption": "A U.S. Climate Reference Network station at Moose, Wyoming: instruments far from any city, inside a wooden fence that shields the rain gauge from the wind.",
+  "credit": "Michael Boice, OAR/ARL/ATDD",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Wea03441_-_Flickr_-_NOAA_Photo_Library.jpg"
+ },
+ "en-ch01-16": {
+  "kind": "figure",
+  "src": "fig/anatomy-climate.html",
+  "srcLight": "fig/anatomy-climate-light.html",
+  "title": "Weather is not climate",
+  "caption": "A bean board: each bead is one year's mean temperature, thirty beads a climate. A forecast is one bead; a projection is the whole pile. For mainland Portugal, about +2.5 °C by 2071–2100 under RCP4.5 and +4.5 °C under RCP8.5 (RNA2100). The spread of the pile is illustrative."
+ },
+ "en-ch01-17": {
+  "kind": "figure",
+  "src": "fig/hairline-models.html",
+  "title": "With and without human forcing",
+  "caption": "Three rods on one bench: the observed warming, the human-caused warming and the warming from natural forcing alone, for 2010–2019. The first two stand at 1.06 and 1.07 °C; the third barely leaves the bench."
+ },
+ "en-ch01-18": {
+  "kind": "image",
+  "src": "img/ch01-arctic.jpg",
+  "title": "Siberian wildfires, July 2019",
+  "alt": "Satellite image of eastern Siberia on 28 July 2019: plumes of smoke from many fires drift over green forest around Yakutsk and the Lena River.",
+  "caption": "Smoke from hundreds of wildfires over Siberia, around Yakutsk and the Lena River, on 28 July 2019. The boreal forest that stored carbon became a source.",
+  "credit": "European Space Agency (contains modified Copernicus Sentinel data)",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Siberian_wildfires_ESA19649507.jpeg"
+ },
+ "en-ch01-19": {
+  "kind": "image",
+  "src": "img/ch01-palisades.jpg",
+  "title": "The Palisades Fire, January 2025",
+  "alt": "Flames and a wall of smoke on a hillside behind palm trees and a street light, seen from Palisades Drive in Los Angeles.",
+  "caption": "The Palisades Fire seen from Palisades Drive, Los Angeles, in January 2025: the fire came down from the hills into a dense neighborhood.",
+  "credit": "Ariam23",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2025_Palisades_Fire_Seen_From_Palisades_Drive_(cropped).jpg"
+ },
+ "en-ch01-20": {
+  "kind": "figure",
+  "src": "fig/hairline-europe.html",
+  "title": "One continent, different failures",
+  "caption": "Four plates for four kinds of failure: Iberia under sun, central Europe with its flood plains, the northern plain with its low rivers, the Alps with their ice. Point at one: the design response has to be regional."
+ },
+ "en-ch01-21": {
+  "kind": "image",
+  "src": "img/ch01-otter.jpg",
+  "title": "A sea otter and its kelp",
+  "alt": "A sea otter floating on its back in calm water, holding on to a strand of brown kelp.",
+  "caption": "A California sea otter wrapped in kelp. By eating the urchins that graze kelp, otters protect the forests that store carbon.",
+  "credit": "Mike Baird",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:California_Sea_Otter.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch01-22": {
+  "kind": "figure",
+  "src": "fig/hairline-buffer.html",
+  "title": "The rainfall buffer",
+  "caption": "Land with a lake basin, beside the sea. Point at the land: the rain is held there, the lake fills and the sea falls a little. Point at the sea: the lake empties and the sea catches up. The buffer slows the rise; it does not stop it."
+ },
+ "en-ch01-23": {
+  "kind": "figure",
+  "src": "fig/anatomy-cascais.html",
+  "srcLight": "fig/anatomy-cascais-light.html",
+  "title": "The Cascais tide gauge",
+  "caption": "A stilling-well gauge: the sea sets the level in the well, a float rises and a wire carries the pen across the drum. The bright line is today’s level. The recorded rates are carried over one century (1.6 mm/yr = 16 cm; 2.6 mm/yr = 26 cm), beside the IPCC global medians for 2100 (+44, +56, +77 cm). The drawing is a model of the principle, not a survey of the Cascais installation.",
+  "hint": false
+ },
+ "en-ch01-24": {
+  "kind": "figure",
+  "src": "fig/hairline-oceanheat.html",
+  "title": "Where the extra heat goes",
+  "caption": "The extra heat as tiles on two stores. Point at the air, then at the ocean, to lift their tiles apart and count them: the ocean holds most of the heat and the air very little. The ocean is the planet's thermal mass."
+ },
+ "en-ch01-25": {
+  "kind": "figure",
+  "src": "fig/hairline-ipcc.html",
+  "title": "Assessment, not research",
+  "caption": "A tall pile of published papers, the assessment that reads them, and the short summary approved line by line by 195 governments. Point at each stage. The IPCC writes no new research: it only reads, sorts and agrees wording."
+ },
+ "en-ch01-26": {
+  "kind": "figure",
+  "src": "fig/hairline-consensus.html",
+  "title": "Two counts, not one line",
+  "caption": "Two trays of a hundred dots. The 1980s tray has about 60 lit for agreement among experts; today’s has 99 lit for agreement in the literature. They stand apart on purpose: the two counts measure different samples and do not make a single series."
+ },
+ "en-ch01-27": {
+  "kind": "figure",
+  "src": "fig/hairline-balance.html",
+  "title": "Uncertainty cuts both ways",
+  "caption": "A balance. On one arm, the open questions that could make the outcome milder; on the other, the surprises that could make it worse. At rest it already leans to the worse side, which is the lecture’s judgment and not a published finding. Point at a weight and its arm goes down."
+ },
+ "en-ch01-28": {
+  "kind": "figure",
+  "src": "fig/hairline-path-fifteen.html",
+  "title": "Cut first, remove last",
+  "caption": "Columns for the emitting sectors, and at the near end the column for carbon removal. Move across from 2020 to 2050: the sectors fall fast and early, and removal only grows late, until it equals what remains. Heights are illustrative; state the scenario when you quote one."
+ },
+ "en-ch01-29": {
+  "kind": "figure",
+  "src": "fig/hairline-fourteen.html",
+  "title": "Fourteen times aviation",
+  "caption": "One block for the buildings and construction sector, 34 % of global CO₂, beside fourteen plates, each of them aviation’s 2.5 %. Together the plates just match the block. Pull a plate out to see how small one is."
+ },
+ "en-ch01-30": {
+  "kind": "figure",
+  "src": "fig/hairline-eu-sectors.html",
+  "title": "Find the buildings line",
+  "caption": "Three columns for the EU’s emissions: electricity and heat, buildings (the bright one), and transport. Move across from 1990 to 2019: electricity falls fastest, transport stays or grows, and buildings fall slowly, because the stock changes slowly. Heights are illustrative; the data are CAIT, via Our World in Data."
+ },
+ "en-ch01-31": {
+  "kind": "figure",
+  "src": "fig/hairline-share-bar.html",
+  "title": "The operation is only part of it",
+  "caption": "A bar of all global emissions. Its first length is energy use in buildings, 17.5 %; the second adds the cement and steel of construction, to the lecture’s “about a third”; the third is everything else. Point at a length. The total mixes sectors, so state the scope when you quote it."
+ },
+ "en-ch01-32": {
+  "kind": "figure",
+  "src": "fig/hairline-portugal.html",
+  "title": "Portugal: demand first",
+  "caption": "A tower of Portugal’s electricity consumption in 2025: hydro 27 %, wind 25 %, solar 11 %, biomass 5 %, and gas and imports making up the rest (about 32 %, by subtraction). Beside it, a new house, which the law requires to be NZEB. Every kilowatt-hour the house does not need comes off the top of the tower."
+ },
+ "en-ch01-33": {
+  "kind": "figure",
+  "src": "fig/hairline-names.html",
+  "title": "Names to search",
+  "caption": "Three shelves of names, one each for the physical evidence, the buildings sector and the design position. Point at a volume to read whose it is: names to search, not to canonize."
+ },
+ "en-ch02-00": {
+  "kind": "figure",
+  "src": "fig/hairline-escalas.html",
+  "title": "Three nested scales",
+  "caption": "The region, the valley with its village and the plot with its house; point at one and it lifts."
+ },
+ "en-ch02-01": {
+  "kind": "figure",
+  "src": "fig/hairline-decadas.html",
+  "title": "Five decades since 1970",
+  "caption": "The thermometer column rises and the water in the rain gauge falls, decade by decade."
+ },
+ "en-ch02-02": {
+  "kind": "figure",
+  "src": "fig/hairline-trend-map.html",
+  "title": "The trend, mapped",
+  "caption": "Mainland Portugal as a grid running north to south, and from the Atlantic to the interior. The warmer interior and the drier south stand taller, because they change more. The lecture gives no value per region, so heights are illustrative; take the numbers from IPMA’s data."
+ },
+ "en-ch02-03": {
+  "kind": "figure",
+  "src": "fig/hairline-four-climates.html",
+  "title": "One country, four climates",
+  "caption": "Four regimes as four pieces of ground: the Atlantic north and center coast, the continental interior, the warm south, and the islands. Point at one. Each is a starting point for the site analysis, not a conclusion."
+ },
+ "en-ch02-04": {
+  "kind": "figure",
+  "src": "fig/hairline-amplitude.html",
+  "title": "Same mean, different days",
+  "caption": "Move the pointer through the day and the inland swing is more than double the coast's."
+ },
+ "en-ch02-05": {
+  "kind": "figure",
+  "src": "fig/anatomy-sunshine.html",
+  "srcLight": "fig/anatomy-sunshine-light.html",
+  "title": "Sunshine hours and energy",
+  "caption": "A small station: on the left a Campbell–Stokes recorder, whose glass ball burns a trace on the card while direct radiation exceeds 120 W/m²; on the right a pyranometer wired to a logger that adds up the energy in kWh/m². Move the pointer through the day and switch between a clear day (key 1) and passing cloud (key 2): the trace breaks up far more than the energy falls. Illustrative model of a summer day in Lisbon."
+ },
+ "en-ch02-06": {
+  "kind": "figure",
+  "src": "fig/hairline-fotovoltaico.html",
+  "title": "Installed solar capacity in Portugal",
+  "caption": "One row of panels in 2020, six in August 2025."
+ },
+ "en-ch02-07": {
+  "kind": "figure",
+  "src": "fig/hairline-chuva.html",
+  "title": "A year's rain by season",
+  "caption": "Almost half falls in winter and very little in summer; the concentration decides the design."
+ },
+ "en-ch02-08": {
+  "kind": "figure",
+  "src": "fig/hairline-anomaly.html",
+  "title": "The variance widens first",
+  "caption": "A row of September rain anomalies from 1931 to 2021 around a rail at the 1971–2000 reference. Early bars stay near the rail; later ones overshoot and undershoot it by far more, before the mean has clearly moved. The extreme year is the one that tests the drainage. The shape is illustrative; use the IPMA series for values."
+ },
+ "en-ch02-09": {
+  "kind": "figure",
+  "src": "fig/hairline-rosa.html",
+  "title": "A wind rose",
+  "caption": "Each petal points to where the wind comes from and is as long as that wind is frequent; point at one."
+ },
+ "en-ch02-10": {
+  "kind": "figure",
+  "src": "fig/hairline-solo.html",
+  "title": "Three surfaces under the same sun",
+  "caption": "Lime wash reflects, paving heats up, planting cools; each one's thermometer shows it."
+ },
+ "en-ch02-11": {
+  "kind": "figure",
+  "src": "fig/hairline-givoni.html",
+  "title": "Lisbon’s twelve months",
+  "caption": "Twelve months on a plate, dry-bulb temperature along one edge and absolute humidity along the other. The dashed lines bound 20 to 26 °C. Mean temperatures and relative humidity are the 1991–2020 IPMA values for Instituto Geofísico D. Luís, as listed on Wikipedia, with absolute humidity calculated from them. The lecture names the Gago Coutinho station, so replace these points with its normals before submission."
+ },
+ "en-ch02-12": {
+  "kind": "figure",
+  "src": "fig/anatomy-coldwall.html",
+  "srcLight": "fig/anatomy-coldwall-light.html",
+  "title": "A cold wall in a warm room",
+  "caption": "The air reads 22 °C throughout, but a black-globe thermometer also sees the surfaces. With 5 °C outside, a bare brick wall (U ≈ 2.7) has its inner face at about 16 °C, the lecture's example. Near it the room feels like 21.0 °C. With 120 mm of insulation, U falls to 0.26, the face warms to 21.4 °C and the room feels like 21.9 °C in the same air. Rsi 0.13 (ISO 6946); operative temperature is taken as the mean of air and radiant at low air speed; the view factor is illustrative."
+ },
+ "en-ch02-13": {
+  "kind": "figure",
+  "src": "fig/hairline-ventilacao.html",
+  "title": "Night ventilation",
+  "caption": "By day the mass stores the heat; at night the windows open and the heat crosses the room and leaves."
+ },
+ "en-ch02-14": {
+  "kind": "figure",
+  "src": "fig/hairline-lisbon-zone.html",
+  "title": "Greater Lisbon in four values",
+  "caption": "Two thermometers for the winter and summer design temperatures, a stack for the degree-days and a south façade for the solar gain. Point at each to read the lecture’s value, and check all four against Portaria n.º 138-I/2021."
+ },
+ "en-ch02-15": {
+  "kind": "figure",
+  "src": "fig/hairline-flood.html",
+  "title": "Flood risk has return periods",
+  "caption": "Three water columns for the mapped return periods of 20, 100 and 1,000 years, and a plate with one dot for each of the 63 significant-risk zones: the 47 fluvial and pluvial are lit, the 16 coastal are dim. Column heights are illustrative."
+ },
+ "en-ch03-00": {
+  "kind": "figure",
+  "src": "fig/anatomy-rgeu.html",
+  "srcLight": "fig/anatomy-rgeu-light.html",
+  "title": "RGEU, art. 59: the 45° line",
+  "caption": "A street section with a 45° set square at the foot of the opposite façade: no part of the building may cross the line, so height stays at or below street width. Stories assume 3 m each, for illustration only.",
+  "hint": false
+ },
+ "en-ch03-01": {
+  "kind": "figure",
+  "src": "fig/hairline-matmata.html",
+  "title": "A house dug into the ground",
+  "caption": "Through the year the surface swings from cold to hot, three meters down it hardly moves."
+ },
+ "en-ch03-02": {
+  "kind": "figure",
+  "src": "fig/hairline-abandon.html",
+  "title": "Abandoned, then re-legislated",
+  "caption": "A stair of four steps: cheap oil makes orientation optional, the 1973 shocks reopen the question, RCCTE arrives in Portugal in 1990, and the recast EPBD puts zero-emission buildings on a fixed date. Point at a step."
+ },
+ "en-ch03-03": {
+  "kind": "figure",
+  "src": "fig/hairline-fontes.html",
+  "title": "People, equipment and sun all heat a room",
+  "caption": "A load to remove in summer, an asset to keep in winter. The sun's heat is free."
+ },
+ "en-ch03-04": {
+  "kind": "figure",
+  "src": "fig/hairline-schorge.html",
+  "title": "A classroom cooled without machines",
+  "caption": "Cool air enters low, rises through a perforated ceiling and leaves under a lifted roof."
+ },
+ "en-ch03-05": {
+  "kind": "figure",
+  "src": "fig/hairline-riversdale.html",
+  "title": "The brief, as a site",
+  "caption": "Murcutt’s climate brief for Riversdale, as a model of the site: a hill for shelter, the eucalyptus forest, the long building under wide eaves, and the farmland. Point at each to read what the brief says of it. Check the figures against the architect’s published notes."
+ },
+ "en-ch03-06": {
+  "kind": "figure",
+  "src": "fig/hairline-vernacular.html",
+  "title": "Three Portuguese house types",
+  "caption": "The north's steep and heavy, the south's low and whitewashed, the islands' of dark stone."
+ },
+ "en-ch03-07": {
+  "kind": "figure",
+  "src": "fig/hairline-zones.html",
+  "title": "Two systems, nine zones",
+  "caption": "The nine winter and summer zone pairs as a grid. Height follows the winter zone (I1 to I3, by degree-days) and the rings follow the summer zone (V1 to V3). Point at a tile. Use the current Portaria for the zone of any real municipality."
+ },
+ "en-ch03-08": {
+  "kind": "figure",
+  "src": "fig/anatomy-degreedays.html",
+  "srcLight": "fig/anatomy-degreedays-light.html",
+  "title": "Heating degree-days",
+  "caption": "A year of daily mean temperature with a wire at the 18 °C base. Every day below the wire adds its shortfall to the tube: a day at 10 °C adds 8 °C·day. The Portuguese winter zones are set on the yearly sum: I1 up to 1 300, I2 up to 1 800, I3 above (SCE technical manual, Despacho n.º 6476-H/2021). The climate is an illustrative sinusoid. The lecture's place values (Gonçalves and Graça, 2004) were computed on an earlier basis, so use the current Portaria values."
+ },
+ "en-ch03-09": {
+  "kind": "image",
+  "src": "img/ch03-manteigas.jpg",
+  "title": "Manteigas, an I3 village",
+  "alt": "The white houses of Manteigas spread across a valley floor between forested slopes in the Serra da Estrela.",
+  "caption": "Manteigas, in the Serra da Estrela, between its mountains: the coldest end of the I3-V1 pair in Section 4.4. The zone is set by climate, and the valley explains why.",
+  "credit": "Mike Abrants",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Vila_de_Manteigas_entre_Montanhas.jpeg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "en-ch05-00": {
+  "kind": "figure",
+  "src": "fig/hairline-glazing.html",
+  "title": "Eight rules of thumb for the same room's window",
+  "caption": "Sweep across them and the window jumps from a slot to most of the wall."
+ },
+ "en-ch05-01": {
+  "kind": "figure",
+  "src": "fig/hairline-facades.html",
+  "title": "Choose the glass by the way the façade faces",
+  "caption": "Clear to the north, shaded to the south, low solar factor east, west and overhead."
+ },
+ "en-ch05-02": {
+  "kind": "figure",
+  "src": "fig/hairline-glazing4.html",
+  "title": "Four climates, four south walls",
+  "caption": "A cold climate opens up to the sun, New Delhi hides a smaller window behind deep shade."
+ },
+ "en-ch05-03": {
+  "kind": "figure",
+  "src": "fig/hairline-albedo.html",
+  "title": "The same sun on asphalt, grass and snow",
+  "caption": "The asphalt keeps nearly all of it, the snow sends most of it back."
+ },
+ "en-ch05-04": {
+  "kind": "figure",
+  "src": "fig/hairline-comfort-bands.html",
+  "title": "Two summers on one scale",
+  "caption": "Two scales of air temperature, each ringed at its comfort bands. Winter is 20–22 °C on both. Summer is 24–26 °C in the text (the first scale), and 24–25 °C on the lecture’s diagram (the second). The book uses the text value."
+ },
+ "en-ch05-05": {
+  "kind": "figure",
+  "src": "fig/hairline-greenwall.html",
+  "title": "A living wall in six layers, from the wall to the plants",
+  "caption": "Point at one and the layers in front of it slide away."
+ },
+ "en-ch06-00": {
+  "kind": "figure",
+  "src": "fig/hairline-albahar.html",
+  "title": "A screen of folding units on a tower face",
+  "caption": "They spread where the sun strikes and stay folded elsewhere, so light still enters."
+ },
+ "en-ch06-01": {
+  "kind": "figure",
+  "src": "fig/hairline-tracking.html",
+  "title": "PV modules on pivots turn to face the sun",
+  "caption": "Flat as shade under a high summer sun, upright with light between them in winter."
+ },
+ "en-ch06-02": {
+  "kind": "figure",
+  "src": "fig/anatomy-aircon.html",
+  "title": "Air conditioning moves heat, it does not make cold",
+  "caption": "A split air conditioner on a section of wall. Move across the figure to change the cooling load: the three posts read the heat taken from the room, the compressor's electricity, and their sum, rejected outdoors. The ratio of 4 kW moved per 1 kW of electricity comes from the lecture’s heat-pump example, applied here to cooling.",
+  "srcLight": "fig/anatomy-aircon-light.html",
+  "hint": false
+ },
+ "en-ch06-03": {
+  "kind": "figure",
+  "src": "fig/anatomy-seer.html",
+  "srcLight": "fig/anatomy-seer-light.html",
+  "title": "SEER and the energy label",
+  "caption": "An outdoor unit beside a label plate with seven raised bars, the cooling classes of Regulation (EU) No 626/2011: A+++ from SEER 8.5 down to D from 3.6. Set the unit's SEER and the tab slides to its class; SEER is the season's cooling divided by the season's electricity. Labeling has been revised since; check the rules in force before quoting a class."
+ },
+ "en-ch06-04": {
+  "kind": "figure",
+  "src": "fig/hairline-natmech.html",
+  "title": "The site picks the system",
+  "caption": "Open windows and a stack in clean country air, sealed walls and ducted plant beside a city road."
+ },
+ "en-ch06-05": {
+  "kind": "figure",
+  "src": "fig/anatomy-recovery.html",
+  "title": "Heat recovery at the legal floor of 50 %",
+  "caption": "A recovery unit on a test bench, with its lid off. The fresh and stale air cross in the plate pack without mixing. Move across the figure to lift the pack out of the air: one dial reads the heat recovered, the other the air sent to the room. The legal floor is 50 %, and 73 % applies to EU non-residential units. The 85 % pack and the air at 0 °C and 20 °C are assumed, and lifting the pack is a teaching device.",
+  "srcLight": "fig/anatomy-recovery-light.html",
+  "hint": false
+ },
+ "en-ch06-06": {
+  "kind": "figure",
+  "src": "fig/hairline-boiler.html",
+  "title": "A fossil boiler rules out a ZEB",
+  "caption": "A fossil boiler with its flue, and a heat pump, each at the door of a zero-emission building. Point at each: since 2025 the boiler gets no public incentive, and the heat pump passes the test. Check the articles against Directive (EU) 2024/1275."
+ },
+ "en-ch06-07": {
+  "kind": "figure",
+  "src": "fig/hairline-zeb.html",
+  "title": "The zero-emission test",
+  "caption": "Does the plant burn fossil fuel on site? The heat pump passes; the gas boiler, with its flue, fails."
+ },
+ "en-ch06-08": {
+  "kind": "figure",
+  "src": "fig/hairline-five-rules.html",
+  "title": "Five rules for the plant",
+  "caption": "Five pieces of plant in a row, one for each rule the lecture lists under Portaria n.º 138-I/2021. Point at each to read its threshold, and verify all five before quoting them."
+ },
+ "en-ch06-09": {
+  "kind": "figure",
+  "src": "fig/hairline-chargers.html",
+  "title": "Chargers in the parking lot",
+  "caption": "Ten parking bays. Move across the figure and the charging points stand up as each rule asks: one per ten spaces, one per five, offices at one per two, and the Portuguese rule of two points. The cables reach the bays first, so they belong in the first sketches."
+ },
+ "en-ch07-00": {
+  "kind": "figure",
+  "src": "fig/hairline-pvcell.html",
+  "title": "Light frees electrons at the cell's junction",
+  "caption": "Light frees electrons at the cell's junction; they leave by the top contact, run through the load and return: direct current."
+ },
+ "en-ch07-01": {
+  "kind": "figure",
+  "src": "fig/hairline-pvarea.html",
+  "title": "A 3 kWp array on a roof",
+  "caption": "15 m² of 20 % modules or 12 m² of 25 % ones, for the same 4 200 kWh a year."
+ },
+ "en-ch07-02": {
+  "kind": "figure",
+  "src": "fig/hairline-endesa.html",
+  "title": "Modules that follow the sun",
+  "caption": "A row of solar modules after the Endesa Pavilion. They stand tilted open toward the south and close toward the north, so that panel, shade and light are one element. Point along the row. The proportions are schematic."
+ },
+ "en-ch07-03": {
+  "kind": "figure",
+  "src": "fig/hairline-collectors.html",
+  "title": "Flat plates for mild winters, evacuated tubes for cold ones",
+  "caption": "The same job, chosen by the climate."
+ },
+ "en-ch07-04": {
+  "kind": "figure",
+  "src": "fig/anatomy-hotwater.html",
+  "title": "A day's hot water",
+  "caption": "A tank with a sight glass and a rail of 40-liter cans, one for each person. Move across the figure to change the household: heating 40 liters from 15 to 60 °C takes about 2.1 kWh, so four people need about 8.4 kWh a day. The volume and the temperatures are the lecture’s assumptions.",
+  "srcLight": "fig/anatomy-hotwater-light.html",
+  "hint": false
+ },
+ "en-ch07-05": {
+  "kind": "image",
+  "src": "img/ch07-heliostat.jpg",
+  "title": "One Central Park’s heliostat",
+  "alt": "A view up at One Central Park in Sydney, with planted façades and a large mirrored cantilever projecting from the taller tower.",
+  "caption": "One Central Park, Sydney, from below: the cantilever carries the mirrors that send sunlight down to the shaded gardens. It produces light, not energy.",
+  "credit": "Sardaka",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:One_Central_Park_Sydney_001.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0"
+ },
+ "en-ch07-06": {
+  "kind": "figure",
+  "src": "fig/hairline-cubelaw.html",
+  "title": "Wind power grows with the cube of the speed",
+  "caption": "The cube's edge is the wind, its volume the power; double the wind, eight times the power."
+ },
+ "en-ch07-07": {
+  "kind": "image",
+  "src": "img/ch07-strata.jpg",
+  "title": "Strata SE1",
+  "alt": "The Strata tower in London seen in haze, with the openings for its three wind turbines in the crown.",
+  "caption": "Strata SE1, London, with the three turbines set in its crown. Their share of the tower’s energy is a design estimate, as the note says.",
+  "credit": "John Bointon",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Strata_SE1_-_2010.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "en-ch07-08": {
+  "kind": "figure",
+  "src": "fig/hairline-geothermal.html",
+  "title": "One ground, three uses",
+  "caption": "A shallow loop for a heat pump, a deep well for power, and springs for baths and cooking."
+ },
+ "en-ch07-09": {
+  "kind": "figure",
+  "src": "fig/anatomy-borehole.html",
+  "srcLight": "fig/anatomy-borehole-light.html",
+  "title": "How deep is the borehole?",
+  "caption": "An 8 kW ground-source heat pump at an SPF of 4.3 takes 1.9 kW from the grid and 6.1 kW from the ground. The borehole delivers that at the ground's extraction rate q. At the lecture's assumed 50 W/m it is about 123 m deep; in dry sediment at 30 W/m about 205 m, in wet granite at 80 W/m about 77 m. The q range is indicative (VDI 4640); a thermal response test sets the real value. The strata are illustrative."
+ },
+ "en-ch07-10": {
+  "kind": "figure",
+  "src": "fig/anatomy-eui.html",
+  "srcLight": "fig/anatomy-eui-light.html",
+  "title": "From kBtu/ft² to kWh/m²",
+  "caption": "The energy use intensity of Federal Center South is quoted in US units: 20.3 kBtu/(ft²·year). One kBtu/ft² is 3.155 kWh/m², so that is about 64 kWh/(m²·year). The target and the savings on the cooling tower and boiler remain as printed on the slide (Tradeline, 2012)."
+ },
+ "en-ch07-11": {
+  "kind": "figure",
+  "src": "fig/anatomy-pellets.html",
+  "srcLight": "fig/anatomy-pellets-light.html",
+  "title": "Pellets: a year in crates",
+  "caption": "A platform scale with four one-cubic-meter crates. Pour pellets in and the dial reads the mass at 600 kg/m³; the readout turns it into heat at 4.6 kWh/kg through a boiler of efficiency 0.90. The bright dial mark is the year's need for 8 000 kWh of heat: about 1 930 kg, or 3.2 m³."
+ },
+ "en-ch07-12": {
+  "kind": "figure",
+  "src": "fig/hairline-upac.html",
+  "title": "The procedure follows the power",
+  "caption": "Four steps, from the smallest installation up: each holds more panels and asks for more paperwork. Point at a step to read the procedure. Verify each threshold against the consolidated Decreto-Lei n.º 15/2022."
+ },
+ "en-ch07-13": {
+  "kind": "figure",
+  "src": "fig/hairline-roofs.html",
+  "title": "Solar on the roof, roof by roof",
+  "caption": "Six buildings, one for each row of the lecture’s table under Article 10 of the EPBD. Point at a roof to read its threshold and date. The dates are as printed: check the deadlines and transposition in force before quoting them."
+ },
+ "en-ch07-14": {
+  "kind": "figure",
+  "src": "fig/anatomy-selfuse.html",
+  "srcLight": "fig/anatomy-selfuse-light.html",
+  "title": "Self-consumption",
+  "caption": "Self-consumption is the share of on-site generation used on the plot in the same period. On an illustrative clear June day, a 4 kWp roof makes 23.2 kWh and the house needs 12.4 kWh. Without storage, 25 % is self-consumed. A 5 kWh battery shifts the midday surplus to the evening, raising that to 47 % and covering 85 % of the load. The rest goes to the grid or to a renewable energy community (CER). Apple Park and Freiburg are the same idea at a larger scale; their figures are the lecture’s, to be verified."
+ },
+ "en-ch07-15": {
+  "kind": "figure",
+  "src": "fig/anatomy-hydrogen.html",
+  "srcLight": "fig/anatomy-hydrogen-light.html",
+  "title": "Hydrogen or heat pump",
+  "caption": "A Hofmann voltameter splits water into two volumes of hydrogen for every one of oxygen. Spent on hydrogen, 1 kWh of electricity gives about 20 g of H₂ (electrolyser 65 % on LHV) and 0.59 kWh of heat in a 90 % boiler, before compression and transport losses. The same kWh in a heat pump (SCOP 3) gives 3 kWh of heat, about 5 times more. Hence The rule: for buildings, efficiency and heat pumps come first. The efficiencies are illustrative round values."
+ },
+ "en-ch07-16": {
+  "kind": "figure",
+  "src": "fig/anatomy-mix.html",
+  "srcLight": "fig/anatomy-mix-light.html",
+  "title": "Portugal's electricity, 2025",
+  "caption": "Measuring cylinders, one per source, each filled to its share of the 53.0 TWh Portugal consumed in 2025: hydro 27 %, wind 25 %, solar 11 %, biomass 5 %, gas and imports 32 %. The wide cylinder stacks the four renewables to 68 %. Figures as printed on the lecture (REN, 2026); the shares change every year."
+ },
+ "en-ch10-00": {
+  "kind": "figure",
+  "src": "fig/hairline-compact.html",
+  "title": "The same homes, two ways",
+  "caption": "Spread as houses along long roads, or gathered in a few blocks with the land around them kept."
+ },
+ "en-ch10-01": {
+  "kind": "figure",
+  "src": "fig/hairline-far.html",
+  "title": "FAR 1.5 on one hectare",
+  "caption": "A three-story slab covers half the site, a six-story tower a quarter and frees 2 500 m² for trees."
+ },
+ "en-ch10-02": {
+  "kind": "image",
+  "src": "img/ch10-comercio.jpg",
+  "title": "Praça do Comércio, Lisbon",
+  "alt": "People walking across Praça do Comércio in Lisbon, with the statue of José I and the Rua Augusta arch behind it.",
+  "caption": "Praça do Comércio after its refurbishment: the riverside square, given back to people.",
+  "credit": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lisbon_Pra%C3%A7a_do_Com%C3%A9rcio_BW_2018-10-08_17-42-58.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-03": {
+  "kind": "figure",
+  "src": "fig/anatomy-pmv.html",
+  "srcLight": "fig/anatomy-pmv-light.html",
+  "title": "Six factors of comfort",
+  "caption": "A console with the six factors as knobs: air temperature, mean radiant temperature, air speed and humidity on the main panel, which the building controls, and clothing and activity on the person's panel. The dial reads the predicted mean vote of ISO 7730 computed from all six; its bright band is −0.5 to +0.5. Try the tour's rooms: a cold wall at the same air temperature, or a breeze on a summer day."
+ },
+ "en-ch10-04": {
+  "kind": "figure",
+  "src": "fig/anatomy-adaptive.html",
+  "srcLight": "fig/anatomy-adaptive-light.html",
+  "title": "Adaptive comfort on a lever",
+  "caption": "θc = 0.33 θrm + 18.8, as a machine: the lever’s fulcrum and carriages are placed so that one degree outdoors moves the comfort carriage 0.33 of a degree, carrying the Category II band (−4 K, +3 K). Porto (19 °C) and Lisbon (22 °C) are assumed running means; compute real ones from the site’s daily data.",
+  "hint": false
+ },
+ "en-ch10-05": {
+  "kind": "image",
+  "src": "img/ch10-palmhouse.jpg",
+  "title": "A Victorian glasshouse",
+  "alt": "The iron and glass Palm House at Kew Gardens, London, behind flower beds and lawn.",
+  "caption": "The Palm House at Kew Gardens, London: iron and glass making a climate for tropical plants. The lecture names no building, so this one stands as an example of the type.",
+  "credit": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-06": {
+  "kind": "image",
+  "src": "img/ch10-supertrees.jpg",
+  "title": "Gardens by the Bay, Singapore",
+  "alt": "The Supertree Grove at Gardens by the Bay in Singapore, seen from above among dense planting.",
+  "caption": "The Supertree Grove at Gardens by the Bay, seen from above: nature as public space, for everyone.",
+  "credit": "Mustang Joe",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore1.jpg",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0"
+ },
+ "en-ch10-07": {
+  "kind": "figure",
+  "src": "fig/hairline-treeview.html",
+  "title": "A view of trees: 7.96 days",
+  "caption": "Patients whose window looked onto trees stayed 7.96 days on average; those facing a brick wall, 8.70 days."
+ },
+ "en-ch10-08": {
+  "kind": "figure",
+  "src": "fig/hairline-clt.html",
+  "title": "Boards glued crosswise",
+  "caption": "A panel of cross-laminated timber, opened by its layers. Each layer’s boards run across the one below, which gives the panel its strength in both directions. The carbon stays stored for as long as the wood lasts; check that claim against a life-cycle source."
+ },
+ "en-ch10-09": {
+  "kind": "figure",
+  "src": "fig/hairline-prospect.html",
+  "title": "Prospect, refuge, mystery and risk in one landscape",
+  "caption": "An open view, a sheltered alcove, a bending path and a platform over a drop."
+ },
+ "en-ch10-10": {
+  "kind": "image",
+  "src": "img/ch10-ktph.jpg",
+  "title": "Khoo Teck Puat Hospital, Singapore",
+  "alt": "Terraces overflowing with plants between the ward blocks of Khoo Teck Puat Hospital in Singapore.",
+  "caption": "Planted terraces between the ward towers of Khoo Teck Puat Hospital: the green that every ward looks out on.",
+  "credit": "KTPH",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KTPH_Tower_B_and_C.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-11": {
+  "kind": "image",
+  "src": "img/ch10-sde4.jpg",
+  "title": "SDE4, National University of Singapore",
+  "alt": "The SDE4 building at the National University of Singapore, with its deep overhanging roof, seen past a large tree.",
+  "caption": "SDE4 in February 2020: a deep roof over open floors, and a tree at the door. The net-zero claim still needs checking against published monitoring.",
+  "credit": "Joshua Rommel Hayag Vargas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NUS_SDE4,_February_2020.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-12": {
+  "kind": "image",
+  "src": "img/ch10-spheres.jpg",
+  "title": "The Amazon Spheres, Seattle",
+  "alt": "The glass and steel domes of the Amazon Spheres in downtown Seattle, seen from Sixth Avenue.",
+  "caption": "The Amazon Spheres from Sixth Avenue, April 2020: a workplace conservatory held warm and humid by day.",
+  "credit": "SounderBruce",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-13": {
+  "kind": "image",
+  "src": "img/ch10-bosco.jpg",
+  "title": "Bosco Verticale on the Milan skyline",
+  "alt": "The Milan skyline with the UniCredit Tower and, at far right, one dark tower of the Bosco Verticale carrying its trees.",
+  "caption": "The Milan skyline. The dark tower at the far right is the Bosco Verticale: from this distance its 800 trees read as a change in the color of the building.",
+  "credit": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Milan_skyline_with_Unicredit_Tower_and_Bosco_Verticale.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-14": {
+  "kind": "image",
+  "src": "img/ch10-jewel.jpg",
+  "title": "The Rain Vortex at Jewel Changi",
+  "alt": "A column of water falling through the glass dome of Jewel Changi Airport into terraced planting, with a train passing behind.",
+  "caption": "The Rain Vortex at Jewel Changi, falling through the middle of the terraced forest: the water masks noise and cools.",
+  "credit": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rain_Vortex_Jewel_Changi_Airport.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-15": {
+  "kind": "image",
+  "src": "img/ch10-eastgate.jpg",
+  "title": "Eastgate Centre, Harare",
+  "alt": "The Eastgate Centre in Harare: long, heavily textured concrete blocks under a row of roof stacks.",
+  "caption": "The Eastgate Centre, Harare: heavy textured façades for thermal mass and a roofline of stacks that flush the building with night air.",
+  "credit": "David Brazier",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "en-ch10-16": {
+  "kind": "image",
+  "src": "img/ch10-calacademy.jpg",
+  "title": "The living roof, California Academy of Sciences",
+  "alt": "The green, rolling roof of the California Academy of Sciences, its round skylights set into the planted domes.",
+  "caption": "The living roof of the California Academy of Sciences: native plants roll over the domes, with skylights that open to vent the rooms below.",
+  "credit": "Carol M. Highsmith",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Living_roof_at_the_California_Academy_of_Sciences.jpg"
+ },
+ "en-ch10-17": {
+  "kind": "figure",
+  "src": "fig/hairline-swale.html",
+  "title": "A street that holds the rain",
+  "caption": "A slice of a green street: the carriageway sheds its runoff through the kerb into a planted swale, and the pavement stays beside it. Point at each strip. The swale makes the water visible, and the street greener."
+ },
+ "en-ch10-18": {
+  "kind": "image",
+  "src": "img/ch10-highline.jpg",
+  "title": "The High Line, New York",
+  "alt": "Tall grasses and shrubs on the High Line in New York, with towers around it.",
+  "caption": "Self-seeded-looking planting on the High Line, above the street, with the city’s towers around it.",
+  "credit": "U.S. Department of Agriculture",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:New_York_City_High_Line_-_Urban_Forestry_-_20150917-OSEC-LSC-0039_(21418099778).jpg"
+ },
+ "en-ch10-19": {
+  "kind": "image",
+  "src": "img/ch10-batignolles.jpg",
+  "title": "Parc Clichy-Batignolles, Paris",
+  "alt": "Cherry trees in flower on a lawn in Parc Clichy-Batignolles, Paris, with housing behind them.",
+  "caption": "Parc Clichy-Batignolles in spring, the shared green with dense housing around it.",
+  "credit": "Contrepoints.Org",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cerisiers_en_fleur_au_Parc_Martin_Luther_King_(Clichy-Batignolles).jpg",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "en-ch10-20": {
+  "kind": "figure",
+  "src": "fig/hairline-green25.html",
+  "title": "A 2 000 m² plot",
+  "caption": "A 2 000 m² plot with a 25 % rule: at least a quarter, 500 m², must stay planted; the building, paths and parking share the rest."
+ },
+ "en-ch04-h-2. Form and orientation": {
+  "kind": "figure",
+  "src": "fig/hairline-formfactor.html",
+  "title": "Equal volumes, unequal skin",
+  "caption": "Against the cube at 100 %, a dome-like shape loses about 76 %, the most faceted 117 to 126 %."
+ },
+ "en-ch04-h-3.1 One overhang gives two seasons": {
+  "kind": "figure",
+  "src": "fig/hairline-twosuns.html",
+  "title": "One overhang, two seasons",
+  "caption": "The June sun at 73° stops at the sill, the December sun at about 27° reaches deep into the room."
+ },
+ "en-ch04-h-4.1 Depth follows the reach of the wind": {
+  "kind": "figure",
+  "src": "fig/hairline-depthrule.html",
+  "title": "How deep the wind reaches",
+  "caption": "Openings on both facades carry air up to 5 × H, openings on one side turn it back at about 6 m."
+ },
+ "en-ch04-h-5. Water availability": {
+  "kind": "figure",
+  "src": "fig/hairline-fourstores.html",
+  "title": "Four stores of water",
+  "caption": "The farm's four stores with footprints to volume: cistern about 30 m³, pool 100, tank 400, and the treatment plant by the day."
+ },
+ "en-ch04-h-6. Thermal mass and its gains": {
+  "kind": "figure",
+  "src": "fig/hairline-gains.html",
+  "title": "Three ways the sun heats",
+  "caption": "Three ways the sun heats a building: direct onto the floor, indirect through a Trombe wall, separate in a sunspace."
+ },
+ "en-ch04-h-7. Envelope, orientation and zoning": {
+  "kind": "figure",
+  "src": "fig/hairline-retrofit.html",
+  "title": "The block before and after",
+  "caption": "A 1950s–70s block before and after: 160 down to 115 kWh/(m²·year), 28 % less, and ventilation is now the largest flow."
+ },
+ "en-ch02-h-4.1 Where Lisbon sits on the Givoni diagram": {
+  "kind": "figure",
+  "src": "fig/anatomy-lisbonyear.html",
+  "srcLight": "fig/anatomy-lisbonyear-light.html",
+  "title": "Gago Coutinho: twelve months of temperature",
+  "caption": "A bench of twelve gauges from the IPMA normals for Lisbon / Gago Coutinho, 1991–2020: each sleeve runs from the mean minimum to the mean maximum, and a collar and dial read the mean. This is only the temperature axis of the Givoni chart: the IPMA sheet gives no humidity, so the twelve points still need that source."
+ },
+ "en-ch01-34": {
+  "kind": "figure",
+  "src": "fig/hairline-drawer.html",
+  "title": "A drawer of 21 unfinished references",
+  "caption": "21 cards for 21 attributions with no full entry, and a reel for a film credit not yet verified. Take the entries from the course notes."
+ },
+ "en-ch02-16": {
+  "kind": "figure",
+  "src": "fig/hairline-shelf.html",
+  "title": "Kept, verified and held out",
+  "caption": "The chapter's sources on a shelf: Oke et al. (2017) is verified, Santos and Trigo lie apart until their references are complete."
+ },
+ "en-ch03-10": {
+  "kind": "figure",
+  "src": "fig/hairline-slips.html",
+  "title": "What each entry still lacks",
+  "caption": "Five slips, four fields each: author, year, title, publisher or venue. An empty frame is what the entry still lacks."
+ },
+ "en-ch05-06": {
+  "kind": "figure",
+  "src": "fig/hairline-sources.html",
+  "title": "Sources credited, not listed",
+  "caption": "Sources credited on the slides but not in the list: the reflectivity handbook, the image credits, and a cost chart with no named source."
+ },
+ "en-ch10-21": {
+  "kind": "figure",
+  "src": "fig/hairline-pigeonholes.html",
+  "title": "24 slips to complete",
+  "caption": "24 pigeonholes for 24 attributions without a full entry: a list still to complete from the course notes before final citation."
+ },
+ "en-ch03-i-ptmap": {
+  "kind": "figure",
+  "src": "fig/anatomy-ptmap.html",
+  "srcLight": "fig/anatomy-ptmap-light.html",
+  "title": "The country as a pin board",
+  "caption": "Mainland Portugal in the outline of the lecture's maps, one pin per place, its height the heating degree-days on the slides. The sleeve on a pin marks a range where the lecture gives only a band. Values after Gonçalves and Graça (2004); they predate the current zoning.",
+  "hint": false
+ },
+ "en-ch03-i-pegs": {
+  "kind": "figure",
+  "src": "fig/anatomy-pegs.html",
+  "srcLight": "fig/anatomy-pegs-light.html",
+  "title": "Nine zones, eight systems",
+  "caption": "Columns run north to south, as numbered in the lecture. A peg means the zone's slide names the system; the rack at the right counts the zones in each row. Storage mass counts where the lecture names mass, storage or heavy walls.",
+  "hint": false
+ },
+ "en-ch03-i-zonehouse": {
+  "kind": "figure",
+  "src": "fig/anatomy-zonehouse.html",
+  "srcLight": "fig/anatomy-zonehouse-light.html",
+  "title": "One house, nine settings",
+  "caption": "Wall thickness stands for mass, the outer shell for insulation, the window for gain, the eave for shading. A basin marks water, a cowl and dashed run the buried pipes, a side vent cross-ventilation, a stack night ventilation. A teaching reading of the slides, not a specification.",
+  "hint": false
+ },
+ "en-ch03-i-walls": {
+  "kind": "figure",
+  "src": "fig/anatomy-walls.html",
+  "srcLight": "fig/anatomy-walls-light.html",
+  "title": "Stone and earth, one thickness",
+  "caption": "Exterior walls at true scale, using the mid-point of each range: Beira granite about 1 m in the serra and 0.6–0.7 m elsewhere, rammed earth 0.55–0.60 m in the Alentejo and 0.45–0.60 m in the Algarve. Values as cited in the Architecture Advisor PT models.",
+  "hint": false
+ },
+ "en-ch01-h-4.6 Cascais and the Baixo Vouga: the Portuguese coast": {
+  "kind": "figure",
+  "src": "fig/hairline-baixovouga.html",
+  "title": "The Baixo Vouga: land behind the dyke",
+  "caption": "A low coastal plain in one block, after the Baixo Vouga Lagunar: the water, the dyke, and the farmland behind it, with its drainage ditch, pump house and farm. Point across the figure to pick a 2100 scenario (+44, +56 or +77 cm, IPCC global medians): the sea climbs the dyke while the land behind it stays low. Heights are exaggerated."
+ },
+ "en-ch03-h-1.2 Eight climates, eight solutions": {
+  "kind": "figure",
+  "src": "fig/hairline-overhang.html",
+  "title": "A cliff dwelling under its rock overhang",
+  "caption": "The low winter sun reaches the houses, the high summer sun is kept off them."
+ },
+ "en-ch10-h-2.4 Adaptive comfort: people adjust to the season": {
+  "kind": "figure",
+  "src": "fig/hairline-adaptive.html",
+  "title": "Adaptive comfort",
+  "caption": "As the outdoor running mean warms, the comfortable indoor temperature rises with it, inside a band."
+ },
+ "en-ch08-01": {
+  "kind": "figure",
+  "src": "fig/anatomy-lux.html",
+  "srcLight": "fig/anatomy-lux-light.html",
+  "title": "How many lux?",
+  "caption": "The lux a task needs, on a logarithmic scale, because the eye notices steps of about 1.5. The values come from EN 12464-1 as listed by Signify (n.d.) and from the CIE scale in Neufert. Check the table for your own task in EN 12464-1:2021."
+ },
+ "en-ch09-00": {
+  "kind": "figure",
+  "src": "fig/anatomy-rt.html",
+  "srcLight": "fig/anatomy-rt-light.html",
+  "title": "How long a room rings",
+  "caption": "Reverberation time, as printed on the slides: stone naves ring for many seconds, concert halls for about two, and a classroom should ring for 0.6 s. The figures mix empty and occupied conditions, so compare like with like."
+ },
+ "en-ch09-05": {
+  "kind": "figure",
+  "src": "fig/anatomy-limits.html",
+  "srcLight": "fig/anatomy-limits-light.html",
+  "title": "Sound limits, Portugal and Poland",
+  "caption": "The building limits as printed on the slides. For airborne insulation (D, R') higher is better; for impact (L') lower is better, and Poland asks for 5 dB less than Portugal. Check the consolidated RRAE and PN-B-02151-3 before quoting."
+ },
+ "en-ch09-06": {
+  "kind": "figure",
+  "src": "fig/anatomy-seats.html",
+  "srcLight": "fig/anatomy-seats-light.html",
+  "title": "Seats, hall by hall",
+  "caption": "Seat counts of the halls in the lecture, on a logarithmic scale. They come from Beranek, Metalocus, The Plan, Philharmonie de Paris, Kahle Acoustics and the Las Vegas Review-Journal; the Disney figure is as commonly published."
+ },
+ "en-ch08-00": {
+  "kind": "figure",
+  "src": "fig/anatomy-oculus.html",
+  "srcLight": "fig/anatomy-oculus-light.html",
+  "title": "One opening, a moving beam",
+  "caption": "One opening of about 9 m is the Pantheon's only light. The hour moves the patch of sun across the floor and up the wall, here for an equinox at the latitude of Rome (41.9° N). The proportions of the drum are illustrative. Sources are listed in the note above."
+ },
+ "en-ch08-02": {
+  "kind": "figure",
+  "src": "fig/anatomy-daylight.html",
+  "srcLight": "fig/anatomy-daylight-light.html",
+  "title": "What the window gives, what the lamp adds",
+  "caption": "E = DF × E₀. Under an overcast sky of 10 000 lx (assumed), a 2 % daylight factor gives 200 lx at the desk, so the lamp adds 300 lx to reach the 500 lx of an office. At 5 % the window does it alone. The window height drawn is illustrative."
+ },
+ "en-ch08-03": {
+  "kind": "figure",
+  "src": "fig/anatomy-windows.html",
+  "srcLight": "fig/anatomy-windows-light.html",
+  "title": "How much glass the law asks for",
+  "caption": "RGEU art. 71.º asks for at least 1/10 of the floor and never less than 1.08 m²; § 57 of the Polish WT asks for 1:8. A 12 m² bedroom needs 1.20 m² in Portugal and 1.50 m² in Poland. Both are legal minimums. The panes are drawn to scale with each other. Check the new Polish WT, in force from 20 September 2026."
+ },
+ "en-ch08-04": {
+  "kind": "figure",
+  "src": "fig/anatomy-sections.html",
+  "srcLight": "fig/anatomy-sections-light.html",
+  "title": "The section shapes the light",
+  "caption": "The same room with four sections: a side window, windows on both sides, a clerestory and top light. Side light falls steeply, two sides flatten the curve, a clerestory reaches deeper and top light is even. The curves are illustrative shapes after VELUX (2014), and every building in this section is a variation on one of them."
+ },
+ "en-ch08-05": {
+  "kind": "figure",
+  "src": "fig/anatomy-lamplabel.html",
+  "srcLight": "fig/anatomy-lamplabel-light.html",
+  "title": "Lumens per watt and the EU label",
+  "caption": "An 800 lm lamp at different efficacies. The incandescent at 13 lm/W draws 60 W; a 9 W LED reaches 89 lm/W, only class F. Classes from Commission Delegated Regulation (EU) 2019/2015, Annex II."
+ },
+ "en-ch08-06": {
+  "kind": "figure",
+  "src": "fig/anatomy-skyglow.html",
+  "srcLight": "fig/anatomy-skyglow-light.html",
+  "title": "The stars we are losing",
+  "caption": "Skyglow rose by about 9.6 % a year from 2011 to 2022 (Kyba et al., 2023), which compounds to about 2.7 times in eleven years. The number of stars on the disc falls with that brightness as an illustration; the study reports star visibility from naked-eye counts."
+ },
+ "en-ch09-01": {
+  "kind": "figure",
+  "src": "fig/anatomy-dbadd.html",
+  "srcLight": "fig/anatomy-dbadd-light.html",
+  "title": "Decibels add as energy",
+  "caption": "L = 10 log Σ 10^(Lᵢ/10). Two equal sources add 3 dB and ten add 10 dB, so two 60 dB fans give 63 dB and nowhere near 120 dB. This is a worked example of the lecture."
+ },
+ "en-ch09-02": {
+  "kind": "figure",
+  "src": "fig/anatomy-echo.html",
+  "srcLight": "fig/anatomy-echo-light.html",
+  "title": "When a reflection becomes an echo",
+  "caption": "At 343 m/s, sound takes 0.1 s to reach a wall 17 m away and come back, and from about that delay the ear hears a separate repeat. Below it, the reflection merges into the sound as reverberation. The 0.1 s is a round figure."
+ },
+ "en-ch09-03": {
+  "kind": "figure",
+  "src": "fig/anatomy-sabine.html",
+  "srcLight": "fig/anatomy-sabine-light.html",
+  "title": "Sabine: panels against ringing",
+  "caption": "T = 0.161 V/A in a classroom of 10 × 8 × 3 m (240 m³). With α = 0.8 (an assumed value), covering all 80 m² of ceiling gives A = 64 m² and T of about 0.6 s; covering a quarter leaves about 2.4 s. The example counts only the ceiling."
+ },
+ "en-ch09-04": {
+  "kind": "figure",
+  "src": "fig/anatomy-masslaw.html",
+  "srcLight": "fig/anatomy-masslaw-light.html",
+  "title": "The mass law",
+  "caption": "R ≈ 20 log(m·f) − 47. Each doubling of mass adds about 6 dB in theory, and often nearer 5 dB in practice, for twice the weight. The dial is drawn at 500 Hz. It is an idealised estimate for one leaf; a double leaf can add 15 to 20 dB."
+ }
+}

@@ -1,0 +1,576 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>EC&amp;EE Space</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#9a5b13">
+<meta name="apple-mobile-web-app-title" content="EC&amp;EE">
+<meta name="mobile-web-app-capable" content="yes">
+<script>
+window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+<style>
+/* Course book: one reading column, numbered sections, syllabus tables.
+   Palette: paper and ink, one ochre accent carried over from the lecture decks. */
+:root {
+  --bg: #f6f4ef; --fg: #1d2326; --muted: #5b6468; --accent: #9a5b13;
+  --rule: #d9d4c7; --panel: #ece8df; --nav: #ebe6da;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #171b1d; --fg: #e8e6e1; --muted: #a2a9ab; --accent: #e0a458;
+    --rule: #33393c; --panel: #21262a; --nav: #1d2225; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #171b1d; --fg: #e8e6e1; --muted: #a2a9ab; --accent: #e0a458;
+  --rule: #33393c; --panel: #21262a; --nav: #1d2225; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--fg); font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: 17px; line-height: 1.6; margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px; }
+main { max-width: 44rem; margin: 0 auto; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; text-wrap: balance; }
+h2 { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 1.15rem; margin: 2.4rem 0 .6rem;
+  padding-top: .8rem; border-top: 1px solid var(--rule); text-wrap: balance; }
+h3 { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .98rem; margin: 1.4rem 0 .3rem; color: var(--accent); }
+h1.lecture { margin-top: 3rem; padding-top: 1.2rem; border-top: 3px solid var(--accent); }
+section.lesson { scroll-margin-top: 16px; }
+.meta { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .8rem; letter-spacing: .04em;
+  text-transform: uppercase; color: var(--muted); margin: 0 0 .25rem; }
+.byline { color: var(--muted); font-style: italic; margin: 0 0 2rem; }
+.intro-video { margin: 0 0 1.5rem; }
+.intro-video video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; background: #000; border-radius: 4px; }
+.lead { font-size: 1.05rem; }
+p, li { max-width: 65ch; }
+ul, ol { padding-left: 1.2rem; }
+strong { font-weight: 700; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+.nav { background: var(--nav); border: 1px solid var(--rule); border-radius: 4px; padding: .8rem 1rem; margin: 0 0 1.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .88rem; }
+.nav strong { display: block; margin-bottom: .3rem; font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.nav ol { margin: 0; padding-left: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
+.table-wrap { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+th, td { text-align: left; padding: .45rem .55rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: .78rem; text-transform: uppercase; letter-spacing: .03em; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.eq { overflow-x: auto; padding: .4rem 0; }
+.ref { padding-left: 1.6rem; text-indent: -1.6rem; font-size: .92rem; margin: .5rem 0; max-width: 65ch; }
+.ref-note { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .8rem; color: var(--muted); }
+.flag { color: var(--accent); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .82rem; }
+.callout { background: var(--panel); border-left: 3px solid var(--accent); padding: .8rem 1rem; margin: 1.2rem 0; border-radius: 2px; }
+.callout p { margin: .3rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.status { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; color: var(--muted); }
+/* The word "Flag" opens the figure on the note's subject: a Hairline or Anatomy figure, or an openly licensed image. */
+.flag-word { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline dotted; text-underline-offset: .2em; }
+.flag-word::after { content: " ▸"; font-size: .8em; }
+.flag-word[aria-expanded="true"]::after { content: " ▾"; }
+.flag-word:hover, .flag-word:focus-visible { text-decoration-style: solid; }
+.flag-fig { border: 1px solid var(--rule); border-left: 3px solid var(--accent); background: var(--panel); border-radius: 2px;
+  padding: .8rem 1rem; margin: -.4rem 0 1.2rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; }
+.flag-fig h4 { margin: 0 0 .5rem; font-size: .9rem; }
+.flag-fig iframe { display: block; width: 100%; height: 520px; border: 0; border-radius: 4px; background: var(--bg); }
+.flag-fig img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.flag-fig p { margin: .6rem 0 0; color: var(--muted); max-width: none; }
+.flag-fig .credit { font-size: .75rem; }
+@media (max-width: 520px) { .flag-fig iframe { height: 440px; } }
+.bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: .5rem 0; margin: -.5rem 0 1rem; background: var(--bg); border-bottom: 1px solid var(--rule); }
+.lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .78rem; }
+.lang button { font: inherit; font-weight: 600; color: var(--muted); background: none; border: 0; padding: .3rem .65rem; min-height: 32px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+.lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.lang a { font: inherit; font-weight: 600; color: var(--muted); text-decoration: none; padding: .3rem .65rem; min-height: 32px; box-sizing: border-box; display: inline-flex; align-items: center; }
+.lang a:hover { color: var(--fg); }
+.lang a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.lang a::after { content: " ↗"; font-size: .85em; }
+.atlas .flag-fig { margin: 1rem 0 1.4rem; }
+.zc { border-top: 2px solid var(--accent); margin: 1.8rem 0 2.2rem; padding-top: .7rem; }
+.zc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .6rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.zc-head h4 { margin: 0; font-size: 1.04rem; flex: 1 1 14rem; }
+.zc-n, .zc-hdd { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.zc-sub { margin: .25rem 0 .8rem; color: var(--muted); font-size: .92rem; }
+.zc-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-bottom: .6rem; }
+.zc-side { margin: 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--panel); padding: .55rem .6rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .8rem; line-height: 1.35; }
+.zc-art { display: flex; align-items: center; gap: .4rem; margin-bottom: .45rem; }
+.zc-art img { display: block; flex: 1 1 auto; min-width: 0; width: calc(100% - 66px); height: 118px; object-fit: contain; }
+.zm { flex: 0 0 58px; width: 58px; height: 105px; }
+.zm-land { fill: var(--bg); stroke: var(--fg); stroke-width: .9; stroke-linejoin: round; }
+.zm-dot { fill: #c1272d; stroke: var(--bg); stroke-width: .7; }
+.zm-area { fill: #c1272d; fill-opacity: .25; stroke: #c1272d; stroke-width: .7; stroke-dasharray: 2 1.5; }
+.zc-side figcaption span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.zc-note { color: var(--accent); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .82rem; }
+@media (max-width: 520px) { .zc-pair { grid-template-columns: minmax(0, 1fr); } }
+body.is-lab main { max-width: 72rem; }
+.lab-lead { max-width: 65ch; }
+.lab-grid { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); margin-top: 1.2rem; }
+.lab-card { display: flex; flex-direction: column; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); overflow: hidden; }
+.lab-card iframe { display: block; width: 100%; aspect-ratio: 600 / 478; border: 0; background: var(--bg); }
+.lab-body { display: flex; flex-direction: column; gap: .5rem; flex: 1; padding: .8rem 1rem 1rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .88rem; }
+.lab-body h2 { margin: 0; padding: 0; border: 0; font-size: 1.02rem; }
+.lab-body p { margin: 0; max-width: none; color: var(--muted); }
+.lab-cta { align-self: flex-start; margin-top: auto; padding: .5rem .85rem; min-height: 36px; box-sizing: border-box; border-radius: 4px; background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none; }
+.lab-cta:hover { filter: brightness(1.1); } .lab-cta:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.podcast { margin: 0 0 1.4rem; padding: .7rem .9rem; border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 2px; background: var(--panel); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; }
+.podcast strong { display: block; margin-bottom: .35rem; }
+.podcast audio { display: block; width: 100%; }
+.site-note { margin: 3rem 0 0; padding-top: .8rem; border-top: 1px solid var(--rule); color: var(--muted); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .75rem; }
+.site-note p { margin: .35rem 0; max-width: none; }
+.lab-note { margin-top: 1.2rem; color: var(--muted); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .8rem; }
+@media (max-width: 719px) { .lab-card iframe { aspect-ratio: auto; height: 340px; } }
+@media (min-width: 720px) { .lab-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } .lab-card { grid-column: span 3; } }
+@media (min-width: 1040px) { .lab-card:nth-child(n+3) { grid-column: span 2; } }
+/* University gate: Lisbon (PT | EN) or Warsaw (EN). The book opens on it until a choice is saved or ?uni= is in the link. */
+body.nouni .bar, body.nouni #theory, body.nouni #lab, body.nouni #machine, body.nouni .site-note { display: none !important; }
+body:not(.nouni) .unigate { display: none; }
+.unigate { max-width: 60rem; margin: 6vh auto 0; text-align: center; }
+.unigate h1 { font-size: 2rem; margin: 0 0 .3rem; }
+.unigate .sub { font-style: italic; color: var(--muted); margin: 0 0 1.8rem; }
+.unigrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.2rem; text-align: center; }
+.unicard { font: inherit; color: var(--fg); display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: 1.4rem 1.2rem 1.3rem;
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.unicard:hover, .unicard:focus-visible { border-color: var(--accent); box-shadow: 0 6px 22px rgba(60,40,10,.10); transform: translateY(-2px); outline: none; }
+.unicard .ulogo { width: 100%; height: 7rem; display: flex; align-items: center; justify-content: center; background: #f6f4ef; border-radius: 4px; margin-bottom: .4rem; }
+.unicard .ulogo img { max-height: 5.4rem; max-width: 88%; display: block; }
+img.inv { filter: invert(1); }
+.unicard b { font-size: 1.2rem; }
+.unicard .usub { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .82rem; color: var(--muted); }
+.unicard .ulang { margin-top: .3rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .72rem; font-weight: 600; letter-spacing: .06em;
+  padding: .1rem .6rem; border: 1px solid var(--accent); border-radius: 20px; color: var(--accent); }
+.unigate .hint { margin-top: 1.4rem; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: .85rem; color: var(--muted); }
+.unichip { display: inline-flex; align-items: center; gap: .45rem; font: 600 .78rem system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg);
+  background: none; border: 1px solid var(--rule); border-radius: 4px; padding: .2rem .6rem; min-height: 32px; cursor: pointer; }
+.unichip:hover, .unichip:focus-visible { border-color: var(--accent); outline: none; }
+.unichip .lg { display: block; background: #f6f4ef; border-radius: 2px; padding: 1px 3px; }
+.unichip img { height: 18px; width: auto; display: block; }
+.unichip .swap { color: var(--muted); }
+.lang[hidden], .unigate[hidden] { display: none !important; }
+.bar-end { display: inline-flex; gap: .5rem; flex-wrap: wrap; }
+.machine-card { display: flex; flex-direction: column; max-width: 34rem; margin-top: 1.2rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); overflow: hidden; }
+.machine-card .ulogo { display: flex; align-items: center; justify-content: center; height: 7rem; background: #f6f4ef; }
+.machine-card .ulogo img { max-height: 5rem; max-width: 80%; display: block; }
+</style>
+
+<main>
+<div class="bar"><div class="lang" role="group" id="view-group"><button type="button" data-view="theory" id="v-theory" aria-pressed="true"></button><a id="v-machine" href="https://ncorticos.github.io/ec-ee-machine-pt/" target="_blank" rel="noopener">Machine</a><button type="button" data-view="lab" aria-pressed="false">Design Lab</button></div><div class="bar-end"><button type="button" class="unichip" id="unichip"></button><div class="lang" role="group" id="lang-group"><button type="button" data-lang="pt" aria-pressed="false">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></div>
+<div id="theory">
+<p class="meta" id="t-meta"></p>
+<h1 id="t-title"></h1>
+<p class="byline" id="t-byline"></p>
+
+<figure class="intro-video" id="t-video-wrap" hidden><video id="t-video" controls playsinline preload="metadata"></video></figure>
+
+<nav class="nav" id="t-nav-wrap">
+  <strong id="t-nav"></strong>
+  <ol id="t-toc"></ol>
+</nav>
+
+<p class="status" id="status"></p>
+
+<section id="front" class="lesson"></section>
+<section id="l01" class="lesson"></section>
+<section id="l02" class="lesson"></section>
+<section id="l03" class="lesson"></section>
+<section id="l04" class="lesson"></section>
+<section id="l05" class="lesson"></section>
+<section id="l06" class="lesson"></section>
+<section id="l07" class="lesson"></section>
+<section id="l08" class="lesson"></section>
+<section id="l09" class="lesson"></section>
+<section id="l10" class="lesson"></section>
+</div>
+<section id="machine" hidden></section>
+<section id="lab" hidden></section>
+<section class="unigate" id="unigate" aria-labelledby="unigate-h">
+  <h1 id="unigate-h">Choose your university</h1>
+  <p class="sub">Escolha a sua universidade · Wybierz swoją uczelnię</p>
+  <div class="unigrid">
+    <button type="button" class="unicard" data-uni="lisbon"><span class="ulogo"><img class="inv" src="img/lisbon.png" alt="Faculdade de Arquitetura, Universidade de Lisboa"></span><b>Lisbon School of Architecture</b><span class="usub">Faculdade de Arquitetura · Universidade de Lisboa</span><span class="ulang">PT · EN</span></button>
+    <button type="button" class="unicard" data-uni="warsaw"><span class="ulogo"><img src="img/warsaw.svg" alt="WULS, Warsaw University of Life Sciences"></span><b>Warsaw University of Life Sciences</b><span class="usub">SGGW · Szkoła Główna Gospodarstwa Wiejskiego w Warszawie</span><span class="ulang">EN</span></button>
+  </div>
+  <p class="hint">You can change it later from the top bar.</p>
+</section>
+<footer class="site-note"><p id="t-foot" hidden></p><p id="t-ver"></p></footer>
+</main>
+
+<script>
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function inl(s){
+  s = esc(s);
+  s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, function(m, t, u){
+    return u.indexOf('mailto:') === 0 ? t : '<a href="' + u + '" target="_blank" rel="noopener">' + t + '</a>';
+  });
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  s = s.replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+  return s;
+}
+function cells(r){ return r.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(function(c){ return c.trim(); }); }
+function render(md){
+  var lines = md.split('\n'), out = [], i = 0;
+  while (i < lines.length) {
+    var l = lines[i], m;
+    if (!l.trim()) { i++; continue; }
+    if ((m = l.match(/^(#{1,4})\s+(.*)$/))) {
+      var lvl = m[1].length, t = m[2], id = '', lm = t.match(/^(?:Lecture|Aula) (\d)/);
+      if (lvl === 1 && lm) id = ' id="l0' + lm[1] + '"';
+      if (lvl === 1) out.push('<h1 class="lecture"' + id + '>' + inl(t) + '</h1>');
+      else out.push('<h' + lvl + '>' + inl(t) + '</h' + lvl + '>');
+      i++; continue;
+    }
+    if (/^\s*\|/.test(l)) {
+      var rows = [];
+      while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(lines[i]); i++; }
+      var head = cells(rows[0]);
+      var body = rows.slice(1).filter(function(r){ return !/^\s*\|?\s*:?-{2,}/.test(r); }).map(cells);
+      out.push('<div class="table-wrap"><table><thead><tr>' + head.map(function(c){ return '<th>' + inl(c) + '</th>'; }).join('') +
+        '</tr></thead><tbody>' + body.map(function(r){ return '<tr>' + r.map(function(c){ return '<td' + (/^L\.\d/.test(c) ? ' class="num"' : '') + '>' + inl(c) + '</td>'; }).join('') + '</tr>'; }).join('') +
+        '</tbody></table></div>');
+      continue;
+    }
+    if (/^\s*-\s+/.test(l)) {
+      var items = [];
+      while (i < lines.length && /^\s*-\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*-\s+/, '')); i++; }
+      out.push('<ul>' + items.map(function(t){ return '<li>' + inl(t) + '</li>'; }).join('') + '</ul>');
+      continue;
+    }
+    if (/^\s*\d+\.\s+/.test(l)) {
+      var oitems = [];
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) { oitems.push(lines[i].replace(/^\s*\d+\.\s+/, '')); i++; }
+      out.push('<ol>' + oitems.map(function(t){ return '<li>' + inl(t) + '</li>'; }).join('') + '</ol>');
+      continue;
+    }
+    var buf = [];
+    while (i < lines.length && lines[i].trim() && !/^(#|\s*\||\s*-\s+|\s*\d+\.\s+)/.test(lines[i])) { buf.push(lines[i]); i++; }
+    out.push('<p>' + inl(buf.join(' ')) + '</p>');
+  }
+  return out.join('\n');
+}
+/* Language: the page carries both versions and switches without a reload. */
+var IDS = ['front', 'l01', 'l02', 'l03', 'l04', 'l05', 'l06', 'l07', 'l08', 'l09', 'l10'];
+var NAMES = ['ch01', 'ch02', 'ch03', 'ch04', 'ch05', 'ch06', 'ch07', 'ch08', 'ch09', 'ch10'];
+var T = {
+  en: { doc: 'EC&EE Course Book', meta: 'Academic year 2026 / Required, taught every semester · Faculdade de Arquitetura, Universidade de Lisboa', title: 'Environmental Comfort and Energy Efficiency: Course Book', byline: 'By Nuno Dinis Cortiços, Carlos Duarte and Miguel Gama', nav: 'Contents', group: 'Language',
+    toc: ['Syllabus', 'L.01 Climate evolution', 'L.02 Climate analysis', 'L.03 Bioclimatic architecture', 'L.04 Passive systems, part 1', 'L.05 Passive systems, part 2', 'L.06 Active systems and NZEB', 'L.07 Renewable energy', 'L.08 Natural and artificial lighting', 'L.09 Acoustics', 'L.10 Comfort in cities and buildings'],
+    loading: 'Loading course text…', failed: 'The course text could not be loaded.', chfail: 'This chapter could not be loaded.', podTitle: 'Listen to the summary of the lesson', podFoot: 'The podcasts are summaries narrated by artificial intelligence in the lecturer\'s cloned voice. Their content was curated and confirmed by the lecturer, who verified the accuracy of what is said. The text of each lesson has the full detail.', ver: 'Version', hint: 'Point at the figure; the play button shows it moving.', flag: 'Flag', fig: 'Figure', via: 'via Wikimedia Commons', dir: 'content/', figs: 'figures.json', theory: 'Theory', viewGroup: 'Part of the course', machine: 'Machine', machineOpen: 'Open the Machine', machineLead: 'The classroom quizzes of the course. Each student gets a different random set of questions on the lecture, and the result goes to the lecturer.', machineBody: 'It opens in a new tab, for your university. Type your name, choose your group and the lecture, then press Proceed.', uniChange: 'change university', labLead: 'The practical part of the course: five tools to analyse a climate, design, build, measure and rate. Move the pointer over a figure to see what the tool does, then open the app.', labOpen: 'Open the app', labStore: 'Open in the App Store', labNew: '(opens in a new tab)', labNote: 'The figures explain what each tool does; their values are examples, not results from the tools. ' },
+  pt: { doc: 'Manual do Curso EC&EE', meta: 'Ano letivo 2026 / Obrigatória, lecionada todos os semestres · Faculdade de Arquitetura, Universidade de Lisboa', title: 'Conforto Ambiental e Eficiência Energética: Manual do Curso', byline: 'Por Nuno Dinis Cortiços, Carlos Duarte e Miguel Gama', nav: 'Índice', group: 'Idioma',
+    toc: ['Programa', 'L.01 Evolução climática', 'L.02 Análise climática', 'L.03 Arquitetura bioclimática', 'L.04 Sistemas passivos, parte 1', 'L.05 Sistemas passivos, parte 2', 'L.06 Sistemas ativos e NZEB', 'L.07 Energias renováveis', 'L.08 Iluminação natural e artificial', 'L.09 Acústica', 'L.10 Conforto nas cidades e nos edifícios'],
+    loading: 'A carregar o texto do curso…', failed: 'O texto do curso não pôde ser carregado.', chfail: 'Este capítulo não pôde ser carregado.', podTitle: 'Ouvir o resumo da aula', podFoot: 'Os podcasts são resumos narrados por inteligência artificial com a voz clonada do docente. O seu conteúdo foi curado e confirmado pelo docente, que verificou a exatidão do que é dito. O texto de cada aula tem o detalhe completo.', ver: 'Versão', hint: 'Aponte para a figura; o botão de reprodução mostra-a em movimento.', flag: 'Nota', fig: 'Figura', via: 'via Wikimedia Commons', dir: 'content_pt/', figs: 'figures_pt.json', theory: 'Teoria', viewGroup: 'Parte do curso', machine: 'Máquina', machineOpen: 'Abrir a Máquina', machineLead: 'Os questionários de aula do curso. Cada estudante recebe um conjunto diferente de perguntas, ao acaso, sobre a aula, e o resultado segue para o docente.', machineBody: 'Abre num novo separador, para a sua universidade. Escreva o seu nome, escolha o grupo e a aula e carregue em Prosseguir.', uniChange: 'mudar de universidade', labLead: 'A parte prática do curso: cinco ferramentas para analisar o clima, projetar, construir, medir e classificar. Passe o ponteiro por uma figura para ver o que a ferramenta faz e, depois, abra a aplicação.', labOpen: 'Abrir a aplicação', labStore: 'Abrir na App Store', labNew: '(abre num novo separador)', labNote: 'As figuras explicam o que cada ferramenta faz; os valores são exemplos, não resultados das ferramentas.' }
+};
+var APPS = [
+  { id: 'climate', url: 'https://cfcduarte363.github.io/climate-advisor/', name: 'Climate Advisor',
+    pt: 'Abre um ficheiro meteorológico .epw e mostra o ano em tapetes horários, a carta psicrométrica com as zonas de Givoni, rosas dos ventos, percurso solar, conforto adaptativo e graus-dias.',
+    en: 'Opens an .epw weather file and shows the year as hourly carpets, the psychrometric chart with Givoni zones, wind roses, sun path, adaptive comfort and degree-days.' },
+  { id: 'architecture', url: 'https://ncorticos.github.io/architecture-advisor-2-pt/', pl: 'https://ncorticos.github.io/architecture-advisor-2-pl/',
+    plText: 'From the site and its climate, classifies the climate (Köppen–Geiger, the PN-EN 12831 winter zones and the PN-76/B-03420 summer zones) and guides bioclimatic design: orientation, compactness, roof, glazing, shading, plan and air.', name: 'Architecture Advisor',
+    pt: 'A partir do local e do clima, classifica o clima (Köppen–Geiger, zonas do SCE) e orienta o projeto bioclimático: orientação, compacidade, cobertura, envidraçados, sombreamento e ar.',
+    en: 'From the site and its climate, classifies the climate (Köppen–Geiger, SCE zones) and guides bioclimatic design: orientation, compactness, roof, glazing, shading and air.' },
+  { id: 'construction', url: 'https://ncorticos.github.io/construction-advisor-pt/', pl: 'https://ncorticos.github.io/construction-advisor-pl/',
+    plText: 'Builds each construction element layer by layer and works out its U-value against the WT 2021 limit, with the climate zone of the site from the nearest IMGW station, the missing insulation and the budget per element and in total.', name: 'Construction Advisor',
+    pt: 'Monta cada elemento construtivo camada a camada, calcula o coeficiente U face ao limite do SCE, o isolamento em falta e o orçamento por elemento e total.',
+    en: 'Builds each construction element layer by layer and works out its U-value against the SCE limit, the missing insulation and the budget per element and in total.' },
+  { id: 'field', url: 'https://ncorticos.github.io/field-advisor-pt/', pl: 'https://ncorticos.github.io/field-advisor-pl/', name: 'Field Advisor',
+    pt: 'Transforma o telemóvel num medidor didático: ruído, reverberação (RT60) e luz, dentro e fora da janela. Não substitui um sonómetro nem um luxímetro.',
+    en: 'Turns your phone into a teaching meter: noise, reverberation (RT60) and light, inside and outside the window. It does not replace a sound or light meter.' },
+  { id: 'certificate', url: 'https://apps.apple.com/pt/app/certificado-energ%C3%A9tico/id6760972219?l=en-GB', name: 'Certificado Energético', store: true, pl: 'https://ncorticos.github.io/energy-studio-pl/',
+    plId: 'energy', plName: 'Energy Studio PL',
+    plText: 'Web app for Polish homes, a house or an apartment. It builds a monthly energy balance from the walls, windows, thermal bridges, ventilation and the reference climate of a Polish weather station, adds heating, hot water, PV and solar thermal, and gives EU, EK and EP in kWh/(m²·year), with a one-page report. An educational model, not an official energy performance certificate.',
+    pt: 'App para iPhone e iPad que estima a classe energética de uma habitação em Portugal, de A+ a F, em seis passos. É uma estimativa, não um certificado oficial da ADENE.',
+    en: 'iPhone and iPad app that estimates a home\'s energy class in Portugal, from A+ to F, in six steps. It is an estimate, not an official ADENE certificate.' }
+];
+var VIEW = 'theory';
+/* University: Lisbon School of Architecture (PT | EN) or Warsaw University of Life Sciences (EN only). */
+var UNIS = {
+  lisbon: { short: 'FA ULisboa', name: 'Lisbon School of Architecture', langs: ['pt', 'en'], logo: 'img/lisbon.png', inv: true },
+  warsaw: { short: 'WULS', name: 'Warsaw University of Life Sciences', langs: ['en'], logo: 'img/warsaw.svg', syllabus: 'content_sggw/', chapters: ['ch02', 'ch03'], figs: 'figures_sggw.json', pods: 'en_sggw',
+    video: { base: 'video/course-en-sggw', label: 'Course presentation video', tracks: 'English captions', lang: 'en' },
+    meta: 'Academic year 2026 / Required, taught every semester · Warsaw University of Life Sciences (WULS)',
+    byline: 'By Nuno Dinis Cortiços and Maja Sutkowska (Architecture Groups)' }
+};
+var UNI_ALIAS = { lisbon: 'lisbon', lisboa: 'lisbon', fa: 'lisbon', ulisboa: 'lisbon', warsaw: 'warsaw', warszawa: 'warsaw', sggw: 'warsaw', wuls: 'warsaw' };
+var UNI = (function(){
+  try { var q = UNI_ALIAS[(new URLSearchParams(location.search).get('uni') || '').toLowerCase()]; if (q) { try { localStorage.setItem('ecee-uni', q); } catch (e) {} return q; } } catch (e) {}
+  try { var v = localStorage.getItem('ecee-uni'); if (UNIS[v]) return v; } catch (e) {}
+  return '';
+})();
+/* Each university has its own Machine: Lisbon a clean copy, Warsaw the original one with its students' results. */
+function machineURL(){ return (UNI === 'warsaw' ? 'https://ncorticos.github.io/ec-ee-machine/' : 'https://ncorticos.github.io/ec-ee-machine-pt/') + '?lang=' + LANG; }
+function renderMachine(){
+  var t = T[LANG], U = UNIS[UNI] || UNIS.lisbon, src = machineURL();
+  document.getElementById('machine').innerHTML = '<h1>' + t.machine + '</h1><p class="lead lab-lead">' + t.machineLead + '</p>' +
+    '<article class="machine-card"><span class="ulogo"><img' + (U.inv ? ' class="inv"' : '') + ' src="' + U.logo + '" alt=""></span><div class="lab-body"><h2>EC&amp;EE Machine · ' + esc(U.name) + '</h2><p>' + t.machineBody + '</p>' +
+    '<a class="lab-cta" href="' + src + '" target="_blank" rel="noopener">' + t.machineOpen + ' <span aria-hidden="true">↗</span><span class="sr"> ' + t.labNew + '</span></a></div></article>';
+}
+function renderLab(){
+  var t = T[LANG], dark = matchMedia('(prefers-color-scheme: dark)').matches, ln = LANG;
+  document.getElementById('lab').innerHTML = '<h1>Design Lab</h1><p class="lead lab-lead">' + t.labLead + '</p><div class="lab-grid">' + APPS.map(function(a){
+    var w = UNI === 'warsaw' && a.pl, nm = (w && a.plName) || a.name;
+    return '<article class="lab-card"><iframe loading="lazy" title="' + esc(nm) + '" src="lab/' + ((w && a.plId) || a.id) + '-' + ln + (dark ? '' : '-light') + '.html"></iframe><div class="lab-body"><h2>' + esc(nm) + '</h2><p>' + esc((w && a.plText) || a[ln]) + '</p><a class="lab-cta" href="' + ((UNI === 'warsaw' && a.pl) || a.url) + '" target="_blank" rel="noopener">' + (a.store && !(UNI === 'warsaw' && a.pl) ? t.labStore : t.labOpen) + ' <span aria-hidden="true">↗</span><span class="sr"> ' + t.labNew + '</span></a></div></article>';
+  }).join('') + '</div><p class="lab-note">' + t.labNote + '</p>';
+}
+function setView(v, push){
+  if (v !== 'lab' && v !== 'machine') v = 'theory';
+  VIEW = v;
+  var lab = v === 'lab', mach = v === 'machine';
+  document.body.classList.toggle('is-lab', lab);
+  document.getElementById('theory').hidden = v !== 'theory';
+  document.getElementById('lab').hidden = !lab;
+  document.getElementById('machine').hidden = !mach;
+  if (mach) renderMachine();
+  Array.prototype.forEach.call(document.querySelectorAll('[data-view]'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.view === v)); });
+  if (lab) renderLab();
+  document.title = lab ? 'Design Lab · ' + T[LANG].doc : mach ? T[LANG].machine + ' · ' + T[LANG].doc : T[LANG].doc;
+  if (push) { try { var u = new URL(location.href); if (v !== 'theory') u.searchParams.set('view', v); else u.searchParams.delete('view'); history.replaceState(null, '', u); } catch (e) {} window.scrollTo(0, 0); }
+}
+var LANG = 'pt', RUN = 0, FIGS = {};
+/* Set by stamp_book.py before each publish. */
+var BUILD = { n: 41, at: '2026-12-06T22:45:00Z' };
+/* Only the first mention of the author, in the book's byline, links to the personal page. */
+var ME_URL = 'https://ncorticos.github.io/professor-nuno-corticos/';
+var ME_RE = /Nuno Dinis Cortiços|Nuno Cortiços|N\.\s?D\.\s?Cortiços|Cortiços,\s?N\.(?:\s?D\.)?/g;
+function linkName(root){
+  var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), hits = [], n;
+  while ((n = w.nextNode())) {
+    ME_RE.lastIndex = 0;
+    if (ME_RE.test(n.nodeValue) && !(n.parentElement && n.parentElement.closest('a, button, script, style, mjx-container'))) hits.push(n);
+  }
+  hits.forEach(function(node){
+    var text = node.nodeValue, frag = document.createDocumentFragment(), at = 0;
+    text.replace(ME_RE, function(m, i){
+      frag.appendChild(document.createTextNode(text.slice(at, i)));
+      var a = document.createElement('a');
+      a.href = ME_URL; a.target = '_blank'; a.rel = 'noopener'; a.textContent = m;
+      frag.appendChild(a);
+      at = i + m.length;
+      return m;
+    });
+    frag.appendChild(document.createTextNode(text.slice(at)));
+    node.parentNode.replaceChild(frag, node);
+  });
+}
+function figPanel(f){
+  var t = T[LANG], box = document.createElement('figure');
+  box.className = 'flag-fig';
+  if (f.kind === 'figure') {
+    box.innerHTML = '<h4>' + esc(f.title) + '</h4><iframe loading="lazy" title="' + esc(f.title) + '" src="' + (f.srcLight && !matchMedia('(prefers-color-scheme: dark)').matches ? f.srcLight : f.src) + '"></iframe>' +
+      '<p>' + esc(f.caption) + (f.hint === false ? '' : ' ' + t.hint) + '</p>';
+    var fr = box.querySelector('iframe');
+    var fitFrame = function(){ try { fr.style.height = '0'; fr.style.height = fr.contentDocument.documentElement.scrollHeight + 'px'; } catch (e) { fr.style.height = ''; } };
+    fr.addEventListener('load', fitFrame);
+    window.addEventListener('resize', fitFrame);
+  } else {
+    var lic = f.licenseUrl ? '<a href="' + f.licenseUrl + '">' + esc(f.license) + '</a>' : esc(f.license);
+    box.innerHTML = '<h4>' + esc(f.title) + '</h4><img loading="lazy" src="' + f.src + '" alt="' + esc(f.alt) + '">' +
+      '<p>' + esc(f.caption) + '</p><p class="credit">' + esc(f.credit) + ', ' + lic + ', <a href="' + f.page + '">' + t.via + '</a>.</p>';
+  }
+  return box;
+}
+function toggler(b, p, f){
+  var box = null;
+  b.setAttribute('aria-expanded', 'false');
+  b.title = f.title;
+  b.addEventListener('click', function(){
+    if (!box) { box = figPanel(f); p.after(box); }
+    else box.hidden = !box.hidden;
+    b.setAttribute('aria-expanded', String(!box.hidden));
+  });
+}
+function attachPodcast(sec, ch, pods){
+  var src = pods && pods[LANG] && pods[LANG][ch];
+  if (!src) return;
+  var t = T[LANG], box = document.createElement('figure'), anchor = sec.querySelector('.byline');
+  box.className = 'podcast';
+  box.innerHTML = '<strong>' + t.podTitle + '</strong><audio controls preload="none" src="' + src + '"></audio>';
+  if (anchor) anchor.after(box); else sec.prepend(box);
+}
+function attachFlags(sec, ch){
+  Array.prototype.forEach.call(sec.querySelectorAll('p.flag'), function(p, n){
+    var f = FIGS['en-' + ch + '-' + (n < 10 ? '0' : '') + n];
+    var first = p.firstChild;
+    if (!f || !first || first.nodeType !== 3) return;
+    var m = /^\s*(Flag:?|Nota:?|\[VERIFY\]|\[BUILD\]|\[VERIFICAR\]|\[CONSTRUIR\])/.exec(first.nodeValue) || /^\s*()/.exec(first.nodeValue);
+    var b = document.createElement('button');
+    b.className = 'flag-word'; b.type = 'button'; b.textContent = m[1] || T[LANG].flag;
+    toggler(b, p, f);
+    first.nodeValue = (m[1] ? '' : ' ') + first.nodeValue.slice(m.index + m[0].length);
+    p.insertBefore(b, first);
+  });
+}
+function attachHeads(sec, ch){
+  Array.prototype.forEach.call(sec.querySelectorAll('h2, h3'), function(h){
+    var f = FIGS['en-' + ch + '-h-' + h.textContent.trim()];
+    if (!f) return;
+    var p = document.createElement('p'), b = document.createElement('button');
+    p.className = 'flag'; b.className = 'flag-word'; b.type = 'button'; b.textContent = T[LANG].fig;
+    toggler(b, p, f);
+    p.appendChild(b); p.appendChild(document.createTextNode(' ' + f.title));
+    h.after(p);
+  });
+}
+function attachInline(sec, ch){
+  Array.prototype.forEach.call(sec.querySelectorAll('[data-fig]'), function(el){
+    var f = FIGS['en-' + ch + '-i-' + el.dataset.fig];
+    if (f) el.replaceWith(figPanel(f)); else el.remove();
+  });
+}
+var VIDEO = {
+  en: { base: 'video/course-en', label: 'Course presentation video', tracks: 'English captions', lang: 'en' },
+  pt: { base: 'video/course-pt', label: 'Vídeo de apresentação da unidade curricular', tracks: 'Legendas em português', lang: 'pt' }
+};
+function setVideo(v){
+  var wrap = document.getElementById('t-video-wrap'), el = document.getElementById('t-video');
+  if (el.dataset.base === (v ? v.base : '')) return;
+  el.pause();
+  el.innerHTML = '';
+  el.dataset.base = v ? v.base : '';
+  wrap.hidden = !v;
+  if (!v) { el.removeAttribute('src'); el.removeAttribute('poster'); el.load(); return; }
+  el.poster = v.base + '.jpg';
+  el.setAttribute('aria-label', v.label);
+  var src = document.createElement('source');
+  src.src = v.base + '.mp4'; src.type = 'video/mp4';
+  el.appendChild(src);
+  el.load();
+  fetch(v.base + '.vtt.txt').then(function(r){ return r.text(); }).then(function(text){
+    if (el.dataset.base !== v.base) return;
+    var tr = document.createElement('track');
+    tr.kind = 'captions'; tr.srclang = v.lang; tr.label = v.tracks;
+    tr.src = URL.createObjectURL(new Blob([text], { type: 'text/vtt' }));
+    el.appendChild(tr);
+  }).catch(function(){});
+}
+function chrome(){
+  var t = T[LANG];
+  document.documentElement.lang = LANG === 'pt' ? 'pt-PT' : 'en';
+  document.title = t.doc;
+  var U = UNIS[UNI] || UNIS.lisbon;
+  document.getElementById('t-meta').textContent = U.meta || t.meta;
+  document.getElementById('t-title').textContent = t.title;
+  document.getElementById('t-byline').textContent = (UNIS[UNI] || {}).byline || t.byline;
+  linkName(document.getElementById('t-byline'));
+  document.getElementById('t-ver').textContent = t.ver + ' ' + BUILD.n + ' · ' + new Intl.DateTimeFormat(LANG === 'pt' ? 'pt-PT' : 'en-GB', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Lisbon' }).format(new Date(BUILD.at));
+  setVideo(UNI === 'warsaw' ? (UNIS.warsaw.video || null) : VIDEO[LANG]);
+  document.getElementById('t-nav').textContent = t.nav;
+  document.getElementById('t-nav-wrap').setAttribute('aria-label', t.nav);
+  document.getElementById('lang-group').setAttribute('aria-label', t.group);
+  document.getElementById('t-toc').innerHTML = t.toc.map(function(x, i){ return '<li><a href="#' + IDS[i] + '">' + esc(x) + '</a></li>'; }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.lang === LANG)); });
+  document.getElementById('v-theory').textContent = t.theory;
+  var vm = document.getElementById('v-machine');
+  vm.textContent = t.machine;
+  vm.href = machineURL();
+  vm.title = t.machineOpen + ' (' + U.name + ')';
+  document.getElementById('lang-group').hidden = U.langs.length < 2;
+  var chip = document.getElementById('unichip');
+  chip.innerHTML = '<span class="lg"><img' + (U.inv ? ' class="inv"' : '') + ' src="' + U.logo + '" alt=""></span><span>' + esc(U.short) + '</span><span class="swap" aria-hidden="true">⇄</span>';
+  chip.title = U.name + ' · ' + t.uniChange;
+  chip.setAttribute('aria-label', U.name + ', ' + t.uniChange);
+  document.getElementById('view-group').setAttribute('aria-label', t.viewGroup);
+}
+async function build(){
+  var run = ++RUN, t = T[LANG], status = document.getElementById('status');
+  status.textContent = t.loading;
+  try {
+    var figs = {};
+    try { figs = await (await fetch(t.figs)).json(); } catch (e) {}
+    var pods = {};
+    try { pods = await (await fetch('podcasts.json')).json(); } catch (e) {}
+    var U = UNIS[UNI] || {}, own = U.chapters || [];
+    if (U.figs) {
+      try {
+        var extra = await (await fetch(U.figs)).json();
+        Object.keys(figs).forEach(function(k){ if (own.some(function(c){ return k.indexOf('en-' + c + '-') === 0; })) delete figs[k]; });
+        Object.assign(figs, extra);
+      } catch (e) {}
+    }
+    if (U.pods) { var pl = {}; pl[LANG] = Object.assign({}, pods[LANG] || {}); own.forEach(function(c){ delete pl[LANG][c]; }); Object.assign(pl[LANG], pods[U.pods] || {}); pods = pl; }
+    var md = await (await fetch(((UNIS[UNI] || {}).syllabus || t.dir) + 'syllabus.md')).text();
+    if (run !== RUN) return;
+    FIGS = figs;
+    document.getElementById('front').innerHTML = render(md.split(/^(?=# (?:Lecture|Aula) \d)/m)[0]);
+    var texts = await Promise.all(NAMES.map(function(n){ return fetch((own.indexOf(n) >= 0 ? U.syllabus : t.dir) + n + '.html').then(function(r){ if (!r.ok) throw new Error(n); return r.text(); }).catch(function(){ return null; }); }));
+    if (run !== RUN) return;
+    texts.forEach(function(text, k){
+      var sec = document.getElementById(IDS[k + 1]);
+      if (text === null) { sec.innerHTML = '<p class="flag">' + t.chfail + '</p>'; return; }
+      sec.innerHTML = text;
+      attachPodcast(sec, NAMES[k], pods); attachFlags(sec, NAMES[k]); attachHeads(sec, NAMES[k]); attachInline(sec, NAMES[k]);
+    });
+    var foot = document.getElementById('t-foot');
+    foot.textContent = t.podFoot;
+    foot.hidden = !(pods[LANG] && Object.keys(pods[LANG]).length);
+    status.textContent = '';
+    if (window.MathJax && MathJax.typesetPromise) {
+      if (MathJax.typesetClear) MathJax.typesetClear();
+      await MathJax.typesetPromise();
+    }
+  } catch (e) {
+    if (run === RUN) status.textContent = t.failed;
+  }
+}
+function currentSection(){
+  var best = 'front';
+  IDS.forEach(function(id){ var s = document.getElementById(id); if (s && s.getBoundingClientRect().top <= 80) best = id; });
+  return best;
+}
+async function setLang(l, remember){
+  if (l === LANG && remember) return;
+  var keep = window.scrollY > 200 ? currentSection() : null;
+  LANG = l;
+  if (remember) { try { localStorage.setItem('ecee-lang', l); } catch (e) {} }
+  try { var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {}
+  chrome();
+  setView(VIEW, false);
+  await build();
+  if (keep && LANG === l) { var s = document.getElementById(keep); if (s) s.scrollIntoView(); }
+}
+function firstLang(){
+  var langs = (UNIS[UNI] || UNIS.lisbon).langs;
+  if (langs.length === 1) return langs[0];
+  try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'pt' || q === 'en') return q; } catch (e) {}
+  try { var v = localStorage.getItem('ecee-lang'); if (v === 'pt' || v === 'en') return v; } catch (e) {}
+  return (navigator.language || 'pt').toLowerCase().indexOf('en') === 0 ? 'en' : 'pt';
+}
+Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function(b){
+  b.addEventListener('click', function(){ setLang(b.dataset.lang, true); });
+});
+Array.prototype.forEach.call(document.querySelectorAll('[data-view]'), function(b){
+  b.addEventListener('click', function(){
+    /* The Machine opens straight away in its own tab (claude.ai pages cannot reach its results server); the panel is the fallback if the browser blocks it. */
+    setView(b.dataset.view, true);
+  });
+});
+try { var qv = new URLSearchParams(location.search).get('view'); if (qv === 'lab' || qv === 'machine') VIEW = qv; } catch (e) {}
+function setUni(u){
+  if (!UNIS[u]) return;
+  UNI = u;
+  try { localStorage.setItem('ecee-uni', u); } catch (e) {}
+  try { var x = new URL(location.href); x.searchParams.set('uni', u); history.replaceState(null, '', x); } catch (e) {}
+  document.body.classList.remove('nouni');
+  var l = UNIS[u].langs.indexOf(LANG) >= 0 && RUN ? LANG : firstLang();
+  LANG = '';
+  setLang(l, false);
+  window.scrollTo(0, 0);
+}
+function showUniGate(){
+  document.body.classList.add('nouni');
+  window.scrollTo(0, 0);
+  var b = document.querySelector('.unicard[data-uni="' + (UNI || 'lisbon') + '"]');
+  if (b) b.focus();
+}
+Array.prototype.forEach.call(document.querySelectorAll('.unicard'), function(b){
+  b.addEventListener('click', function(){ setUni(b.dataset.uni); });
+});
+document.getElementById('unichip').addEventListener('click', showUniGate);
+if (UNI) setLang(firstLang(), false); else showUniGate();
+</script>
+
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');</script>
+</body></html>

@@ -1,0 +1,205 @@
+<p class="meta">Environmental Comfort &amp; Energy Efficiency · L. 02</p>
+<h1>Climate Analysis</h1>
+<p class="byline">By Nuno Dinis Cortiços and Maja Sutkowska, Warsaw University of Life Sciences (WULS)</p>
+
+<p class="lead">Reading the site before designing. A building does not meet the climate of a weather app. It meets a set of measured variables, read at the scale of the plot, each with a unit, a station, a period and a source. This chapter follows the lecture from the Polish climate of 2024 down to the nine-variable site file that each group delivers.</p>
+
+<h2>1. An ordinary year, and a flood (/01)</h2>
+
+<p>The lecture opens with two numbers from the IMGW-PIB report on 2024. Poland received 607.8 mm of rain, 99.4 % of the 1991–2020 normal, and in September the Nysa flooded during Storm Boris. The national total was normal; the way the rain arrived was not. Buildings fail on distribution, in time and in space, far more often than on annual totals.</p>
+
+<p>The same year was the warmest in Poland since measurements began in 1951: a mean of 10.9 °C, 2.2 K above the 1991–2020 mean. The climate a student designs for is already moving, and the lecture asks for every value to be read with its period.</p>
+
+<p>Two distinctions follow. A forecast is useful for eight to ten days; a climate normal is a thirty-year statistic, and a building only responds to the second. A description is not data: "cold winters" cannot be designed for, while a winter mean of −1.9 °C in 1961–1990 against −0.2 °C in 2011–2020 can.</p>
+
+<h2>2. Three climates in one place (/02)</h2>
+
+<p>The lecture separates climate into three nested scales. The macroclimate is the region, inherited and fixed, and it feeds every regulation the project will apply. The mesoclimate is the valley, the town or the slope, from about one to a hundred kilometers, shaped by relief, water and vegetation. The microclimate is the plot and the first twenty meters around it, the only scale a drawing changes.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Scale</th><th>Extent</th><th>Polish example from the lecture</th><th>What it governs</th></tr></thead>
+<tbody>
+<tr><td>Macroclimate</td><td>Regional, hundreds of km</td><td>Köppen Cfb in the west and on the coast, Dfb in the center and east, Dfc and ET in the Sudetes and Tatras</td><td>The regime and the regulations</td></tr>
+<tr><td>Mesoclimate</td><td>1 to 100 km</td><td>The Tricity sea breeze, the Vistula valley in Warsaw, the Kraków basin, the halny in Zakopane</td><td>Whether the site is sheltered, exposed or ventilated</td></tr>
+<tr><td>Microclimate</td><td>The plot, about 20 m</td><td>Okęcie, Łazienki and Śródmieście on the same day</td><td>Where the building sits and what surrounds it</td></tr>
+</tbody></table></div>
+
+<p class="flag">Flag: the three scales nest inside each other; the macroclimate sets the range within which the valley and the plot can move the temperature.</p>
+
+<h3>2.1 Poland sits on a boundary</h3>
+
+<p>On the Köppen–Geiger map Poland lies across a boundary. The west and the coast are Cfb, temperate oceanic, with mild winters and no dry season. The center and the east are Dfb, humid continental, with colder and snowier winters and a wider annual range. The Sudetes and the Tatras reach Dfc and alpine ET. The projections in Beck et al. (2023) move the boundary east through the century, so the class a building is designed in is not the class it will retire in.</p>
+
+<h3>2.2 Mesoclimate: valleys, coasts and cities</h3>
+
+<p>Two mechanisms matter most at this scale. In a valley, sunlit slopes warm by day and air rises along them; at night cold, dense air drains down and pools on the floor, which is the coldest place to build. On a coast, land heats and cools faster than the sea, so the breeze blows from the sea by day and from the land at night.</p>
+
+<p>The lecture reads four Polish cities this way. The Tricity, on the Bay of Gdańsk, has a sea breeze that cools the summer while the Baltic softens the winter. Warsaw's Vistula valley ventilates the center with cool night air. Kraków's basin traps cold air and smog during winter inversions. Zakopane, at the foot of the Tatras, receives the halny, a foehn wind with sudden warm, dry gusts.</p>
+
+<p>Cities add their own disruption. Asphalt, concrete and roofing change albedo, mass, evaporation and roughness at once. Paving stores the day's heat and returns it at night, so the urban–rural difference is largest after sunset (Oke et al., 2017). A city that loses its night cooling pays for it in mechanical cooling.</p>
+
+<h3>2.3 Warsaw: three microclimates on one day</h3>
+
+<p>The lecture compares three Warsaw locations under the same macroclimate. Okęcie airport, with open runways and paving, is hotter and windier. Łazienki park, with dense canopy and ponds, cools and humidifies the air. Śródmieście, around Marszałkowska street, traps heat in buildings and asphalt and has warmer nights. A value from the airport cannot be carried into the center without a correction, which is why every value in the site file names its station.</p>
+
+<h3>2.4 Four regional answers</h3>
+
+<p>Poland's climate divides into four broad regions. The northwest answers to the Atlantic: maritime air, milder winters, cooler summers and more cloud. The southeast answers to the continent: colder winters, warmer summers, a larger annual range and less rain. The north answers to the Baltic, a coastal belt a few tens of kilometers wide with wind, humidity, salt and late seasons. The south answers to the mountains, where altitude sets the climate, snow lasts for months and the halny stresses roofs and chimneys.</p>
+
+<p>The mean annual temperature of Poland in the 1991–2020 normal is about 8.7 °C. January and February are the coldest months, snow cover lasts one to three months, longest in the northeast and the mountains, and Polish meteorology counts six seasons, adding an early spring and an early winter to the usual four.</p>
+
+<p class="flag">Flag: the four regions are a starting point for the site analysis, never its result. The site file uses the nearest IMGW-PIB station, not the regional label.</p>
+
+<h3>2.5 The warming is measured</h3>
+
+<p>Comparing 1961–1990 with 2011–2020, the mean temperature of Poland rose from 7.5 to 9.1 °C. Every season warmed by 1.6 to 1.9 K: the winter mean went from −1.9 to −0.2 °C and the summer mean from 16.6 to 18.5 °C. The 2025 mean was 9.5 °C. Projections add about 1 K by 2021–2050, about 2 K by the end of the century under RCP4.5 and about 4 K under RCP8.5 (Klimada 2.0). That means more days above 30 °C and more tropical nights above 20 °C. Climate data older than thirty years already underestimates current summers.</p>
+
+<p class="flag">[VERIFY] The seasonal means and the projection ranges against the current IMGW-PIB and Klimada 2.0 publications before they are quoted in a report.</p>
+
+<h2>3. What do I measure exactly? (/03)</h2>
+
+<h3>3.1 Rain: the total hides the distribution</h3>
+
+<p>About 600 mm a year falls on Poland, and it is badly distributed. In 2024, with a national total of 99.4 % of normal, Słubice in the west had 127.9 % and Białystok in the east 72.9 %. Rain falls in Warsaw on about 46 % of days, and the record daily total at IMGW-PIB stations between 1951 and 2020 is 232 mm, in June: close to half of Warsaw's annual rain in one day. Cloudbursts peak in July, and the 2010 flood is the Warsaw reference.</p>
+
+<p class="flag">[VERIFY] The 2024 station percentages against the IMGW-PIB annual climate report. Size gutters, downpipes and retention for the wet year, about 130 % of normal, and for the cloudburst, never for the mean.</p>
+
+<p>Rainfall triples from the lowlands to the mountains. The lecture's station totals are Poznań 539 mm, Warsaw 550 mm, Gdańsk 571 mm, Łeba 662 mm, Kraków 673 mm, Zakopane 1,145 mm and Kasprowy Wierch 1,764 to 1,991 mm. July is the wettest month almost everywhere, with 192 mm in Zakopane and 82 mm in Warsaw. In the dry lowlands the design keeps and reuses rainwater and plants green roofs against drought; on the coast, wind-driven rain from the west asks for rainscreen facades and deep sills; in the mountains roofs are steep and gutters large.</p>
+
+<p class="flag">[VERIFY] The station totals and the reference period against the IMGW-PIB 1991–2020 normals.</p>
+
+<p>The trend is toward winter. Since the 1960s winter rain has grown by 7 to 11 mm per decade in the north and east while the summer share of the year has fallen (Szwed, 2019). The CHASE-PL projections add 6 to 10 % by 2021–2050 and 8 to 16 % by 2071–2100, with winter rain up to 40 % higher (Mezghani et al., 2017). Wetter winters and heavier downpours load drainage, roofs and facades: plan for storage and for overflow.</p>
+
+<h3>3.2 Snow</h3>
+
+<p>Snow cover follows the same geography: about 36 days a year in Łeba, 39 in Hel and Kraków, 48 in Warsaw, 55 in Białystok, 179 in Zakopane and 216 on Kasprowy Wierch. In the lowlands cover comes and goes, and freeze–thaw cycles damage gutters and flat-roof outlets more than the load itself. In the mountains the design uses the highest snow loads of the national annex to PN-EN 1991-1-3: steep, strong roofs, deep eaves and snow guards over entrances. Wind redistributes what falls, so drifts on ridges, parapets and doors are deeper than in the open field.</p>
+
+<p class="flag">[VERIFY] The snow-cover days per station against the IMGW-PIB normals, and the snow-load zone of the plot in the national annex to PN-EN 1991-1-3.</p>
+
+<h3>3.3 Humidity</h3>
+
+<p>Mean vapor pressure is about 10.3 hPa in Hel, 9.6 hPa in Warsaw and 5.7 hPa on Kasprowy Wierch. In Warsaw it ranges from 5.1 hPa in January to 15.8 hPa in July. Winter air holds little water but sits near saturation outside; heated indoors it drops to 20 to 30 % relative humidity, the sharpest imbalance occupants feel. The coast carries the most moisture, spray and salt, so its west facades need corrosion- and mold-aware detailing. Projections show relative humidity flat or falling, as warmer summers raise evaporation.</p>
+
+<h3>3.4 Heat</h3>
+
+<p>In Warsaw a January night averages about −4 °C and a July day about 25 °C, a 29 K swing that one envelope must handle, with nights below zero on average from December to March. Winters split the country while summers barely do: in January Suwałki averages −3.9 °C and Wrocław −0.1 °C, while in July they differ by about 1 K. The annual amplitude grows from about 19.8 K in the west to 22.7 K in the northeast, almost all of it in winter, because continental air arrives from the east. Envelopes in the northeast need more insulation than in the southwest.</p>
+
+<div class="eq">$$\Delta T_{\text{year}} = \bar{T}_{\text{July}} - \bar{T}_{\text{January}}$$</div>
+
+<h3>3.5 Sun</h3>
+
+<p>Warsaw lies at 52.2° N. The noon sun stands at about 14.3° in December and 61.2° in June, with about 7.5 hours of daylight in December. South glass with mass behind it takes the low winter sun deep into the room, a fixed overhang cuts the high summer sun, and east and west sun needs movable shading. The southeast, from Lublin to Rzeszów, has the most sunshine hours; the coast has 16 to 17 hours of daylight in June and 7 to 8 in December; the Katowice–Kraków basin loses sunshine to fog and smog. A well-oriented PV system in Poland yields about 1,000 kWh per kWp a year (PVGIS).</p>
+
+<p class="flag">Flag: sunshine hours are recorded by direct radiation, not by daylight. Read the station's sunshine hours and the PVGIS irradiation for the plot, not a national average.</p>
+
+<h3>3.6 Wind</h3>
+
+<p>Winter is the windy season, with speeds of 150 to 170 % of the annual mean; summer drops to 50 to 70 %. The windiest months are the coldest, so airtightness and sheltered entrances pay off twice. In summer the wind comes mostly from the west and northwest, Atlantic air with rain; in winter from the east and southeast, dry and cold from the continental high. The design closes the east and southeast to the winter wind and opens the west and northwest to summer cross-ventilation. The derecho of 11 August 2017 is the reference for extreme gusts.</p>
+
+<p>Wind is felt as temperature: at −5 °C a wind of 30 km/h feels like −13 °C. Before placing a window, read the wind rose of the station, for Warsaw the Chopin airport (EPWA), which gives direction, frequency and speed in one drawing.</p>
+
+<p class="flag">Flag: each petal of a wind rose points to where the wind comes from. State the station, the observation height and the averaging period with every rose.</p>
+
+<p>The national annex to the Eurocode divides Poland into three wind-load zones. Zone I, most of the country, has a basic wind velocity of 22 m/s (about 0.30 kN/m²). Zone II, the Baltic coast, has 26 m/s (about 0.42 kN/m²), roughly 40 % more pressure on roofs and facades. Zone III, the Sudetes and the Carpathians, rises with altitude, and the halny adds sudden gusts.</p>
+
+<p class="flag">[VERIFY] The zone of the plot and the basic values in the current national annex to PN-EN 1991-1-4 before any structural figure is quoted.</p>
+
+<p>Buildings steer the wind. The lecture lists six urban effects: courtyards trap swirls, passages create drafts, corners and narrowings speed the flow, wakes form behind slabs, rows channel it, and tall buildings bring fast upper winds down to the street. The Palace of Culture and Science, 237 m, is the Warsaw case. The building being designed is the last filter in that chain.</p>
+
+<h2>4. What does it mean for me? (/04)</h2>
+
+<p>Comfort depends on more than air temperature. Air temperature and the mean radiant temperature of the surrounding surfaces weigh about equally, which is why a wall at 16 °C makes a room at 22 °C uncomfortable, and why the U-value is also a comfort parameter. Humidity and air movement decide whether the body can lose heat by evaporation. Clothing and activity are the variables occupants control, and they adjust before they complain (Parsons, 2014).</p>
+
+<p class="flag">Flag: the operative temperature a person feels is close to the mean of air temperature and mean radiant temperature at low air speed.</p>
+
+<p>Surfaces around the building change the microclimate it receives. Light, permeable and planted ground stays cooler than dark paving, and the difference is largest at night. These are decisions of the site plan, cheaper than any shutter.</p>
+
+<p class="flag">Flag: the same sun on three surfaces gives three temperatures; the choice is made in the site plan.</p>
+
+<p>In a Warsaw summer, day and night differ by about 10 K, so night ventilation works: the mass stores the day's heat and the night air removes it, as long as the openings cross the plan. It fails when nights stay warm, in heat waves and in urban heat islands, which are becoming more frequent.</p>
+
+<p class="flag">Flag: night ventilation only works when the night is cooler than the mass.</p>
+
+<h2>5. Where do I get the data? (/05)</h2>
+
+<p>The lecture names five free, citable sources, none of them a weather app.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Source</th><th>What it gives</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>IMGW-PIB climate normals</td><td>Station normals 1991–2020</td><td>The national authority; the default citation</td></tr>
+<tr><td>Klimada 2.0</td><td>Projections to 2100 and adaptation guidance</td><td>The future climate of the plot</td></tr>
+<tr><td>PVGIS (European Commission)</td><td>Irradiation, PV yield, optimum tilt</td><td>Sun and solar energy</td></tr>
+<tr><td>Global Wind Atlas</td><td>Wind speed and rose at any point</td><td>Wind where no station is near</td></tr>
+<tr><td>EPW weather file (Climate Advisor)</td><td>Hourly year for simulation</td><td>Checked against the four above</td></tr>
+</tbody></table></div>
+
+<p>The twelve monthly means of Warsaw are then plotted on the Givoni building bioclimatic chart (Givoni, 1992). Each zone of the chart is a strategy that only works inside it; the plot shows which strategies the climate gives for free and which months fall outside every passive zone.</p>
+
+<h2>6. What do I deliver? (/06)</h2>
+
+<p>Each group of three or four delivers a site file in three parts. First, the climate characterization: nine variables for the real location of the dwelling, each with symbol, value, unit, method and citation, with the station and the period named. Second, the site reading: topography, orientation, obstructions, vegetation, ground and neighboring buildings, with the sun path and the wind rose of the plot, drawn, not described. Third, the twelve monthly points on the Givoni chart and the passive strategies they give.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Variable</th><th>Unit</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Mean monthly air temperature</td><td>°C</td><td>IMGW-PIB</td></tr>
+<tr><td>Mean monthly minimum and maximum</td><td>°C</td><td>IMGW-PIB</td></tr>
+<tr><td>Relative humidity or vapor pressure</td><td>% or hPa</td><td>IMGW-PIB</td></tr>
+<tr><td>Precipitation</td><td>mm</td><td>IMGW-PIB</td></tr>
+<tr><td>Snow cover and snow-load zone</td><td>days, kN/m²</td><td>IMGW-PIB, PN-EN 1991-1-3</td></tr>
+<tr><td>Wind speed and direction</td><td>m/s, rose</td><td>Station, Global Wind Atlas</td></tr>
+<tr><td>Solar irradiation</td><td>kWh/m²</td><td>PVGIS</td></tr>
+<tr><td>Sunshine hours</td><td>h</td><td>IMGW-PIB</td></tr>
+<tr><td>Projected change</td><td>K, %</td><td>Klimada 2.0</td></tr>
+</tbody></table></div>
+
+<p>Then map the risk that drives the site. Floods: the ISOK maps of Wody Polskie show the water for floods with return periods of 10, 100 and 500 years. Smog and wildfire: the GIOŚ air-quality data. Severe winter and wind: the snow and wind zones, and the halny in the south.</p>
+
+<p class="flag">[VERIFY] The plot against all three ISOK flood scenarios, not only the 100-year one.</p>
+
+<div class="callout">
+<p><strong>Lesson sequence.</strong> L.01 Climate evolution gives the direction of change. L.02 Climate analysis (this chapter) gives the measured conditions of the site. L.03 Bioclimatic architecture turns those conditions into form, orientation and mass. L.04 onward turns form into passive and active systems.</p>
+</div>
+
+<h2>7. Synthesis and exam mastery</h2>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Quantity</th><th>Value</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Poland 2024 mean temperature</td><td class="num">10.9 °C (+2.2 K)</td><td>IMGW-PIB 2025</td></tr>
+<tr><td>Poland 2024 precipitation</td><td class="num">607.8 mm (99.4 %)</td><td>IMGW-PIB 2025</td></tr>
+<tr><td>Poland mean temperature 1991–2020</td><td class="num">≈ 8.7 °C</td><td>IMGW-PIB</td></tr>
+<tr><td>Warming 1961–1990 → 2011–2020</td><td class="num">7.5 → 9.1 °C</td><td>Lecture value</td></tr>
+<tr><td>Record daily rain, 1951–2020</td><td class="num">232 mm</td><td>IMGW-PIB</td></tr>
+<tr><td>Warsaw snow-cover days</td><td class="num">48</td><td>Lecture value</td></tr>
+<tr><td>Wind zones I / II</td><td class="num">22 / 26 m/s</td><td>National annex, verify</td></tr>
+<tr><td>Warsaw noon sun, December / June</td><td class="num">14.3° / 61.2°</td><td>Solar geometry, 52.2° N</td></tr>
+<tr><td>PV yield</td><td class="num">≈ 1,000 kWh/kWp</td><td>PVGIS</td></tr>
+</tbody></table></div>
+
+<h2>8. References</h2>
+
+<p class="ref-note">APA 7th edition.</p>
+
+<p class="ref">Beck, H. E., McVicar, T. R., Vergopolan, N., Berg, A., Lutsko, N. J., Dufour, A., Zeng, Z., Jiang, X., van Dijk, A. I. J. M., &amp; Miralles, D. G. (2023). High-resolution (1 km) Köppen-Geiger maps for 1901–2099 based on constrained CMIP6 projections. <em>Scientific Data, 10</em>, 724.</p>
+
+<p class="ref">Falarz, M. (2002). Long-term variability in reconstructed and observed snow cover over the last 100 winter seasons in Cracow and Zakopane (southern Poland). <em>Climate Research, 19</em>(3), 247–256.</p>
+
+<p class="ref">Geiger, R., Aron, R. H., &amp; Todhunter, P. (2009). <em>The climate near the ground</em> (7th ed.). Rowman &amp; Littlefield.</p>
+
+<p class="ref">Givoni, B. (1992). Comfort, climate analysis and building design guidelines. <em>Energy and Buildings, 18</em>(1), 11–23.</p>
+
+<p class="ref">IMGW-PIB. (2025). <em>Klimat Polski 2024</em>. Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy.</p>
+
+<p class="ref">Klimada 2.0. (n.d.). <em>Baza wiedzy o zmianach klimatu i adaptacji do ich skutków</em>. Instytut Ochrony Środowiska – PIB. https://klimada2.ios.gov.pl/</p>
+
+<p class="ref">Mezghani, A., Dobler, A., Haugen, J. E., Benestad, R. E., Parding, K. M., Piniewski, M., Kardel, I., &amp; Kundzewicz, Z. W. (2017). CHASE-PL Climate Projection dataset over Poland. <em>Earth System Science Data, 9</em>, 905–925.</p>
+
+<p class="ref">Oke, T. R., Mills, G., Christen, A., &amp; Voogt, J. A. (2017). <em>Urban climates</em>. Cambridge University Press.</p>
+
+<p class="ref">Parsons, K. (2014). <em>Human thermal environments</em> (3rd ed.). CRC Press.</p>
+
+<p class="ref">Szwed, M. (2019). Variability of precipitation in Poland under climate change. <em>Theoretical and Applied Climatology, 135</em>, 1003–1015.</p>
+
+<p class="flag">[VERIFY] The full author lists and page ranges of Beck et al. (2023), Mezghani et al. (2017) and Szwed (2019) against the publishers' records; the lecture cites them by author and year only.</p>

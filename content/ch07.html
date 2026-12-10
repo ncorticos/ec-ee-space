@@ -1,0 +1,372 @@
+<p class="meta">Environmental Comfort &amp; Energy Efficiency · L. 07</p>
+<h1>Renewable Energy Sources and Harvesting Systems</h1>
+<p class="byline">By Nuno Dinis Cortiços, Faculdade de Arquitetura, Universidade de Lisboa</p>
+
+<p class="lead">Lesson 6 cut the demand and chose efficient machines. What is left must be supplied, and the lecture asks which renewable source to use, on which surface, and how much the plot can really harvest. It ends with the rule that a zero-emission building may share its surplus, but must first harvest what its site offers. The figures are as stated in the lecture.</p>
+
+<h2>1. The supply order: from the building outward</h2>
+<p>The opening film (Novatr, 2023) shows the three moves a net-zero building makes: cut the demand, generate on site, and trade the surplus with the grid. The lecture follows the supply routes of Article 11(7) of Directive (EU) 2024/1275, read from the building outward:</p>
+<ul>
+  <li><strong>/01 Sun to electricity:</strong> photovoltaics on the roof and façade. Resource, cell, area and cases.</li>
+  <li><strong>/02 Sun to heat:</strong> collectors and tanks for hot water, sized for a household.</li>
+  <li><strong>/03 Wind:</strong> the cube law, rotor types and four towers that tried.</li>
+  <li><strong>/04 The ground:</strong> shallow loops for heat pumps, and deep heat in the Azores.</li>
+  <li><strong>/05 Biomass:</strong> fuel and building material, renewable only while the forest regrows.</li>
+  <li><strong>/06 Share:</strong> net zero over a year, self-consumption, communities, and the Portuguese data.</li>
+</ul>
+<p>Lesson 6 gave the demand and the machines that serve it. Lessons 2, 4 and 5 give the climate data, the passive gains and the envelope. Lesson 8 covers daylight. This chapter covers only the supply side.</p>
+
+<h2>2. Sun to electricity (/01)</h2>
+<h3>2.1 The solar budget of the Earth</h3>
+<p>Of the 340 W/m² that arrives at the top of the atmosphere (global mean), 29 % is reflected, mostly by clouds, and 23 % is absorbed on the way down. About 48 % reaches the ground, equal to about 163 W/m² absorbed at the surface (Lindsey, 2009). The global mean is a starting point only: local values come from PVGIS, as Lesson 2 showed.</p>
+<div class="eq">$$340\ \text{W/m}^2 \times (1 - 0.29 - 0.23) = 340 \times 0.48 \approx 163\ \text{W/m}^2$$</div>
+
+<h3>2.2 A cell turns light into direct current</h3>
+<p>Photons free electrons at a p–n junction. The junction’s electric field drives the electrons to the contacts, so the current is direct (DC) until an inverter converts it to alternating current (AC). The lecture’s record cell is monocrystalline silicon in the laboratory at 27.9 %. Commercial modules are just under 25 % (Fraunhofer ISE, 2026).</p>
+<p class="flag">Flag: the record and commercial efficiencies are the slide’s figures from Fraunhofer ISE (2026). Check the current edition of the Photovoltaics Report before quoting, since these values change each year.</p>
+
+<h3>2.3 Crystalline or thin film: the choice follows the roof</h3>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Monocrystalline</th><th>Polycrystalline</th><th>Thin film</th></tr></thead>
+<tbody>
+<tr><td>Look</td><td>Black, uniform</td><td>Blue, flecked</td><td>Dark and even; can bend</td></tr>
+<tr><td>Efficiency</td><td>Highest</td><td>Lower</td><td>Lowest per m²</td></tr>
+<tr><td>Form</td><td>Rigid, framed</td><td>Rigid, framed</td><td>Light, flexible or on glass</td></tr>
+<tr><td>Heat</td><td>Loses less output when hot</td><td>Loses more</td><td>Depends on the material</td></tr>
+<tr><td>Fits</td><td>Short roofs, high yield per m²</td><td>Low-cost arrays</td><td>Curved, light or glazed surfaces</td></tr>
+</tbody></table></div>
+<p>Efficiency sets the roof area, and form sets where it fits. Crystalline silicon dominates the market; thin film is chosen for form, not for yield (RHEINZINK, n.d., on standing-seam thin-film products).</p>
+
+<h3>2.4 The area each kilowatt-peak needs</h3>
+<p>The peak power of an array (kWp) is the power under standard test irradiance of 1 000 W/m² (IEC 60904-3, 2019). The area for a given peak power depends on the module efficiency:</p>
+<div class="eq">$$A = \frac{P}{\eta \cdot G_{\text{STC}}} \qquad E = P \cdot Y$$</div>
+<p>where $P$ is the peak power in kW, $\eta$ the module efficiency, $G_{\text{STC}} = 1\ 000\ \text{W/m}^2$, $E$ the annual energy in kWh, and $Y$ the yield in kWh per kWp per year.</p>
+<p>The lecture’s example is a 3 kWp house array on a Lisbon roof, with an assumed yield of 1 400 kWh/kWp:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Module efficiency $\eta$</th><th class="num">Area $A$</th><th class="num">Annual energy $E$</th></tr></thead>
+<tbody>
+<tr><td>20 %</td><td class="num">15.0 m²</td><td class="num">4 200 kWh</td></tr>
+<tr><td>25 %</td><td class="num">12.0 m²</td><td class="num">4 200 kWh</td></tr>
+</tbody></table></div>
+<p>The area check is $3\ 000\ \text{W} / (0.20 \times 1\ 000\ \text{W/m}^2) = 15.0\ \text{m}^2$. The yield is assumed. Replace $Y$ with the PVGIS value for the actual roof, orientation and tilt.</p>
+<p class="flag">Flag: the 1 400 kWh/kWp yield and the 20 % and 25 % efficiencies are assumptions in the slide. The slide itself marks $\eta$ as taken from Fraunhofer ISE (2026) and $Y$ as assumed.</p>
+
+<h3>2.5 Tilt near the latitude, then ask PVGIS</h3>
+<p>The optimum tilt is close to the latitude, and the modules face the equator, which is south in the northern hemisphere. The lecture gives Lisbon at 38.7° N and Bragança lies at about 41.8° N. Those latitudes are the first guess; PVGIS (EC JRC) gives the optimum for the site. A roof pitch near the optimum saves a frame. Duffie and Beckman (2013) is the standard reference for the orientation and tilt calculation.</p>
+
+<h3>2.6 A grid-connected system: four parts</h3>
+<p>The modules make DC from light. The inverter converts DC to AC for the house and tracks the maximum power point. The meter counts what goes out and what comes back. The grid takes the surplus by contract. A battery is optional; the meter is not. The meter is what makes the annual balance possible (Section 7.2).</p>
+
+<h3>2.7 Three cases on the surface</h3>
+<p>The colored PV roof uses terracotta-colored modules that replace or match the tiles, so the roof still reads as a roof. The filter over the cells costs some output, and the match with the tile is a matter of color and tone. The William Rankine Building at the University of Edinburgh (Hurd Rolland, n.d.) wears PV panels as its façade. A vertical surface gives less yield than a roof, but the energy is on show. The Balenciaga store in Miami (PV glass by Onyx Solar, 2018) uses crystalline cells laminated in blue-tinted glass. Each glass unit gives about 340 W, roughly 3.0 × 1.5 m each, and the cavity is argon for insulation (Pickerel, 2018).</p>
+<p>The Endesa Pavilion (IAAC, Barcelona, 2011; Architecture Lab, n.d.) is a solar prototype whose modules open to the south and close to the north. The rule the lecture draws is that form follows energy: PV, shade and light are one element.</p>
+<p class="flag">Flag: the building attributions and dates for the colored roof and the Edinburgh façade are not confirmed by the slide (“building and location not identified”, and “c. 2006”). Quote them only after checking.</p>
+
+<h2>3. Sun to heat (/02)</h2>
+<h3>3.1 Collectors heat water; the tank stores the day</h3>
+<p>Collectors heat water for taps, rooms and pools. The tank stores the day’s heat for the evening, and the lecture says the tank, not the panel, sets the plant room.</p>
+
+<h3>3.2 Forced circulation: absorber, fluid, tank, backup</h3>
+<p>An absorber heats a fluid; a pump or buoyancy carries it to a tank; a backup tops it up. The lecture lists the parts:</p>
+<ul>
+  <li><strong>Absorber:</strong> dark, selective surface.</li>
+  <li><strong>Fluid:</strong> water with antifreeze in cold climates.</li>
+  <li><strong>Tank:</strong> stores the day’s heat.</li>
+  <li><strong>Backup:</strong> a boiler or heat pump (Lesson 6).</li>
+</ul>
+<p>The controller starts the pump when the collector is warmer than the tank. The heat exchanger in the tank transfers the heat to the domestic water store, and the boiler backs it up.</p>
+
+<h3>3.3 Concentration raises the temperature</h3>
+<p>Flat plates and evacuated tubes stay on the roof. Concentrating collectors track the sun for process heat and power. Kalogirou (2004, Table 1) gives typical working temperatures:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Collector</th><th>Typical temperature</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td>Flat plate</td><td class="num">30–80 °C, stationary</td><td>Hot water for a house</td></tr>
+<tr><td>Evacuated tube</td><td class="num">50–200 °C</td><td>Hot water, heating</td></tr>
+<tr><td>Concentrating (line or point focus)</td><td class="num">50–400 °C (line focus); 150–2 000 °C (point focus)</td><td>Process heat, power</td></tr>
+</tbody></table></div>
+<p>Hot water for a house needs only the first two.</p>
+
+<h3>3.4 A glass cover or a vacuum keeps the heat</h3>
+<p>A flat plate is glazed in front and insulated behind. An evacuated tube surrounds the absorber with a vacuum, and a heat pipe carries the heat out. The vacuum stops convection, which is why tubes do better in cold, cloudy places.</p>
+
+<h3>3.5 Tubes for cold winters, plates for mild ones</h3>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Evacuated tube</th><th>Flat plate</th></tr></thead>
+<tbody>
+<tr><td>Cost</td><td>Higher</td><td>Lower</td></tr>
+<tr><td>Output per absorber m²</td><td>Higher</td><td>Lower</td></tr>
+<tr><td>Main risk</td><td>Overheating in summer</td><td>Freezing in winter</td></tr>
+<tr><td>Snow and overcast</td><td>Good</td><td>Lower</td></tr>
+<tr><td>Small roof</td><td>Better</td><td>—</td></tr>
+<tr><td>Mild or hot climate</td><td>—</td><td>Better</td></tr>
+<tr><td>Maintenance</td><td>Minor</td><td>Low</td></tr>
+</tbody></table></div>
+<p>The conclusion: Lisbon’s mild winter suits flat plates, and the cold winter of the interior uplands, as in Bragança, suits tubes.</p>
+<p class="flag">Flag: the comparison is qualitative and comes from the course notes (ENG v12). Lisbon and Bragança are examples, not a sizing calculation.</p>
+
+<h3>3.6 A thermosiphon needs no pump</h3>
+<p>Warm water rises to the tank by buoyancy. The collector sits below the tank, and the height difference drives the loop. The tank on the roof is a full tank, so the roof structure must carry the weight. Check it before choosing this design.</p>
+
+<h3>3.7 Sizing the hot water: four people, about 8 kWh a day</h3>
+<p>The hot-water energy is the mass of water times its specific heat times the temperature rise (Çengel &amp; Boles, 2015):</p>
+<div class="eq">$$Q = V \cdot \rho \cdot c \cdot \Delta T$$</div>
+<p>The lecture’s example assumes 40 liters per person per day for four people, heated from 15 to 60 °C ($\Delta T = 45\ \text{K}$), with $\rho = 1\ \text{kg/L}$ and $c = 4.186\ \text{kJ/(kg·K)}$:</p>
+<div class="eq">$$Q_{\text{day}} = 160\ \text{L} \times 1\ \text{kg/L} \times 4.186\ \text{kJ/(kg·K)} \times 45\ \text{K} = 30\ 100\ \text{kJ} \approx 8.4\ \text{kWh}$$</div>
+<div class="eq">$$Q_{\text{year}} = 8.36\ \text{kWh} \times 365 \approx 3\ 050\ \text{kWh}$$</div>
+<p>The lecture rounds the daily value to 8.4 kWh and the annual value to 3 060 kWh, which is 8.4 × 365. The unrounded result is about 3 050 kWh. The collector should be sized for most of this load, not all of it; the backup covers the rest.</p>
+<p class="flag">Flag: the volume (40 L per person), the temperature rise and the annual figure are assumptions in the slide. Quote the unrounded value only if the assumptions are stated.</p>
+
+<h3>3.8 Cases: Burj Khalifa, WICTEC-CPC and a heliostat that gives no energy</h3>
+<p>The Burj Khalifa (SOM, Dubai, 2010) supplies part of its hot water from solar panels. The lecture gives 140 m³ of water a day, heated by solar panels, for homes and offices (MEED, 2010). The figure is a reported value.</p>
+<p>The WICTEC-CPC façade (Ritter, Wicona, University of Stuttgart, Frener and Reifer, 2010) uses evacuated tubes behind glass, with a perforated reflector that lets daylight through. It won awards in 2010 (Hydro, 2010; Innovations Report, 2013). It heats water and offers cooling, and it is a façade, not an extra roof.</p>
+<p>The One Central Park heliostat (Ateliers Jean Nouvel with PTW, Sydney, 2014; Architectural Record, 2015) is the counter-example. A cantilevered mirror redirects sunlight to the shaded gardens below. It produces no energy. The lecture’s value is zero kWh, and the case shows the difference between light and supply.</p>
+<p class="flag">Flag: the Burj Khalifa volume and the WICTEC-CPC award details are reported values, not measured results. Verify them before quoting.</p>
+
+<h2>4. Wind (/03)</h2>
+<h3>4.1 The cube law: less speed, much less power</h3>
+<p>The power in the wind through a rotor of area $A$ is proportional to the cube of the wind speed. A rotor captures only part of it, through the power coefficient $C_p$ (Manwell, McGowan &amp; Rogers, 2009):</p>
+<div class="eq">$$P = \frac{1}{2} \cdot \rho \cdot A \cdot v^{3} \cdot C_{p}$$</div>
+<p>No rotor takes more than the Betz limit, $\frac{16}{27} \approx 0.593$, or 59.3 % of the wind’s power. The lecture’s worked example is a 2 m rotor, so $A = \pi \cdot 1^{2} = 3.14\ \text{m}^2$, with $\rho = 1.225\ \text{kg/m}^3$ at sea level and an assumed $C_p = 0.35$:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Wind speed $v$</th><th class="num">Power $P$</th></tr></thead>
+<tbody>
+<tr><td>5 m/s</td><td class="num">84 W</td></tr>
+<tr><td>10 m/s</td><td class="num">673 W</td></tr>
+</tbody></table></div>
+<p>Doubling the wind speed gives $2^{3} = 8$ times the power. Site speed matters more than rotor size.</p>
+<p class="flag">Flag: the power coefficient of 0.35 is an assumption. The 84 W and 673 W values follow from the equation and the stated inputs.</p>
+
+<h3>4.2 Three rotor types</h3>
+<ul>
+  <li><strong>Horizontal-axis (HAWT):</strong> lift, the highest $C_p$. It must turn into the wind.</li>
+  <li><strong>Darrieus:</strong> vertical axis, lift, medium $C_p$. It takes wind from any direction.</li>
+  <li><strong>Savonius:</strong> vertical axis, drag, low $C_p$.</li>
+</ul>
+<p>Turbulence near buildings lowers the output of every rotor, and the choice of type matters less than the wind the site delivers.</p>
+
+<h3>4.3 Building turbines supply 0.15 % to 15 %</h3>
+<p>The lecture compares the published outputs of four towers:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Building</th><th>Turbines</th><th>Output</th><th>Share of use</th></tr></thead>
+<tbody>
+<tr><td>Eiffel Tower, Paris (2015)</td><td>2 vertical-axis, second level</td><td>≈ 10 000 kWh a year</td><td>≈ 0.15 %</td></tr>
+<tr><td>Strata SE1, London (2010)</td><td>Rotors in the crown</td><td>≈ 50 MWh a year</td><td>≈ 8 %</td></tr>
+<tr><td>Bahrain WTC, Manama (2008)</td><td>3 rotors, 29 m, between towers</td><td>Not published</td><td>11–15 %, expected</td></tr>
+<tr><td>Pearl River Tower, Guangzhou (2013)</td><td>In openings at plant floors</td><td>Not published</td><td>Not published</td></tr>
+</tbody></table></div>
+<p>The Eiffel share is $10\ 000\ \text{kWh} \div 6.7\ \text{GWh} \approx 0.15\ \%$, using the tower’s yearly use. The lecture’s conclusion: on buildings, wind is a statement more than a supply.</p>
+
+<h3>4.4 Four towers, four lessons</h3>
+<p><strong>Bahrain World Trade Center</strong> (Atkins, Manama, 2008) has two sail-shaped towers whose gap funnels the sea wind onto three 29 m rotors on bridges. The expected share is 11–15 % of its power, at most (Building, n.d.).</p>
+<p><strong>Strata SE1</strong> (BFLS, London, 2010) has three turbines in its crown. The design estimate is about 8 % of its energy, or about 50 MWh a year. The lecture marks it an estimate, not a measurement (e-architect, n.d.).</p>
+<p><strong>Eiffel Tower</strong> (Moatti-Rivière, Paris, 2014; turbines by UGE, 2015) has two VisionAIR5 vertical-axis rotors above the second level, feeding the first-floor shops. The lecture’s figure is 0.15 % of the tower’s yearly use of 6.7 GWh (ASME, 2015; Design Week, 2014).</p>
+<p><strong>Pearl River Tower</strong> (SOM, Guangzhou, 2013) is 71 stories and 309.6 m, LEED Platinum. It uses a pair of openings at each plant floor, with turbines inside the openings and PV in the façades to push wind through the floors (SOM, n.d.).</p>
+<p class="flag">Flag: the Strata and Eiffel values are design estimates or published figures from secondary sources. The Bahrain share is an expectation. Verify each before quoting as an achieved result.</p>
+
+<h3>4.5 A mast turbine beside a roof: the cube law at work</h3>
+<p>A small turbine close to buildings sits in turbulent air, below the free-stream wind. The mast is too short for the roof height, and the power falls with the cube of the speed. The lecture’s check is to measure before you buy. The image shows a turbine beside a timber-clad roof, and the lesson is the same as in the table of Section 4.3.</p>
+
+<h3>4.6 Historic wind: the Persian windmills and the Azorean windmill</h3>
+<p>Water wheels ground grain and drove saws from the Hellenistic period on. Windmills in Persia pumped and ground grain. The lecture’s photograph shows a vertical-axis windmill block in Persia (present-day Iran). The Azorean windmill at Graciosa has a stone tower and a red cap that turns the sails to the wind; it grinds grain. Wind served buildings and communities long before it was connected to a grid.</p>
+
+<h2>5. The ground (/04)</h2>
+<h3>5.1 Shallow for heat pumps, deep for power</h3>
+<p>Shallow ground feeds heat pumps for heating and cooling. Deep reservoirs give power and district heat. The lecture’s split is:</p>
+<ul>
+  <li><strong>Shallow:</strong> heat pumps, heating and cooling (Lesson 6).</li>
+  <li><strong>Deep:</strong> steam or hot water for power.</li>
+  <li><strong>Direct:</strong> baths, cooking and greenhouses.</li>
+</ul>
+<p>In the Azores, São Miguel runs two geothermal power plants: Ribeira Grande, 15.8 MW installed, and Pico Vermelho, 13 MW installed (APREN, 2026). Furnas still cooks its cozido in the hot ground, and Caldeira Velha bathes visitors from the springs.</p>
+<p class="flag">Flag: the installed capacities are from APREN (2026) and the slide, which cites EDA Renováveis as data source. Check the current figures before quoting.</p>
+
+<h3>5.2 Closed loops lift ground heat into the house</h3>
+<p>The closed loop circulates a fluid in buried pipes. It absorbs heat from the ground and carries it to the heat pump. Three layouts appear in the lecture:</p>
+<ul>
+  <li><strong>Horizontal:</strong> trenches, for a large plot.</li>
+  <li><strong>Vertical:</strong> boreholes, for a small plot.</li>
+  <li><strong>Pond:</strong> a coil in water nearby.</li>
+</ul>
+<p>The plot decides the layout. Lesson 6 gave the field value: a ground-source heat pump reached an SPF of 4.3.</p>
+
+<h3>5.3 Open loops use groundwater, with a license</h3>
+<p>An open loop pumps water from a well or a lake, gives up its heat, and returns the water to a second well or the surface. Water use is regulated. Scaling and fouling reduce the performance of the heat exchanger over time. Pond or lake sources are easier to install and cheaper, but prone to fouling and corrosion; wells need drilling and digging and give more consistent temperatures.</p>
+
+<h3>5.4 A borehole for an 8 kW pump</h3>
+<p>The ground supplies the heat that the heat pump does not take from the electricity. For a heat pump delivering $Q$ with seasonal performance factor SPF:</p>
+<div class="eq">$$Q_{\text{ground}} = Q \cdot \left(1 - \frac{1}{\text{SPF}}\right) \qquad L = \frac{Q_{\text{ground}}}{q}$$</div>
+<p>where $q$ is the heat extraction per meter of borehole. The lecture’s example uses $Q = 8\ \text{kW}$, SPF $= 4.3$ (measured, Lesson 6) and $q = 50\ \text{W/m}$ (assumed):</p>
+<div class="eq">$$Q_{\text{ground}} = 8 \times \left(1 - \frac{1}{4.3}\right) = 8 \times 0.767 \approx 6.1\ \text{kW}$$</div>
+<div class="eq">$$L = \frac{6\ 140\ \text{W}}{50\ \text{W/m}} \approx 123\ \text{m}$$</div>
+<p>The electricity is $8 \div 4.3 \approx 1.9\ \text{kW}$. The ground supplies about three quarters of the heat, and the grid one quarter, as power. The lecture rounds the borehole to about 120 m; the calculation gives about 123 m. The rounded value is a sizing estimate. PV on the roof can cover the quarter of electricity.</p>
+<p class="flag">Flag: $q = 50\ \text{W/m}$ is an assumption. The slide says “test the ground before you trust $q$”. A thermal response test on site is the basis for a real design.</p>
+
+<h3>5.5 Map the heat before you drill</h3>
+<p>Two map tools are listed. The Pan-European Thermal Atlas (Heat Roadmap Europe, n.d.) maps heat demand and heat sources. The database.earth plant map (n.d.) shows geothermal power stations. Open both for your project site, then carry out a local ground survey.</p>
+
+<h3>5.6 Cases: the piles as heat exchangers, and Azorean ground</h3>
+<p>The Federal Center South building in Seattle (ZGF Architects, 2012) uses its structural piles as geothermal heat exchangers. The lecture gives a target energy use intensity of 20.3 kBtu/(ft²·year), equal to about 64 kWh/(m²·year), and saves a cooling tower and a boiler (Tradeline, 2012).</p>
+<p>The Azores show the ground in three uses: power at Ribeira Grande and Pico Vermelho, cooking at Furnas, and bathing at Caldeira Velha. The ground is the same resource in each case; the depth and temperature decide the use.</p>
+<p class="flag">Flag: the EUI conversion (20.3 kBtu/(ft²·year) to about 64 kWh/(m²·year)) is a unit conversion. The target figure and the cooling tower and boiler savings are as printed on the slide.</p>
+
+<h2>6. Biomass (/05)</h2>
+<h3>6.1 The short carbon cycle</h3>
+<p>Plants take CO<sub>2</sub> from the air as they grow. Burning releases it, along with particulates. The balance holds only if the harvest stays below the regrowth. The lecture’s diagram shows the loop: grow, burn, and regrow. Regrowth closes the loop, if it happens. RED III (Directive (EU) 2018/2001, as amended by Directive (EU) 2023/2413, Article 29) sets sustainability rules for biomass.</p>
+
+<h3>6.2 Pellets: the energy in a cubic meter</h3>
+<p>The energy in fuel per unit volume is the bulk density times the net calorific value. The lecture uses ISO 17225-2 class A1 pellets, with NCV at least 4.6 kWh/kg and bulk density 600 to 750 kg/m³ (ISO, 2021; DIN CERTCO, n.d.):</p>
+<div class="eq">$$\text{Energy per m}^3 = \rho_{\text{bulk}} \times \text{NCV} = 600\ \text{kg/m}^3 \times 4.6\ \text{kWh/kg} = 2\ 760\ \text{kWh/m}^3$$</div>
+<p>For a house that needs 8 000 kWh of heat a year, with a boiler efficiency $\eta = 0.90$ (assumed), the fuel and volume follow:</p>
+<div class="eq">$$E_{\text{fuel}} = \frac{Q}{\eta} = \frac{8\ 000}{0.90} \approx 8\ 900\ \text{kWh} \qquad V = \frac{E_{\text{fuel}}}{2\ 760\ \text{kWh/m}^3} \approx 3.2\ \text{m}^3$$</div>
+<p>The lower bounds are used for sizing. The fuel alone occupies about 3.2 m³, so the store needs empty space beyond that. The lecture states that a cubic meter of pellets holds about 2.8 MWh.</p>
+<p class="flag">Flag: the boiler efficiency of 90 % and the 8 000 kWh annual demand are assumptions. The ISO values are for class A1 pellets; other grades differ.</p>
+
+<h3>6.3 A pellet boiler needs a store and a truck</h3>
+<p>A pellet system decides the plan as much as the emissions. The lecture lists four spaces the plan must give:</p>
+<ul>
+  <li><strong>Store:</strong> a dry room near the truck route. A loaded silo tanker is delivered once or twice a year.</li>
+  <li><strong>Feed:</strong> an auger or suction line from the store to the boiler.</li>
+  <li><strong>Ash:</strong> removed by hand. Ash is about 0.5 % of the original pellet weight.</li>
+  <li><strong>Buffer:</strong> a water tank that evens the load.</li>
+</ul>
+<p>Draw the delivery route before the room.</p>
+
+<h3>6.4 Cases: wood as a material, and wood as smoke</h3>
+<p>Cella Bar (FCC Arquitectura with Paulo Lobo, Madalena, Pico, Azores, 2015) is a curved timber extension to a basalt barn. The timber is cryptomeria cladding; the stone barn is kept. Carbon is stored while the wood lasts (Dezeen, 2015). A second view shows the old barn keeping its stone and tile, with the new timber volume curling beside it toward the sea.</p>
+<p>In Portugal, wood smoke still cures and gathers. The fumeiro of Trás-os-Montes cures meats in smokehouses; the Christmas madeiro is a bonfire in the square. The cost is particulates, which Lesson 6 covers.</p>
+
+<h2>7. Share (/06)</h2>
+<h3>7.1 Net zero over a year, not each hour</h3>
+<p>Surplus at noon goes to the grid, and the evening is bought back. The meter nets both over twelve months. A zero-emission building counts primary energy, not the bill (Directive (EU) 2024/1275, Article 7(1)). The import, export and battery terms are shown in the lecture:</p>
+<ul>
+  <li><strong>Import:</strong> from the grid at night.</li>
+  <li><strong>Export:</strong> surplus at midday.</li>
+  <li><strong>Battery:</strong> moves some of the midday surplus to the evening.</li>
+</ul>
+
+<h3>7.2 The balance period is twelve months</h3>
+<p>The annual balance is the building’s supply over a year, net of its use. Solar at noon and demand at night do not match hour by hour, but across twelve months the meter nets them. The lecture therefore gives the net zero figure as annual.</p>
+<div class="eq">$$\text{Net balance} = \sum_{12\ \text{months}} \left(E_{\text{export}} - E_{\text{import}}\right)$$</div>
+<p>A balance of zero or better over the period is the arithmetic the lecture describes. The EPBD defines the zero-emission test in primary energy (Section 7.1), so the annual balance alone does not settle compliance. The hourly profile still matters for the grid and for the battery.</p>
+
+<h3>7.3 Portugal: the procedure follows installed power</h3>
+<p>Decreto-Lei n.º 15/2022, as amended by Decreto-Lei n.º 99/2024, sets the procedure for a small renewable installation by installed power (article 11.º; ADENE &amp; DGEG, 2025). The lecture gives the steps:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>UPAC power</th><th>Procedure</th></tr></thead>
+<tbody>
+<tr><td>≤ 700 W, no export</td><td>Exempt</td></tr>
+<tr><td>&gt; 700 W to 30 kW</td><td>Prior notice</td></tr>
+<tr><td>&gt; 30 kW to 1 MW</td><td>Prior registration and certificate</td></tr>
+<tr><td>&gt; 1 MW</td><td>Production and operating licenses</td></tr>
+</tbody></table></div>
+<p>The lecture also gives the sharing terms: proximity of 2 km at low voltage (article 83.º); individual, collective (two or more, article 86.º) and energy community (CER, article 189.º). Lei n.º 29/2026 is said in the lecture to make licenses tacit after 90 days.</p>
+<p class="flag">Flag: the thresholds, articles and the 2026 law are as printed on the slide. Verify each against the consolidated text of Decreto-Lei n.º 15/2022 and Lei n.º 29/2026 before citing. The 90-day tacit approval in particular must be confirmed in the official text.</p>
+
+<h3>7.4 Solar on the roof: a duty, roof by roof</h3>
+<p>Article 10 of the EPBD asks for solar on buildings where technically suitable and economically and functionally feasible. The lecture gives the thresholds and dates:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Building</th><th>Threshold</th><th>Install by</th></tr></thead>
+<tbody>
+<tr><td>Every new building</td><td>Designed to optimize its solar potential</td><td>Article 10(1)</td></tr>
+<tr><td>New public and non-residential</td><td>&gt; 250 m² useful floor area</td><td>31 Dec 2026</td></tr>
+<tr><td>Existing public</td><td>&gt; 2 000 m² · &gt; 750 m² · &gt; 250 m²</td><td>2027 · 2028 · 2030</td></tr>
+<tr><td>Existing non-residential</td><td>&gt; 500 m², at major renovation or roof works</td><td>31 Dec 2027</td></tr>
+<tr><td>New residential</td><td>All</td><td>31 Dec 2029</td></tr>
+<tr><td>New roofed parking lots</td><td>Physically adjacent to buildings</td><td>31 Dec 2029</td></tr>
+</tbody></table></div>
+<p>Design every new roof to take panels, even if they come later. RED III adds an EU target of 49 % renewables in buildings by 2030 (Directive (EU) 2018/2001, as amended, Article 15a(1)).</p>
+<p class="flag">Flag: the thresholds and dates are as printed on the slide. Check them against Article 10 of Directive (EU) 2024/1275 and the transposition deadlines in force before quoting.</p>
+
+<h3>7.5 Self-consumption and communities</h3>
+<p>Self-consumption is the share of the on-site generation used on the plot in the same period. The surplus goes to the grid or to a community. Three cases show the range:</p>
+<ul>
+  <li><strong>Apple Park</strong> (Foster + Partners, Cupertino, 2017): a ring-shaped roof carries about 17 MW of rooftop PV, one of the largest on-site installations. The lecture gives 100 % renewable supply, natural ventilation, and nine months a year without HVAC, expected (Apple, 2017).</li>
+<li><strong>Freiburg Town Hall</strong> (ingenhoven associates, 2017): PV on the roof and façade, geothermal wells and heat pumps, and a surplus over the year. The lecture gives 55 kWh/(m²·year) of primary energy demand (ingenhoven associates, n.d.).</li>
+<li><strong>Portugal and the communities</strong>: the renewable energy community (CER) allows sharing of a local installation within the proximity limit of Section 7.3.</li>
+</ul>
+<p class="flag">Flag: the Apple and Freiburg figures are as printed on the slide, drawn from press releases and project data. The Freiburg demand figure is a design value, and the nine-month HVAC claim is an expectation. Verify before quoting.</p>
+
+<h3>7.6 Hydrogen: for industry and the gas grid, not for buildings first</h3>
+<p>Portugal plans 2 to 2.5 GW of electrolysers, under EN-H2 (Resolução do Conselho de Ministros n.º 63/2020). The target is green hydrogen for industry, transport and the gas grid by 2030. The lecture gives a 10–15 % injection target into the gas grid by 2030. Electrolysis converts water into hydrogen and oxygen using electricity, and the store is seasonal, at scale. For buildings, efficiency and heat pumps come first. The hydrogen map is from the Hydrogen Valley Platform (n.d.).</p>
+<p class="flag">Flag: the 2–2.5 GW and 10–15 % figures are as printed on the slide. Confirm the current targets in the official plan before quoting.</p>
+
+<h3>7.7 Portugal today: 68 % renewable in 2025</h3>
+<p>The lecture gives Portugal’s consumption in 2025 as 53.0 TWh, supplied by hydro (27 %), wind (25 %), solar (11 %) and biomass (5 %), a total of 68 % renewable (REN, 2026). Solar produced 6.1 TWh that year. For a building, the roof adds supply where the grid is weakest, which is at noon.</p>
+<p class="flag">Flag: the shares are the slide’s figures from REN (2026). Check the annual data before citing; the shares change each year.</p>
+
+<h2>8. Synthesis: the supply order</h2>
+<p>The lecture closes with a synthesis of the supply order, and each step gives a number for the design:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Step</th><th>Source</th><th>Design number</th></tr></thead>
+<tbody>
+<tr><td>1 Sun to power</td><td>Photovoltaics</td><td>η and PVGIS set the area: 12–15 m² for 3 kWp</td></tr>
+<tr><td>2 Sun to heat</td><td>Collectors</td><td>≈ 8 kWh a day for four people</td></tr>
+<tr><td>3 Wind</td><td>Turbines</td><td>The cube law favors open sites; towers reach 0.15–15 %</td></tr>
+<tr><td>4 Ground</td><td>Loops and boreholes</td><td>≈ 120 m of borehole for an 8 kW heat pump</td></tr>
+<tr><td>5 Biomass</td><td>Pellets</td><td>≈ 3.2 m³ of pellets a year for an 8 000 kWh demand</td></tr>
+<tr><td>6 Share</td><td>Self-consumption and communities</td><td>Net zero over the year, then the grid</td></tr>
+</tbody></table></div>
+<p>Harvest what the plot offers; share what the plot cannot use.</p>
+
+<h3>Key numbers for revision</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Quantity</th><th class="num">Value</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Solar irradiance at ground, global mean</td><td class="num">≈ 163 W/m²</td><td>48 % of 340 W/m² (Lindsey, 2009)</td></tr>
+<tr><td>Record cell efficiency, monocrystalline Si</td><td class="num">27.9 %</td><td>Fraunhofer ISE (2026), lecture</td></tr>
+<tr><td>Commercial module efficiency</td><td class="num">Just under 25 %</td><td>Fraunhofer ISE (2026), lecture</td></tr>
+<tr><td>Area for 3 kWp at 20 % efficiency</td><td class="num">15.0 m²</td><td>Calculated, $A = P / (\eta G_{\text{STC}})$</td></tr>
+<tr><td>Betz limit</td><td class="num">59.3 %</td><td>16/27 (Manwell et al., 2009)</td></tr>
+<tr><td>Wind power, 2 m rotor at 10 m/s</td><td class="num">673 W</td><td>Assumed $C_p = 0.35$</td></tr>
+<tr><td>Hot water, four people, 40 L each, 15 to 60 °C</td><td class="num">≈ 8.4 kWh a day</td><td>Assumed volume and temperature</td></tr>
+<tr><td>Borehole, 8 kW heat pump, SPF 4.3</td><td class="num">≈ 120 m (calculated 123 m)</td><td>Assumed $q = 50$ W/m</td></tr>
+<tr><td>Pellet energy density</td><td class="num">2 760 kWh/m³</td><td>ISO 17225-2 class A1</td></tr>
+<tr><td>ZEB start, new public / all new buildings</td><td class="num">2028 / 2030</td><td>Directive (EU) 2024/1275</td></tr>
+</tbody></table></div>
+
+<div class="callout">
+<p><strong>Lesson sequence.</strong> Lesson 7 supplies the building; Lesson 8 covers lighting, where the daylight of Lessons 2 and 4 meets the artificial light that remains. The course calendar gives this lesson as “L.07 Renewable Energy”, consistent with the Lesson 6 chapter and the syllabus table.</p>
+</div>
+
+<h2>9. References</h2>
+<p class="ref-note">APA 7th edition, as listed on the lecture slides across two reference pages. Entries are reproduced from the slide reference list; check each against its original before final citation.</p>
+<p class="ref">ADENE &amp; DGEG. (2025). <em>Autoconsumo e comunidades de energia renovável: Guia legislativo (versão revista, abril 2025)</em>. Poupa Energia. poupaenergia.pt.</p>
+<p class="ref">Apple. (2017, February 22). <em>Apple Park opens to employees in April</em> [Press release]. apple.com/newsroom.</p>
+<p class="ref">APREN. (2026). <em>Geotérmica</em> [PDF]. Associação Portuguesa de Energias Renováveis. apren.pt.</p>
+<p class="ref">Architectural Record. (2015, February 15). <em>One Central Park</em>. architecturalrecord.com.</p>
+<p class="ref">Architecture Lab. (n.d.). <em>Endesa Pavilion / IAAC</em>. architecturelab.net.</p>
+<p class="ref">ASME. (2015, August 5). <em>The Eiffel Tower goes green</em>. asme.org.</p>
+<p class="ref">Building. (n.d.). <em>Turbines turn world’s first wind-powered commercial building</em>. building.co.uk.</p>
+<p class="ref">Çengel, Y. A., &amp; Boles, M. A. (2015). <em>Thermodynamics: An engineering approach</em> (8th ed.). McGraw-Hill Education.</p>
+<p class="ref">database.earth. (n.d.). <em>Geothermal power plants</em>. database.earth.</p>
+<p class="ref">Decreto-Lei n.º 15/2022, de 14 de janeiro. <em>Diário da República</em>.</p>
+<p class="ref">Decreto-Lei n.º 99/2024, de 3 de dezembro. <em>Diário da República</em>.</p>
+<p class="ref">Design Week. (2014, October). <em>The Eiffel Tower has a new glass floor</em>. designweek.co.uk.</p>
+<p class="ref">Dezeen. (2015, October 27). <em>[Cella Bar by FCC Arquitectura, Pico, Azores]</em>. dezeen.com.</p>
+<p class="ref">DIN CERTCO. (n.d.). <em>Wood pellets: Fuel-related technical requirements according to DIN EN ISO 17225-2</em> [Certification scheme, Annex 1]. dincertco.de.</p>
+<p class="ref">Directive (EU) 2018/2001 of the European Parliament and of the Council of 11 December 2018 on the promotion of the use of energy from renewable sources, as amended by Directive (EU) 2023/2413. <em>Official Journal of the European Union</em>.</p>
+<p class="ref">Directive (EU) 2024/1275 of the European Parliament and of the Council of 24 April 2024 on the energy performance of buildings (recast). <em>Official Journal of the European Union</em>.</p>
+<p class="ref">Duffie, J. A., &amp; Beckman, W. A. (2013). <em>Solar engineering of thermal processes</em> (4th ed.). Wiley.</p>
+<p class="ref">e-architect. (n.d.). <em>Strata SE1, Elephant &amp; Castle, London</em>. e-architect.com.</p>
+<p class="ref">Fraunhofer ISE. (2026). <em>Photovoltaics report</em> (updated 14 July 2026). ise.fraunhofer.de.</p>
+<p class="ref">Heat Roadmap Europe. (n.d.). <em>Pan-European Thermal Atlas 4.3</em>. heatroadmap.eu/peta4.</p>
+<p class="ref">Hurd Rolland. (n.d.). <em>Research and administration buildings, University of Edinburgh</em>. hurdrolland.co.uk.</p>
+<p class="ref">Hydro. (2010). <em>European Aluminium Award to Hydro solar technology partner Ritter</em> [News]. hydro.com.</p>
+<p class="ref">Hydrogen Valley Platform. (n.d.). <em>Hydrogen valleys</em>. h2v.eu.</p>
+<p class="ref">IEC. (2019). <em>IEC 60904-3:2019 Photovoltaic devices: Part 3: Measurement principles for terrestrial photovoltaic (PV) solar devices with reference spectral irradiance data</em>. International Electrotechnical Commission.</p>
+<p class="ref">ingenhoven associates. (n.d.). <em>Town Hall Freiburg</em>. ingenhovenassociates.com.</p>
+<p class="ref">Innovations Report. (2013, August 9). <em>Using solar heat in office and administrative buildings</em>. innovations-report.com.</p>
+<p class="ref">ISO. (2021). <em>ISO 17225-2:2021 Solid biofuels: Fuel specifications and classes: Part 2: Graded wood pellets</em>. International Organization for Standardization.</p>
+<p class="ref">Kalogirou, S. A. (2004). Solar thermal collectors and applications. <em>Progress in Energy and Combustion Science, 30</em>(3), 231–295. https://doi.org/10.1016/j.pecs.2004.02.001</p>
+<p class="ref">Lei n.º 29/2026, de 23 de junho. <em>Diário da República</em>.</p>
+<p class="ref">Lindsey, R. (2009, January 14). <em>Climate and Earth’s energy budget</em>. NASA Earth Observatory. science.nasa.gov.</p>
+<p class="ref">Manwell, J. F., McGowan, J. G., &amp; Rogers, A. L. (2009). <em>Wind energy explained: Theory, design and application</em> (2nd ed.). Wiley.</p>
+<p class="ref">MEED. (2010, April 5). <em>Burj Khalifa taps solar power</em>. meed.com.</p>
+<p class="ref">Novatr. (2023, March 31). <em>What are Net-Zero Buildings?</em> [Video]. YouTube. https://www.youtube.com/watch?v=aPv7_j85VY4</p>
+<p class="ref">Pickerel, K. (2018, April 27). <em>Onyx Solar PV glass installed in Balenciaga’s new storefront in Miami</em>. Solar Power World. solarpowerworldonline.com.</p>
+<p class="ref">REN. (2026). <em>Dados técnicos 2025</em>. Redes Energéticas Nacionais. ren.pt.</p>
+<p class="ref">Resolução do Conselho de Ministros n.º 63/2020, de 14 de agosto (Estratégia Nacional para o Hidrogénio, EN-H2). <em>Diário da República</em>.</p>
+<p class="ref">RHEINZINK. (n.d.). <em>Standing seam technology</em> [Brochure]. rheinzink.com.</p>
+<p class="ref">SOM. (n.d.). <em>Pearl River Tower</em>. som.com.</p>
+<p class="ref">Tradeline. (2012, June 5). <em>Federal Center South features advanced energy systems</em>. tradelineinc.com.</p>
